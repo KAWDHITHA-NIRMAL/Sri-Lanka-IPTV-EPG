@@ -3,31 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261125023000 +0000" stop="20261125043000 +0000" channel="67">
-    <title>AEW Collision</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125043000 +0000" stop="20261125063000 +0000" channel="67">
-    <title>Eredivisie Soccer</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/151253?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125063000 +0000" stop="20261125073000 +0000" channel="67">
-    <title>TNA Wrestling: Pehalwani Patakha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951496?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125073000 +0000" stop="20261125153000 +0000" channel="67">
-    <title>Test Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125153000 +0000" stop="20261125173000 +0000" channel="67">
-    <title>TNA Impact</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957431?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261125173000 +0000" stop="20261125183000 +0000" channel="67">
     <title>TNA Unfinished Business: Jarrett vs. Angle</title>
     <desc />
@@ -298,9 +273,9 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261129183000 +0000" stop="20261129203000 +0000" channel="67">
-    <title>2026 London Marathon</title>
+    <title>MLS Soccer</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970029?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951499?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261129203000 +0000" stop="20261130000000 +0000" channel="67">
     <title>TNA Wrestling</title>
@@ -326,5 +301,50 @@
     <title>MLS Soccer</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951499?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130043000 +0000" stop="20261130063000 +0000" channel="67">
+    <title>AEW Dynamite</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130063000 +0000" stop="20261130073000 +0000" channel="67">
+    <title>MotoGP Racing</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951575?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130073000 +0000" stop="20261130083000 +0000" channel="67">
+    <title>Test Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130083000 +0000" stop="20261130113000 +0000" channel="67">
+    <title>Professional Fighters League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970030?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130113000 +0000" stop="20261130123000 +0000" channel="67">
+    <title>Moto GP Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968378?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130123000 +0000" stop="20261130143000 +0000" channel="67">
+    <title>AEW Collision</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957433?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130143000 +0000" stop="20261130163000 +0000" channel="67">
+    <title>Eredivisie Soccer</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/151253?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130173000 +0000" channel="67">
+    <title>WWE LFG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951970?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130173000 +0000" stop="20261130180000 +0000" channel="67">
+    <title>WWE's Greatest Moments</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951500?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

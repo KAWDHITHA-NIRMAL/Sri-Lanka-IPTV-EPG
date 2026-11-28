@@ -3,56 +3,6 @@
   <channel id="38">
     <display-name>Channel 44</display-name>
   </channel>
-  <programme start="20261125030000 +0000" stop="20261125040000 +0000" channel="38">
-    <title>Insight With Haslinda Amin</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/963140?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125040000 +0000" stop="20261125050000 +0000" channel="38">
-    <title>Bloomberg Horizons Middle East &amp; Africa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965493?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125050000 +0000" stop="20261125060000 +0000" channel="38">
-    <title>Bloomberg Daybreak: Europe</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957279?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125060000 +0000" stop="20261125080000 +0000" channel="38">
-    <title>Bloomberg: The Opening Trade</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965793?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125080000 +0000" stop="20261125090000 +0000" channel="38">
-    <title>The Pulse with Francine Lacqua</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965497?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125090000 +0000" stop="20261125100000 +0000" channel="38">
-    <title>Bloomberg Brief</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965539?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125100000 +0000" stop="20261125130000 +0000" channel="38">
-    <title>Bloomberg Surveillance</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956875?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125130000 +0000" stop="20261125150000 +0000" channel="38">
-    <title>Bloomberg Open Interest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965498?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125150000 +0000" stop="20261125160000 +0000" channel="38">
-    <title>Bloomberg Tech</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965544?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125160000 +0000" stop="20261125170000 +0000" channel="38">
-    <title>Bloomberg Deals</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965932?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261125170000 +0000" stop="20261125180000 +0000" channel="38">
     <title>Bloomberg: Balance Of Power</title>
     <desc />
@@ -637,5 +587,55 @@
     <title>Insight With Haslinda Amin</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/963140?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="38">
+    <title>Bloomberg Horizons Middle East &amp; Africa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965493?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130050000 +0000" stop="20261130060000 +0000" channel="38">
+    <title>Bloomberg Daybreak: Europe</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957279?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="38">
+    <title>Bloomberg: The Opening Trade</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965793?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="38">
+    <title>The Pulse with Francine Lacqua</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965497?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="38">
+    <title>Bloomberg Brief</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965539?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130100000 +0000" stop="20261130130000 +0000" channel="38">
+    <title>Bloomberg Surveillance</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956875?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="38">
+    <title>Bloomberg Open Interest</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965498?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="38">
+    <title>Bloomberg Tech</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965544?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="38">
+    <title>Bloomberg ETF IQ</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965926?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="38">
+    <title>Bloomberg: Balance Of Power</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

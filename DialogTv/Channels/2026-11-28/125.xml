@@ -3,56 +3,6 @@
   <channel id="125">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261125024000 +0000" stop="20261125043000 +0000" channel="125">
-    <title>Women's RLWC 2026 Australia v New Zealand</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967464?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125043000 +0000" stop="20261125062000 +0000" channel="125">
-    <title>RLWC26 Australia v New Zealand</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968218?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125062000 +0000" stop="20261125065000 +0000" channel="125">
-    <title>5 and 6 Nations Classics 1972 - Wales v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968185?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125065000 +0000" stop="20261125084000 +0000" channel="125">
-    <title>Nations Championship France v South Africa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967146?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125084000 +0000" stop="20261125103000 +0000" channel="125">
-    <title>Nations Championship Italy v Argentina</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967145?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125103000 +0000" stop="20261125110000 +0000" channel="125">
-    <title>5 and 6 Nations Classics 2007 - Italy v France</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954375?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125110000 +0000" stop="20261125125000 +0000" channel="125">
-    <title>Nations Championship Wales v New Zealand</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967148?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125125000 +0000" stop="20261125144000 +0000" channel="125">
-    <title>Nations Championship England v Japan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967147?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125144000 +0000" stop="20261125151000 +0000" channel="125">
-    <title>5 and 6 Nations Classics 1998 - England v Wales</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967850?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261125151000 +0000" stop="20261125170000 +0000" channel="125">
-    <title>Nations Championship Ireland v Fiji</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967144?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261125170000 +0000" stop="20261125185000 +0000" channel="125">
     <title>Nations Championship Scotland v Australia</title>
     <desc />
@@ -297,6 +247,7 @@
   <programme start="20261128092000 +0000" stop="20261128111000 +0000" channel="125">
     <title>Nations Championship Fiji v Italy</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970580?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261128111000 +0000" stop="20261128130000 +0000" channel="125">
     <title>Nations Championship Ireland v Australia</title>
@@ -352,6 +303,7 @@
   <programme start="20261129021000 +0000" stop="20261129040000 +0000" channel="125">
     <title>Nations Championship Fiji v Italy</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970580?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261129040000 +0000" stop="20261129055000 +0000" channel="125">
     <title>Nations Championship Ireland v Australia</title>
@@ -450,5 +402,50 @@
     <title>Nations Championship Wales v Japan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965909?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130043000 +0000" stop="20261130062000 +0000" channel="125">
+    <title>Nations Championship England v New Zealand</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968988?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130062000 +0000" stop="20261130072000 +0000" channel="125">
+    <title>5 &amp; 6 Nations Legends</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966841?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130072000 +0000" stop="20261130091000 +0000" channel="125">
+    <title>Top 14 Lyon v Toulouse</title>
+    <desc />
+  </programme>
+  <programme start="20261130091000 +0000" stop="20261130110000 +0000" channel="125">
+    <title>Top 14 Clermont Auvergne v Toulon</title>
+    <desc />
+  </programme>
+  <programme start="20261130110000 +0000" stop="20261130125000 +0000" channel="125">
+    <title>Nations Championship Fiji v Italy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970580?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130125000 +0000" stop="20261130132000 +0000" channel="125">
+    <title>Top 14 Highlights Round 10</title>
+    <desc />
+  </programme>
+  <programme start="20261130132000 +0000" stop="20261130151000 +0000" channel="125">
+    <title>Nations Championship Ireland v Australia</title>
+    <desc />
+  </programme>
+  <programme start="20261130151000 +0000" stop="20261130170000 +0000" channel="125">
+    <title>Nations Championship Wales v Japan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965909?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261130170000 +0000" stop="20261130173000 +0000" channel="125">
+    <title>Top 14 Highlights Round 10</title>
+    <desc />
+  </programme>
+  <programme start="20261130173000 +0000" stop="20261130192000 +0000" channel="125">
+    <title>Nations Championship England v New Zealand</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968988?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
