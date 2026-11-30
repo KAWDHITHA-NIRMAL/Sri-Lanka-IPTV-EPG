@@ -3,69 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261126173000 +0000" stop="20261127005900 +0000" channel="10">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127005900 +0000" stop="20261127010000 +0000" channel="10">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127010000 +0000" stop="20261127013000 +0000" channel="10">
-    <title>English News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127013000 +0000" stop="20261127020000 +0000" channel="10">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127020000 +0000" stop="20261127023000 +0000" channel="10">
-    <title>Pathikada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956589?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127023000 +0000" stop="20261127033000 +0000" channel="10">
-    <title>The World</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957106?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127033000 +0000" stop="20261127043000 +0000" channel="10">
-    <title>A Brief History Of Cricket Down Und - One Day Stars</title>
-    <desc />
-  </programme>
-  <programme start="20261127043000 +0000" stop="20261127050000 +0000" channel="10">
-    <title>Dr Karl'S How Things Work - Chocolate</title>
-    <desc />
-  </programme>
-  <programme start="20261127050000 +0000" stop="20261127053000 +0000" channel="10">
-    <title>Ilakkaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956588?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127053000 +0000" stop="20261127063000 +0000" channel="10">
-    <title>Jathiak Mehewara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957107?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127063000 +0000" stop="20261127070000 +0000" channel="10">
-    <title>Lunch Time News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954663?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127070000 +0000" stop="20261127080000 +0000" channel="10">
-    <title>Hitha Langa Hinahuna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965457?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127080000 +0000" stop="20261127083000 +0000" channel="10">
-    <title>07:30</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967396?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261127083000 +0000" stop="20261127093000 +0000" channel="10">
     <title>Abc National News</title>
     <desc />
@@ -508,5 +445,65 @@
     <title>End Of Transmission</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202005900 +0000" stop="20261202010000 +0000" channel="10">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202013000 +0000" channel="10">
+    <title>English News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202013000 +0000" stop="20261202020000 +0000" channel="10">
+    <title>Abc National News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202023000 +0000" channel="10">
+    <title>Pathikada</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956589?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202033000 +0000" channel="10">
+    <title>The World</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957106?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202043000 +0000" channel="10">
+    <title>Gardening Australia</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956801?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202043000 +0000" stop="20261202050000 +0000" channel="10">
+    <title>Extraordinary Animals</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962785?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="10">
+    <title>The Full Story</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957263?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202053000 +0000" stop="20261202070000 +0000" channel="10">
+    <title>Jathiak Mehewara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957107?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202080000 +0000" channel="10">
+    <title>Hitha Langa Hinahuna</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965457?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202083000 +0000" channel="10">
+    <title>07:30</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967396?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202083000 +0000" stop="20261202090000 +0000" channel="10">
+    <title>Good Tucker</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968070?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

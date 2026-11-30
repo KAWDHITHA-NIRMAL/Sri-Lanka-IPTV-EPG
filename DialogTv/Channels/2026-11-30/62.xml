@@ -3,45 +3,6 @@
   <channel id="62">
     <display-name>Channel 2126</display-name>
   </channel>
-  <programme start="20261126173000 +0000" stop="20261126183000 +0000" channel="62">
-    <title>Highlights - Tecno SAFF Championship - 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966067?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261126183000 +0000" stop="20261126203000 +0000" channel="62">
-    <title>Repeat - Dialog Play Super League 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969329?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261126203000 +0000" stop="20261127010000 +0000" channel="62">
-    <title>Repeat - FIFA world Cup 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966548?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127010000 +0000" stop="20261127023000 +0000" channel="62">
-    <title>Highlights - Sri Lanka Tour of Pakistan 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956798?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127023000 +0000" stop="20261127033000 +0000" channel="62">
-    <title>Highlights - Major Clubs 50 Over Tournament 2026</title>
-    <desc />
-  </programme>
-  <programme start="20261127033000 +0000" stop="20261127050000 +0000" channel="62">
-    <title>Highlights - Zimbabwe Tour of Afghanistan 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127050000 +0000" stop="20261127060000 +0000" channel="62">
-    <title>Highlights - ICC Women's Emerging Nations Trophy - 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970168?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261127060000 +0000" stop="20261127073000 +0000" channel="62">
-    <title>Highlights - Australia tour of South Africa 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956943?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261127073000 +0000" stop="20261127103000 +0000" channel="62">
     <title>Live - South Africa vs Bangladesh - Day 05 - 2nd Test - Bangladesh tour of South Africa 2026</title>
     <desc />
@@ -222,6 +183,7 @@
   <programme start="20261130090000 +0000" stop="20261130103000 +0000" channel="62">
     <title>Highlights - West Indies tour of India ODI 2026</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971142?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261130103000 +0000" stop="20261130120000 +0000" channel="62">
     <title>Highlights - England tour of Australia 2026</title>
@@ -294,6 +256,7 @@
   <programme start="20261201083000 +0000" stop="20261201093000 +0000" channel="62">
     <title>Highlights - Afghanistan ODI Tri-Nation Series 2026</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969325?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261201093000 +0000" stop="20261201110000 +0000" channel="62">
     <title>Highlights - Australia tour of South Africa 2026</title>
@@ -306,6 +269,37 @@
   </programme>
   <programme start="20261201153000 +0000" stop="20261201183000 +0000" channel="62">
     <title>Live - South Africa vs Bangladesh -1st ODI-  Bangladesh tour of South Africa 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261201183000 +0000" stop="20261201203000 +0000" channel="62">
+    <title>Live - South Africa vs Bangladesh -1st ODI-  Bangladesh tour of South Africa 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261201203000 +0000" stop="20261202010000 +0000" channel="62">
+    <title>Repeat - FIFA world Cup 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966548?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202023000 +0000" channel="62">
+    <title>Highlights - Zimbabwe Tour of Afghanistan 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202033000 +0000" channel="62">
+    <title>Highlights - Major Clubs 50 Over Tournament 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970586?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202040000 +0000" channel="62">
+    <title>Highlights - MCA Super Premier T20 League 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202080000 +0000" channel="62">
+    <title>Live -Slim Pharmaceuticle vs EXPO Lanka - MCA Contenders League T20 Cricket Tournament 2027</title>
+    <desc />
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202120000 +0000" channel="62">
+    <title>Live - Hayleys Group C vs South Asian Technologies- MCA Contenders League T20 Cricket Tournament 2027</title>
     <desc />
   </programme>
 </tv>
