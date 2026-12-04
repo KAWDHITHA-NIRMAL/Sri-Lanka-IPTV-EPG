@@ -3,16 +3,6 @@
   <channel id="15">
     <display-name>Channel 21</display-name>
   </channel>
-  <programme start="20261201070000 +0000" stop="20261201123000 +0000" channel="15">
-    <title>5Th ODI Rti- Series Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969663?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201133000 +0000" channel="15">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201133000 +0000" stop="20261201153000 +0000" channel="15">
     <title>5Th ODI Rti- Series Live</title>
     <desc />
@@ -466,5 +456,35 @@
     <title>Yuwathi Pathi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/961219?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206100000 +0000" channel="15">
+    <title>Cinematic</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961220?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="15">
+    <title>Siyatha Kelibima</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961221?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="15">
+    <title>Million Views</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961222?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206123000 +0000" channel="15">
+    <title>Siyatha Rasa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961223?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206133000 +0000" channel="15">
+    <title>News Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956437?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206153000 +0000" channel="15">
+    <title>'Prime Studio Musical</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981067?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

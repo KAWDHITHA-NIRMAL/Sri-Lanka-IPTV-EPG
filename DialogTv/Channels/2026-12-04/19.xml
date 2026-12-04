@@ -3,21 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261201053000 +0000" stop="20261201083000 +0000" channel="19">
-    <title>Maha Gedara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960209?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201113000 +0000" channel="19">
-    <title>Mayura Asapuwa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960018?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201143000 +0000" channel="19">
-    <title>Megha tharanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971767?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201143000 +0000" stop="20261201173000 +0000" channel="19">
     <title>Mila</title>
     <desc />
@@ -232,5 +217,20 @@
     <title>Thimira</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981064?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206113000 +0000" channel="19">
+    <title>Dedunu Sihina</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981420?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206143000 +0000" channel="19">
+    <title>Nethu Piyana Thuru</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981065?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206173000 +0000" channel="19">
+    <title>Bala Binduma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981066?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,48 +3,6 @@
   <channel id="64">
     <display-name>Channel 71</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201090000 +0000" channel="64">
-    <title>ACC Men's Rising Stars Asia Cup 2026 Final - India A vs UAE Highlights</title>
-    <desc />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="64">
-    <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967086?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="64">
-    <title>NZ vs IND 2026 -2nd Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969624?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="64">
-    <title>NZ vs IND 2026 -2nd Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969624?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="64">
-    <title>NZ vs IND 2026 -2nd Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969624?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="64">
-    <title>NZ vs IND 2026 -2nd Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969624?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="64">
-    <title>NZ vs IND 2026 -2nd Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969624?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="64">
-    <title>ACC Men's Rising Stars Asia Cup 2026 Final - India A vs Pakistan A Highlights</title>
-    <desc />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201150000 +0000" channel="64">
-    <title>Live PVL 2026 - Goa Guardians vs Kochi Blue Spikers</title>
-    <desc />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201170000 +0000" channel="64">
     <title>Live PVL 2026 - Telugu Black Hawks vs Delhi Toofans</title>
     <desc />
@@ -725,5 +683,45 @@
     <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/967086?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="64">
+    <title>PVL 2026 - Bengaluru Torpedoes vs Mumbai Meteors Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206093000 +0000" channel="64">
+    <title>PVL 2026 - Delhi Toofans vs Goa Guardians Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206103000 +0000" channel="64">
+    <title>New Zealand vs India 2026 - 3rd T20I Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960306?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="64">
+    <title>DP World Men's Asia Cup Rising Stars 2026 : India vs UAE Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="64">
+    <title>Lords of England HUNDRED CLUB</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981581?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="64">
+    <title>New Zealand vs India 2026 - 3rd T20I Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960306?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="64">
+    <title>PVL 2026 - Bengaluru Torpedoes vs Mumbai Meteors Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="64">
+    <title>Live PVL 2026 - Calicut Heroes vs Telugu Black Hawks</title>
+    <desc />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206173000 +0000" channel="64">
+    <title>Live PVL 2026 - Ahmedabad Defenders vs Kochi Blue Spikers</title>
+    <desc />
   </programme>
 </tv>

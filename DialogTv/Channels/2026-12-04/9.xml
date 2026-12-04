@@ -3,46 +3,6 @@
   <channel id="9">
     <display-name>Channel 6</display-name>
   </channel>
-  <programme start="20261201074500 +0000" stop="20261201110000 +0000" channel="9">
-    <title>Weekday Afternoon Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969662?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="9">
-    <title>Toon Time</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952969?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201123000 +0000" channel="9">
-    <title>Shakthi Chat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/37096?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="9">
-    <title>Moondru Mudichu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952967?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="9">
-    <title>Kayal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958894?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="9">
-    <title>Ethirneechal Thodargiradhu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952970?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="9">
-    <title>Singapenne</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952887?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="9">
-    <title>Shakthi News 1st</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952971?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="9">
     <title>Bhairavi</title>
     <desc />
@@ -662,5 +622,35 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/966631?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206120000 +0000" channel="9">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966631?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="9">
+    <title>The Game</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965056?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206133000 +0000" channel="9">
+    <title>Minnal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965436?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206143000 +0000" channel="9">
+    <title>Special Programme</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965437?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="9">
+    <title>News 1st Weekend</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953083?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="9">
+    <title>Shakthi Crown Teens</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959040?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

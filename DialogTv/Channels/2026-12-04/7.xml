@@ -3,41 +3,6 @@
   <channel id="7">
     <display-name>Channel 3</display-name>
   </channel>
-  <programme start="20261201070000 +0000" stop="20261201103000 +0000" channel="7">
-    <title>Tele Dahawala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949534?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201122500 +0000" channel="7">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201122500 +0000" stop="20261201123000 +0000" channel="7">
-    <title>Theruwan Namadimu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949521?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201132000 +0000" channel="7">
-    <title>Sihina Samagama</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957203?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201132000 +0000" stop="20261201140000 +0000" channel="7">
-    <title>Swarnavahini News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949539?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="7">
-    <title>Bolt Anayak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956792?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="7">
-    <title>Hiri Poda Wessa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949509?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="7">
     <title>Amuthu Kalliya</title>
     <desc />
@@ -802,5 +767,35 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206122500 +0000" channel="7">
+    <title>Rasa Saraniya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957205?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206122500 +0000" stop="20261206123000 +0000" channel="7">
+    <title>Theruwan Namadimu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949521?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206132000 +0000" channel="7">
+    <title>Sanchaare</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961634?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206132000 +0000" stop="20261206140000 +0000" channel="7">
+    <title>Swarnavahini News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949539?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="7">
+    <title>Jaffnadaraya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957056?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206153000 +0000" channel="7">
+    <title>Goldi Taste Of Rhythm</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961403?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

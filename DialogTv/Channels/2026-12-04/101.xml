@@ -3,16 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261201073000 +0000" stop="20261201100000 +0000" channel="101">
-    <title>Lisaa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970309?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201130000 +0000" channel="101">
-    <title>Ghost</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970310?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201130000 +0000" stop="20261201160000 +0000" channel="101">
     <title>Ezra</title>
     <desc />
@@ -262,5 +252,20 @@
     <title>Rathnam</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981439?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206113000 +0000" channel="101">
+    <title>J Baby</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971267?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206140000 +0000" channel="101">
+    <title>Yaamirukka Bayamey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981618?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206163000 +0000" channel="101">
+    <title>Kabadadaari</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981440?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

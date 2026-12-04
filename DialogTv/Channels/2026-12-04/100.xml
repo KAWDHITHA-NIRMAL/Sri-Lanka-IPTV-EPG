@@ -3,76 +3,6 @@
   <channel id="100">
     <display-name>Channel 107</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="100">
-    <title>1 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953196?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201090000 +0000" channel="100">
-    <title>2 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953255?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201093000 +0000" channel="100">
-    <title>Cinema Plus</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/185966?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201093000 +0000" stop="20261201100000 +0000" channel="100">
-    <title>3 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952948?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="100">
-    <title>3 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952948?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="100">
-    <title>4 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952842?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="100">
-    <title>4 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952842?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="100">
-    <title>Tamilagathil Indru</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/185969?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="100">
-    <title>Temple News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953252?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="100">
-    <title>6 Pm News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953080?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="100">
-    <title>Cinema Plus</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/185966?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="100">
-    <title>En Endra Kelvi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952194?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="100">
-    <title>En Endra Kelvi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952194?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="100">
-    <title>Top 100 News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="100">
     <title>Top 100 News</title>
     <desc />
@@ -1207,5 +1137,75 @@
     <title>1 Pm News</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/953196?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="100">
+    <title>2 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953255?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206093000 +0000" channel="100">
+    <title>Cinema Plus</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/185966?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206100000 +0000" channel="100">
+    <title>3 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952948?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="100">
+    <title>3 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952948?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="100">
+    <title>4 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952842?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="100">
+    <title>4 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952842?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="100">
+    <title>5 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957786?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="100">
+    <title>5 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957786?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="100">
+    <title>6 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953080?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="100">
+    <title>Cinema Plus</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/185966?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="100">
+    <title>7 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957787?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="100">
+    <title>7 Pm News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957787?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="100">
+    <title>Top 100 News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="100">
+    <title>Top 100 News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

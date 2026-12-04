@@ -3,21 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261201060000 +0000" stop="20261201090000 +0000" channel="92">
-    <title>Karthik Calling Karthik</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970003?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201120000 +0000" channel="92">
-    <title>Dabangg</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970004?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201150000 +0000" channel="92">
-    <title>Krrish 3</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970005?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201180000 +0000" channel="92">
     <title>Velle</title>
     <desc />
@@ -207,5 +192,20 @@
     <title>Fukrey 3</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981235?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206120000 +0000" channel="92">
+    <title>Sooryavanshi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981236?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206150000 +0000" channel="92">
+    <title>Vijaypath</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981450?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206180000 +0000" channel="92">
+    <title>Khalnayak</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970705?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

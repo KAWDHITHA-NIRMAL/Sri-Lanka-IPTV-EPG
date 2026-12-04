@@ -3,26 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261201071000 +0000" stop="20261201090500 +0000" channel="117">
-    <title>Recount</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971368?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090500 +0000" stop="20261201104000 +0000" channel="117">
-    <title>Pu-239</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954369?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201104000 +0000" stop="20261201121500 +0000" channel="117">
-    <title>Hostile Waters</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967232?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201121500 +0000" stop="20261201140000 +0000" channel="117">
-    <title>Monster Trucks</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971369?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201140000 +0000" stop="20261201161500 +0000" channel="117">
     <title>Shutter Island</title>
     <desc />
@@ -362,5 +342,25 @@
     <title>The Late Shift</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955215?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206084500 +0000" stop="20261206104000 +0000" channel="117">
+    <title>Indiana Jones And The Raiders Of The Lost Ark</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981510?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206104000 +0000" stop="20261206123000 +0000" channel="117">
+    <title>Something The Lord Made</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968357?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206140000 +0000" channel="117">
+    <title>Jurassic Park Iii</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981523?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206153000 +0000" channel="117">
+    <title>Journey To The Center Of The Earth</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981256?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

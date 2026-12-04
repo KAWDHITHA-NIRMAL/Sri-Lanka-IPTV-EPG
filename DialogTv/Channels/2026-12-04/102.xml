@@ -3,56 +3,6 @@
   <channel id="102">
     <display-name>Channel 109</display-name>
   </channel>
-  <programme start="20261201073000 +0000" stop="20261201083000 +0000" channel="102">
-    <title>G 13 Biology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957048?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201093000 +0000" channel="102">
-    <title>G 13 Physics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957049?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201093000 +0000" stop="20261201103000 +0000" channel="102">
-    <title>Vision</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954528?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201113000 +0000" channel="102">
-    <title>13 Chemistry</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954529?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201114500 +0000" channel="102">
-    <title>Uda Nenasa/Sathi Pasala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954530?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201114500 +0000" stop="20261201120000 +0000" channel="102">
-    <title>Rangamadala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957692?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="102">
-    <title>English As A Life Skill</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956957?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="102">
-    <title>Suwa Nena</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956960?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="102">
-    <title>Poddanta Nenasen Idak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957608?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201143000 +0000" channel="102">
-    <title>G 12 Biology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957696?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201143000 +0000" stop="20261201153000 +0000" channel="102">
     <title>G 12 Physics</title>
     <desc />
@@ -712,5 +662,40 @@
     <title>G 13 Science for Technology</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957030?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206093000 +0000" channel="102">
+    <title>Enterprenuership</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965681?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206103000 +0000" channel="102">
+    <title>G 12 Combine Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957733?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="102">
+    <title>G 12 Information Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957734?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206123000 +0000" channel="102">
+    <title>G 12 Agriculture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957460?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206133000 +0000" channel="102">
+    <title>G 13 Combine Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965679?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206143000 +0000" channel="102">
+    <title>G 13 Information Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956962?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206153000 +0000" channel="102">
+    <title>G 13 Agriculture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965680?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

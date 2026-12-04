@@ -3,41 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="10">
-    <title>07:30</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967396?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201090000 +0000" channel="10">
-    <title>Foreign Correspondent</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956435?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="10">
-    <title>Portrait Artist Of The Year</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958147?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201130000 +0000" channel="10">
-    <title>Tamil Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/962780?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="10">
-    <title>Dawasa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956440?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="10">
-    <title>News 1st</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/35208?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="10">
-    <title>07:30</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967396?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201143000 +0000" stop="20261201153000 +0000" channel="10">
     <title>Jathiak Mehewara</title>
     <desc />
@@ -532,5 +497,30 @@
     <title>Kindurangana Drama</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965065?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206123000 +0000" channel="10">
+    <title>Tamil Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962780?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206133000 +0000" channel="10">
+    <title>Adare Ahasa tharam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965456?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="10">
+    <title>News 1st</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35208?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="10">
+    <title>Culture by Design</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956468?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206153000 +0000" channel="10">
+    <title>Face To Face</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952884?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

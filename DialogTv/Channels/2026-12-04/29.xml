@@ -3,61 +3,6 @@
   <channel id="29">
     <display-name>Channel 35</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="29">
-    <title>Denethata Nowa Sawanata</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957379?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201093000 +0000" channel="29">
-    <title>Holy Rosary</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958899?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201093000 +0000" stop="20261201100000 +0000" channel="29">
-    <title>Divine Mercy English</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965477?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="29">
-    <title>Divine Mercy -Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961902?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201113000 +0000" channel="29">
-    <title>Holy Mass</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958901?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="29">
-    <title>Mahimayen Neram</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969394?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="29">
-    <title>Holy Mass</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958901?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="29">
-    <title>Holy Rosary</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958899?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="29">
-    <title>Gayamin Pasasamu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956534?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="29">
-    <title>Drcc  - Special Programme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969395?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="29">
-    <title>Gayamin Pasasamu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956534?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="29">
     <title>Maa</title>
     <desc />
@@ -887,5 +832,55 @@
     <title>Daham Piyasa</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957404?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206093000 +0000" channel="29">
+    <title>Holy Rosary</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958899?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206100000 +0000" channel="29">
+    <title>Divine Mercy English</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965477?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="29">
+    <title>Divine Mercy -Sinhala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961902?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="29">
+    <title>Sunday Holy Mass</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981084?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="29">
+    <title>Christhuvil Nilaithirappom</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965516?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="29">
+    <title>Sunday Holy Mass</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981084?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="29">
+    <title>Holy Rosary</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958899?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="29">
+    <title>Gayamin Pasasamu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956534?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="29">
+    <title>Ida Denna Samidunta</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957394?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="29">
+    <title>Gayamin Pasasamu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956534?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

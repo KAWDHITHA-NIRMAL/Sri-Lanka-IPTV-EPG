@@ -3,16 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="90">
-    <title>Aaj Ka Mahaatma</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966492?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="90">
-    <title>Naya Din Nayi Raat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/962937?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="90">
     <title>Khel Khilari Ka</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Johny I Love You</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971134?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206140400 +0000" channel="90">
+    <title>Zakhmi Aurat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965961?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140400 +0000" stop="20261206170000 +0000" channel="90">
+    <title>Keemat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981580?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

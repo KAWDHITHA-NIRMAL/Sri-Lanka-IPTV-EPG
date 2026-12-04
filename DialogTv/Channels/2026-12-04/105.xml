@@ -3,51 +3,6 @@
   <channel id="105">
     <display-name>Channel 112</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201090000 +0000" channel="105">
-    <title>G 10 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957910?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="105">
-    <title>G 10 Maths</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956300?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201110000 +0000" channel="105">
-    <title>G 10 Entrepreneurship</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960909?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="105">
-    <title>G 11 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956569?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="105">
-    <title>Poddanta Nenasen Idak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957608?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="105">
-    <title>Raga Madala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958088?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="105">
-    <title>Sathi Pasala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958317?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="105">
-    <title>Suwa Nenasa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958320?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201150000 +0000" channel="105">
-    <title>G 11 Maths</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956751?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="105">
     <title>G 10 Science</title>
     <desc />
@@ -702,5 +657,50 @@
     <title>G 10 History</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956617?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="105">
+    <title>G 10 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/33922?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="105">
+    <title>G 10 Drama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959127?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="105">
+    <title>G 11 History</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957450?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="105">
+    <title>Poddanta Nenasen Idak</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957608?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="105">
+    <title>Raga Madala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958088?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="105">
+    <title>Sathi Pasala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958317?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="105">
+    <title>Suwa Nenasa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958320?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="105">
+    <title>G 11 ICT-Web adawi nirmanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/963248?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="105">
+    <title>G 10 English</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956301?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,31 +3,6 @@
   <channel id="93">
     <display-name>Channel 100</display-name>
   </channel>
-  <programme start="20261201070000 +0000" stop="20261201100000 +0000" channel="93">
-    <title>Lift</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969859?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201123000 +0000" channel="93">
-    <title>Appatha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969860?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201140000 +0000" channel="93">
-    <title>Bigg Boss Tamil S10 Unseen</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/959007?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="93">
-    <title>Mahabharatham</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950987?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="93">
-    <title>Mahabharatham</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950987?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="93">
     <title>Kanmani Anbudan</title>
     <desc />
@@ -512,5 +487,20 @@
     <title>O2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206123000 +0000" channel="93">
+    <title>Thittam Irandu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981315?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206140000 +0000" channel="93">
+    <title>Bigg Boss Tamil S10</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981316?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206173000 +0000" channel="93">
+    <title>L2:Empuraan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

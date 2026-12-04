@@ -3,45 +3,6 @@
   <channel id="26">
     <display-name>Channel 32</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201090000 +0000" channel="26">
-    <title>Kandy Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957650?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="26">
-    <title>Ku'gala / Naranwala Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956491?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="26">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952975?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201113000 +0000" channel="26">
-    <title>Soothra Daham Desuma - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956353?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201123000 +0000" channel="26">
-    <title>Colombo / Anu'pura Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956430?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="26">
-    <title>Osu Pen 108 Poojawa</title>
-    <desc />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201140000 +0000" channel="26">
-    <title>Sadaham Muthu Wela By Ven.Koralayagama Saranatissa Thero</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/397128?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201150000 +0000" channel="26">
-    <title>Maathara Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956541?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="26">
     <title>Susandesha -Buddhist News</title>
     <desc />
@@ -668,5 +629,49 @@
     <title>Kandy Daayaka Bana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957650?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="26">
+    <title>Ku'gala / Naranwala Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956491?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="26">
+    <title>Tribodhi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957989?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="26">
+    <title>Soothra Daham Desuma - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956353?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206123000 +0000" channel="26">
+    <title>Colombo / Anu'pura Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956430?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="26">
+    <title>Osu Pen 108 Poojawa</title>
+    <desc />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="26">
+    <title>Sadaham Muthu Wela By Ven.Koralayagama Saranatissa Thero</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/397128?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="26">
+    <title>Maathara Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956541?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206151500 +0000" channel="26">
+    <title>Susandesha -Buddhist News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957769?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206151500 +0000" stop="20261206153000 +0000" channel="26">
+    <title>Magadhi -Pali Thakshalawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956431?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

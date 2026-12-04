@@ -3,36 +3,6 @@
   <channel id="23">
     <display-name>Channel 29</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201093000 +0000" channel="23">
-    <title>Ven. Assaddume Kamalaseela Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/74824?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201093000 +0000" stop="20261201103000 +0000" channel="23">
-    <title>Ven. Kiriwattuduwe Ariyadassana Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953012?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="23">
-    <title>Dayakathawa Anumodana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965462?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="23">
-    <title>Ven. Puhulwelle Sarada Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953013?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201113000 +0000" stop="20261201123000 +0000" channel="23">
-    <title>Borella</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952747?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201140000 +0000" channel="23">
-    <title>Ven. Hasalaka Seelawimala Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951707?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201140000 +0000" stop="20261201153000 +0000" channel="23">
     <title>Ven. Wanduramba Sangananda Thero - Dharma Deshanaya</title>
     <desc />
@@ -652,5 +622,60 @@
     <title>Kandy</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/953011?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206093000 +0000" channel="23">
+    <title>Ven. Aluthgama Pannasara Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953017?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206101500 +0000" channel="23">
+    <title>Kandy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953011?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206101500 +0000" stop="20261206103000 +0000" channel="23">
+    <title>Dayakathawa Anumodana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965462?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="23">
+    <title>Ven. Mirahawatte Pannasiri Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952860?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206123000 +0000" channel="23">
+    <title>Homagama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956504?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="23">
+    <title>Ven. Meemure Dhammawansa Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952862?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133500 +0000" channel="23">
+    <title>Ven. Hingure Pannasekara Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952877?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133500 +0000" stop="20261206140000 +0000" channel="23">
+    <title>Ven. Hingure Pannasekara Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952877?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206143500 +0000" channel="23">
+    <title>Borella</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952747?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143500 +0000" stop="20261206150000 +0000" channel="23">
+    <title>Ven. Hasalaka Seelawimala Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951707?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206154000 +0000" channel="23">
+    <title>Borella</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952747?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

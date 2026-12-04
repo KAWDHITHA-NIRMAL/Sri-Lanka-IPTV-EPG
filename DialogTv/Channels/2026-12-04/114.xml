@@ -3,26 +3,6 @@
   <channel id="114">
     <display-name>Channel 120</display-name>
   </channel>
-  <programme start="20261201075500 +0000" stop="20261201094000 +0000" channel="114">
-    <title>Last Christmas</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971597?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201094000 +0000" stop="20261201111500 +0000" channel="114">
-    <title>Gabby'S Dollhouse: The Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971598?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201111500 +0000" stop="20261201130000 +0000" channel="114">
-    <title>Splitsville</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971599?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201143000 +0000" channel="114">
-    <title>A Quiet Place</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201143000 +0000" stop="20261201172500 +0000" channel="114">
     <title>The Lord Of The Rings: The Fellowship Of The Ring</title>
     <desc />
@@ -332,5 +312,20 @@
     <title>Harry Potter And The Sorcerer's Stone</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971595?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206102500 +0000" stop="20261206130000 +0000" channel="114">
+    <title>Harry Potter And The Chamber Of Secrets</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981337?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206143000 +0000" channel="114">
+    <title>The Naked Gun</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971645?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206165500 +0000" channel="114">
+    <title>Fantastic Beasts: The Secrets Of Dumbledore</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968421?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,16 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261201073000 +0000" stop="20261201103000 +0000" channel="95">
-    <title>Shree Bannari Amman</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971212?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201103000 +0000" stop="20261201133000 +0000" channel="95">
-    <title>Sembattai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971213?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201133000 +0000" stop="20261201170000 +0000" channel="95">
     <title>Thambikku Entha Ooru</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Iruthi Sutru</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981433?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206133000 +0000" channel="95">
+    <title>Kattu Paiyan Sir Intha Kali</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981642?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206170000 +0000" channel="95">
+    <title>Jee</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981663?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

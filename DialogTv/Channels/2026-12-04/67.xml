@@ -3,15 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261201070000 +0000" stop="20261201110000 +0000" channel="67">
-    <title>AEW Worlds End PPV</title>
-    <desc />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201123000 +0000" channel="67">
-    <title>One-Day International Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950247?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201123000 +0000" stop="20261201153000 +0000" channel="67">
     <title>One-Day International Cricket</title>
     <desc />
@@ -376,5 +367,30 @@
     <title>Marathon</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969619?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206094500 +0000" stop="20261206114500 +0000" channel="67">
+    <title>TNA Impact</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957431?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206114500 +0000" stop="20261206124500 +0000" channel="67">
+    <title>MotoGP</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971865?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206124500 +0000" stop="20261206131500 +0000" channel="67">
+    <title>T20 Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206131500 +0000" stop="20261206151500 +0000" channel="67">
+    <title>Eredivisie Soccer</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/151253?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206151500 +0000" stop="20261206153000 +0000" channel="67">
+    <title>Showtime With Rohit Sharma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967705?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,16 +3,6 @@
   <channel id="116">
     <display-name>Channel 122</display-name>
   </channel>
-  <programme start="20261201063000 +0000" stop="20261201093000 +0000" channel="116">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201093000 +0000" stop="20261201123000 +0000" channel="116">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201123000 +0000" stop="20261201153000 +0000" channel="116">
     <title>Movie</title>
     <desc />
@@ -337,5 +327,28 @@
     <title>Backwards</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981340?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206092500 +0000" stop="20261206110000 +0000" channel="116">
+    <title>The Village of the Cursed</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981344?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206124000 +0000" channel="116">
+    <title>The Bodin's in Thailand</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971992?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206124000 +0000" stop="20261206130000 +0000" channel="116">
+    <title>Happiness Cards: Dark Invitation</title>
+    <desc />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206145000 +0000" channel="116">
+    <title>The Bodins're Going Off The Rails</title>
+    <desc />
+  </programme>
+  <programme start="20261206145000 +0000" stop="20261206165000 +0000" channel="116">
+    <title>The Kiss</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981341?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

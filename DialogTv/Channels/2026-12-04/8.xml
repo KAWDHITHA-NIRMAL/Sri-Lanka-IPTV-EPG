@@ -3,26 +3,6 @@
   <channel id="8">
     <display-name>Channel 5</display-name>
   </channel>
-  <programme start="20261201070000 +0000" stop="20261201133000 +0000" channel="8">
-    <title>Poya Lineup</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="8">
-    <title>News 1St</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952832?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="8">
-    <title>Neela Samanalie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952814?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="8">
-    <title>Aaley</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957191?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="8">
     <title>Mayavee</title>
     <desc />
@@ -700,5 +680,30 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206130000 +0000" channel="8">
+    <title>Sirasa Tharu Irida</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962896?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="8">
+    <title>Double Trouble</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962897?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="8">
+    <title>News 1St</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952832?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="8">
+    <title>Sirasa Lakshapathi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952939?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="8">
+    <title>Sirasa Dancing Star</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965918?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,21 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201101500 +0000" channel="73">
-    <title>Michael Jackson's This Is It</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969444?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201101500 +0000" stop="20261201120000 +0000" channel="73">
-    <title>Liar Liar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971197?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201144500 +0000" channel="73">
-    <title>Contact</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971198?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201144500 +0000" stop="20261201164500 +0000" channel="73">
     <title>Rings</title>
     <desc />
@@ -282,5 +267,20 @@
     <title>The Karate Kid</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981212?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206120000 +0000" channel="73">
+    <title>The Matrix</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981213?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206140000 +0000" channel="73">
+    <title>Cry Baby</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981443?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206164500 +0000" channel="73">
+    <title>Apollo 13</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968904?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

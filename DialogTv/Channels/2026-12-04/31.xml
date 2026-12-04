@@ -3,41 +3,6 @@
   <channel id="31">
     <display-name>Channel 37</display-name>
   </channel>
-  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="31">
-    <title>ABC News Mornings</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956723?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="31">
-    <title>ABC News at Noon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965915?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="31">
-    <title>Kitchen Cabinet</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966022?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201123000 +0000" stop="20261201132500 +0000" channel="31">
-    <title>Recipe of the Year</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967150?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201132500 +0000" stop="20261201135500 +0000" channel="31">
-    <title>Australian Story</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957648?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201135500 +0000" stop="20261201141000 +0000" channel="31">
-    <title>Culture By Design Shorts</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966244?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201141000 +0000" stop="20261201145500 +0000" channel="31">
-    <title>Gardening Australia</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956582?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261201145500 +0000" stop="20261201152500 +0000" channel="31">
     <title>Landline</title>
     <desc />
@@ -747,5 +712,55 @@
     <title>Insiders</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956586?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206103000 +0000" channel="31">
+    <title>Offsiders</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956587?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="31">
+    <title>Landline</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965494?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="31">
+    <title>ABC News at Noon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965915?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="31">
+    <title>The World This Week</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956531?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="31">
+    <title>Eat The Invaders</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981090?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206132500 +0000" channel="31">
+    <title>Australia Remastered: Nature's Great Divide</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981091?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206132500 +0000" stop="20261206134000 +0000" channel="31">
+    <title>Common Cause</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966011?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206134000 +0000" stop="20261206142500 +0000" channel="31">
+    <title>The Missing Millionairess</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969130?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206142500 +0000" stop="20261206151500 +0000" channel="31">
+    <title>Tampa: The Turning Point</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981092?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206151500 +0000" stop="20261206154500 +0000" channel="31">
+    <title>I Was Actually There</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981451?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

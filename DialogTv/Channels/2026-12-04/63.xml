@@ -3,25 +3,6 @@
   <channel id="63">
     <display-name>Channel 70</display-name>
   </channel>
-  <programme start="20261201073000 +0000" stop="20261201083000 +0000" channel="63">
-    <title>Highlights - Major Clubs 50 Over Tournament 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970586?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201090000 +0000" channel="63">
-    <title>Highlights - SLC Tier B T20 Tournament 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970912?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="63">
-    <title>Highlights - Tecno SAFF Championship 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966067?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201100000 +0000" stop="20261201140000 +0000" channel="63">
-    <title>Live - Knockout - Womens Big Bash League 2026</title>
-    <desc />
-  </programme>
   <programme start="20261201140000 +0000" stop="20261201153000 +0000" channel="63">
     <title>Live - Gulf Giants vs Sharjah Warriorz - DP World ILT20 2026</title>
     <desc />
@@ -358,5 +339,18 @@
     <title>Highlights - Bangladesh Women tour of Australia 2026</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981442?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206093000 +0000" channel="63">
+    <title>Highlights - DP World ILT20 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981564?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206140000 +0000" channel="63">
+    <title>Live - MI Emirates vs Sharjah Warriorz- DP World ILT20 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206183000 +0000" channel="63">
+    <title>Live - Desert Vipers vs Dubai Capitals - DP World ILT20 2026</title>
+    <desc />
   </programme>
 </tv>
