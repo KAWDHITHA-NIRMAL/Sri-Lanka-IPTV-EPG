@@ -3,36 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="95">
-    <title>Chinna Poove Mella Pesu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201200000 +0000" stop="20261201223000 +0000" channel="95">
-    <title>Chidambarathil Oru Appasamy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971157?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201223000 +0000" stop="20261202013000 +0000" channel="95">
-    <title>Sembattai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971213?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202013000 +0000" stop="20261202043000 +0000" channel="95">
-    <title>Thambikku Entha Ooru</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971214?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202043000 +0000" stop="20261202073000 +0000" channel="95">
-    <title>Aatha Nan Pasayitten</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971236?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202073000 +0000" stop="20261202103000 +0000" channel="95">
-    <title>Seevalaperi Pandi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971237?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202103000 +0000" stop="20261202133000 +0000" channel="95">
     <title>Makkal Aatchi</title>
     <desc />
@@ -207,5 +177,35 @@
     <title>Vandhan Vendran</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981662?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206223000 +0000" channel="95">
+    <title>Oru Kaidhiyin Diary</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969211?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261207013000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207013000 +0000" stop="20261207043000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207073000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207103000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207103000 +0000" stop="20261207133000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

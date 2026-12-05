@@ -3,41 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261201173000 +0000" stop="20261201203000 +0000" channel="19">
-    <title>Walmath Uvo</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971769?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201203000 +0000" stop="20261201233000 +0000" channel="19">
-    <title>Hathara Kendaraya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971770?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261201233000 +0000" stop="20261202013000 +0000" channel="19">
-    <title>Megha tharanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971767?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202013000 +0000" stop="20261202023000 +0000" channel="19">
-    <title>Rathana Suthra Deshanawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202023000 +0000" stop="20261202053000 +0000" channel="19">
-    <title>Wasana Wewa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971771?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202053000 +0000" stop="20261202083000 +0000" channel="19">
-    <title>Mahogaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971772?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202083000 +0000" stop="20261202113000 +0000" channel="19">
-    <title>Boomarangaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971773?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202113000 +0000" stop="20261202143000 +0000" channel="19">
     <title>Awarjana</title>
     <desc />
@@ -232,5 +197,40 @@
     <title>Thimira</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981064?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261206233000 +0000" channel="19">
+    <title>Dedunu Sihina</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981420?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261206233000 +0000" stop="20261207013000 +0000" channel="19">
+    <title>Nethu Piyana Thuru</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981065?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207013000 +0000" stop="20261207023000 +0000" channel="19">
+    <title>Rathana Suthra Deshanawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207053000 +0000" channel="19">
+    <title>Bala Binduma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981066?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207083000 +0000" channel="19">
+    <title>Thimira</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981064?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207083000 +0000" stop="20261207113000 +0000" channel="19">
+    <title>rawana horawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959393?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207113000 +0000" stop="20261207143000 +0000" channel="19">
+    <title>Nethu Piyana Thuru</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981065?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
