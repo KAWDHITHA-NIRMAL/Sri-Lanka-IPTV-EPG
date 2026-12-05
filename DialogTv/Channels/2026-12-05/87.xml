@@ -3,16 +3,6 @@
   <channel id="87">
     <display-name>Channel 94</display-name>
   </channel>
-  <programme start="20261202122500 +0000" stop="20261202145000 +0000" channel="87">
-    <title>Race 2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969998?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202145000 +0000" stop="20261202170000 +0000" channel="87">
-    <title>Total Dhamaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970273?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202170000 +0000" stop="20261202195500 +0000" channel="87">
     <title>War 2</title>
     <desc />
@@ -267,5 +257,15 @@
     <title>Ready</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971728?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207142000 +0000" stop="20261207170000 +0000" channel="87">
+    <title>Dharam Veer</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972007?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207192000 +0000" channel="87">
+    <title>Kis Kisko Pyaar Karoon 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971730?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

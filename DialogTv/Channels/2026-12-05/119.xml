@@ -3,11 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202153000 +0000" channel="119">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202153000 +0000" stop="20261202194100 +0000" channel="119">
     <title>Movie</title>
     <desc />
@@ -312,6 +307,22 @@
   </programme>
   <programme start="20261207115000 +0000" stop="20261207134000 +0000" channel="119">
     <title>Gallagher Premiership Saracens v Northampton</title>
+    <desc />
+  </programme>
+  <programme start="20261207134000 +0000" stop="20261207153000 +0000" channel="119">
+    <title>Gallagher Premiership Sale v Exeter</title>
+    <desc />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="119">
+    <title>Top 14 Highlights Round 11</title>
+    <desc />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207175000 +0000" channel="119">
+    <title>United Rugby Championship Ospreys v Leinster</title>
+    <desc />
+  </programme>
+  <programme start="20261207175000 +0000" stop="20261207194000 +0000" channel="119">
+    <title>United Rugby Championship Edinburgh v Dragons</title>
     <desc />
   </programme>
 </tv>

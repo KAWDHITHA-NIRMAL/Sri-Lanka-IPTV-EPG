@@ -3,26 +3,6 @@
   <channel id="44">
     <display-name>Channel 50</display-name>
   </channel>
-  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="44">
-    <title>Pyaar Tune Kya Kiya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950081?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="44">
-    <title>Fomo Tunes</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950077?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202143000 +0000" channel="44">
-    <title>Pyaar Tune Kya Kiya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950081?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202163000 +0000" channel="44">
-    <title>Fomo Tunes</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950077?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202163000 +0000" stop="20261202193000 +0000" channel="44">
     <title>Fear Files</title>
     <desc />
@@ -547,5 +527,25 @@
     <title>Fomo Tunes</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950077?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207142300 +0000" channel="44">
+    <title>Pyaar Tune Kya Kiya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950081?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207142300 +0000" stop="20261207145200 +0000" channel="44">
+    <title>Jamai 2.0</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971680?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207145200 +0000" stop="20261207163000 +0000" channel="44">
+    <title>Fomo Tunes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950077?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207185500 +0000" channel="44">
+    <title>Fear Files</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/62279?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

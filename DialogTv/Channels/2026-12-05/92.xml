@@ -3,16 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261202120000 +0000" stop="20261202150000 +0000" channel="92">
-    <title>Masoom</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970008?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202180000 +0000" channel="92">
-    <title>The Tashkent Files</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969468?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202180000 +0000" stop="20261202210000 +0000" channel="92">
     <title>Shubh Mangal Saavdhan</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Kasme Vaade</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971740?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207180000 +0000" channel="92">
+    <title>China Gate</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981454?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207210000 +0000" channel="92">
+    <title>Rehna Hai Terre Dil Mein</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970925?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

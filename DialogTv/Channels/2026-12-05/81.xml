@@ -3,26 +3,6 @@
   <channel id="81">
     <display-name>Channel 88</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202140000 +0000" channel="81">
-    <title>New Show - Bizaardvark</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/963900?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202150000 +0000" channel="81">
-    <title>The Suite Life On Deck</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950811?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202163000 +0000" channel="81">
-    <title>Liv And Maddie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="81">
-    <title>Stuck In The Middle</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950242?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202173000 +0000" stop="20261202193000 +0000" channel="81">
     <title>Liv And Maddie</title>
     <desc />
@@ -520,5 +500,25 @@
     <title>New Show - Bizaardvark</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/963900?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="81">
+    <title>The Suite Life On Deck</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950811?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207163000 +0000" channel="81">
+    <title>Liv And Maddie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207173000 +0000" channel="81">
+    <title>Stuck In The Middle</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950242?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207173000 +0000" stop="20261207193000 +0000" channel="81">
+    <title>Liv And Maddie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

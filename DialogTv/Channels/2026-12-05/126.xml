@@ -3,25 +3,6 @@
   <channel id="126">
     <display-name>Channel 133</display-name>
   </channel>
-  <programme start="20261202120000 +0000" stop="20261202153000 +0000" channel="126">
-    <title>Live - Schedule Launch Show - ICC Women's Champions Trophy 2027</title>
-    <desc />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202163000 +0000" channel="126">
-    <title>Highlights - Pak vs SL vs ENG - ODI Tri Series 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960826?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="126">
-    <title>Highlights - 34th MSBA League 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970009?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202173000 +0000" stop="20261202183000 +0000" channel="126">
-    <title>Highlights - England tour of Australia 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970585?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202193000 +0000" channel="126">
     <title>Sports Program</title>
     <desc />
@@ -479,6 +460,14 @@
   </programme>
   <programme start="20261207123000 +0000" stop="20261207153000 +0000" channel="126">
     <title>Live -South Africa vs Bangladesh - 3rd ODI- Bangladesh tour of South Africa 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207183000 +0000" channel="126">
+    <title>Live -South Africa vs Bangladesh - 3rd ODI- Bangladesh tour of South Africa 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261207183000 +0000" stop="20261207203000 +0000" channel="126">
+    <title>Live - South Africa vs Bangladesh - 3rd ODI- Bangladesh tour of South Africa 2026</title>
     <desc />
   </programme>
 </tv>

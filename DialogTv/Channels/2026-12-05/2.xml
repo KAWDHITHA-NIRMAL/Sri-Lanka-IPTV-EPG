@@ -3,54 +3,6 @@
   <channel id="2">
     <display-name>Channel 12</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202130000 +0000" channel="2">
-    <title>Musical Programme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957975?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202132500 +0000" channel="2">
-    <title>Janahithakami Rejiniya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957207?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202132500 +0000" stop="20261202133000 +0000" channel="2">
-    <title>News Headlines</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956811?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="2">
-    <title>Janahithakami Rejiniya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957207?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="2">
-    <title>Dharani</title>
-    <desc />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202150000 +0000" channel="2">
-    <title>News And Weather Report - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957232?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="2">
-    <title>Sellakkarayo- Tele Drama</title>
-    <desc />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="2">
-    <title>Dlb Lottery Draw</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972118?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="2">
-    <title>Sithesaka Sakmana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965445?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202183000 +0000" channel="2">
-    <title>Mahajana Dinaya - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972119?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202184300 +0000" channel="2">
     <title>Seth Pirith</title>
     <desc />
@@ -798,5 +750,65 @@
     <title>Musical Programme - Filler Songs</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/685996?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207132500 +0000" channel="2">
+    <title>Janahithakami Rejiniya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957207?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207132500 +0000" stop="20261207133000 +0000" channel="2">
+    <title>News Headlines</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956811?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="2">
+    <title>Janahithakami Rejiniya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957207?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207142900 +0000" channel="2">
+    <title>Ve Diya Mankada</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957209?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207142900 +0000" stop="20261207143000 +0000" channel="2">
+    <title>Theme - News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956806?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207143100 +0000" channel="2">
+    <title>News Studio &amp; Headline - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949603?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143100 +0000" stop="20261207150000 +0000" channel="2">
+    <title>News And Weather Report - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957232?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="2">
+    <title>Amuthu Sankranthiya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/939165?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="2">
+    <title>Dlb Lottery Show</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956388?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="2">
+    <title>Biz Magazine</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958203?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207183000 +0000" channel="2">
+    <title>Way Forward - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958204?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207183000 +0000" stop="20261207184300 +0000" channel="2">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

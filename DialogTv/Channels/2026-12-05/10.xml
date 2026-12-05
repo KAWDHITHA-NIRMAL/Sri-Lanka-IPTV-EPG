@@ -3,41 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="10">
-    <title>Gardening Australia</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956801?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="10">
-    <title>Dawasa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956440?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="10">
-    <title>News 1st</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/35208?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="10">
-    <title>07:30</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967396?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202153000 +0000" channel="10">
-    <title>Face To Face</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952884?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202161500 +0000" channel="10">
-    <title>News 1st</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/35208?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202161500 +0000" stop="20261202173000 +0000" channel="10">
-    <title>Ilakkaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956588?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202173000 +0000" stop="20261203005900 +0000" channel="10">
     <title>End Of Transmission</title>
     <desc />
@@ -507,5 +472,40 @@
     <title>Tamil Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/962780?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="10">
+    <title>Dawasa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956440?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="10">
+    <title>News 1st</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35208?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="10">
+    <title>Stuff The British Stole</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969381?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207153000 +0000" channel="10">
+    <title>Jathiak Mehewara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957107?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207161500 +0000" channel="10">
+    <title>News 1st</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35208?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207161500 +0000" stop="20261207173000 +0000" channel="10">
+    <title>Landline</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/815052?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207173000 +0000" stop="20261208005900 +0000" channel="10">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

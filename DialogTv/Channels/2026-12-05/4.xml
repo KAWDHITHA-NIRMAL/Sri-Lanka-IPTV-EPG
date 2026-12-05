@@ -3,51 +3,6 @@
   <channel id="4">
     <display-name>Channel 14</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202130000 +0000" channel="4">
-    <title>Paradeese</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949580?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="4">
-    <title>News &amp; Current Affairs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949557?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="4">
-    <title>Meesha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949548?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202150000 +0000" channel="4">
-    <title>Haadu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971467?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="4">
-    <title>Sihineka Thaniwela</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949572?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="4">
-    <title>Nidikumba Malaka Kathawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971468?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="4">
-    <title>NLB Lottery Draw</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949552?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="4">
-    <title>News &amp; Current Affairs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949557?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202170000 +0000" stop="20261202183000 +0000" channel="4">
-    <title>10 Endrathukulla</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972012?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202183600 +0000" channel="4">
     <title>Mora Piritha</title>
     <desc />
@@ -859,5 +814,45 @@
     <title>Paradeese</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949580?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="4">
+    <title>News &amp; Current Affairs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949557?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="4">
+    <title>Meesha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949548?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="4">
+    <title>Haadu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981076?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="4">
+    <title>Sihineka Thaniwela</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949572?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="4">
+    <title>Nidikumba Malaka Kathawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981061?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="4">
+    <title>NLB Lottery Draw</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949552?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="4">
+    <title>News &amp; Current Affairs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949557?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="4">
+    <title>Doramandalawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952427?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

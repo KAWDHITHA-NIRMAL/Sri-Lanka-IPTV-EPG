@@ -3,30 +3,6 @@
   <channel id="112">
     <display-name>Channel 125</display-name>
   </channel>
-  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="112">
-    <title>Program</title>
-    <desc />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="112">
-    <title>Program</title>
-    <desc />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202150000 +0000" channel="112">
-    <title>Program</title>
-    <desc />
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="112">
-    <title>Program</title>
-    <desc />
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202170000 +0000" channel="112">
-    <title>Program</title>
-    <desc />
-  </programme>
-  <programme start="20261202170000 +0000" stop="20261202180000 +0000" channel="112">
-    <title>Program</title>
-    <desc />
-  </programme>
   <programme start="20261202180000 +0000" stop="20261202190000 +0000" channel="112">
     <title>Program</title>
     <desc />
@@ -380,6 +356,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261207123000 +0000" stop="20261207153000 +0000" channel="112">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207192600 +0000" channel="112">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />

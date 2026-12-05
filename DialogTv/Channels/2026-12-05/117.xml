@@ -3,21 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261202123500 +0000" stop="20261202140000 +0000" channel="117">
-    <title>The Love Guru</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971375?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202153500 +0000" channel="117">
-    <title>The 15:17 To Paris</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971376?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202153500 +0000" stop="20261202172000 +0000" channel="117">
-    <title>Man With No Past</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971377?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202172000 +0000" stop="20261202184500 +0000" channel="117">
     <title>Crawl</title>
     <desc />
@@ -367,5 +352,20 @@
     <title>Journey To The Center Of The Earth</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981256?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207153500 +0000" channel="117">
+    <title>Journey 2: The Mysterious Island</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971394?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153500 +0000" stop="20261207170500 +0000" channel="117">
+    <title>Neighbors</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981257?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207170500 +0000" stop="20261207191500 +0000" channel="117">
+    <title>It</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971751?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

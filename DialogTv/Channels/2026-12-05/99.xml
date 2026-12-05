@@ -3,36 +3,6 @@
   <channel id="99">
     <display-name>Channel 106</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202133000 +0000" channel="99">
-    <title>6 Mani Comedy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955022?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202143000 +0000" channel="99">
-    <title>Comedy La Trend</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951073?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202153000 +0000" channel="99">
-    <title>Star Comedy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951084?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202163000 +0000" channel="99">
-    <title>Vanthutaanya Vanthutaan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951074?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="99">
-    <title>Comedy Nights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951082?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202173000 +0000" stop="20261202183000 +0000" channel="99">
-    <title>Night Show Nagaichuvai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970860?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202213000 +0000" channel="99">
     <title>Vidiyum Varai Siringal</title>
     <desc />
@@ -527,5 +497,35 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951079?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207143000 +0000" channel="99">
+    <title>Comedy La Trend</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951073?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207153000 +0000" channel="99">
+    <title>Star Comedy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951084?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207163000 +0000" channel="99">
+    <title>Vanthutaanya Vanthutaan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951074?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207173000 +0000" channel="99">
+    <title>Comedy Nights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951082?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207173000 +0000" stop="20261207183000 +0000" channel="99">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951079?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207183000 +0000" stop="20261208003000 +0000" channel="99">
+    <title>Vidiyum Varai Siringal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951076?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

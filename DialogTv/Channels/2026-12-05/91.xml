@@ -3,16 +3,6 @@
   <channel id="91">
     <display-name>Channel 98</display-name>
   </channel>
-  <programme start="20261202115700 +0000" stop="20261202142500 +0000" channel="91">
-    <title>Heropanti</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971945?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202142500 +0000" stop="20261202171700 +0000" channel="91">
-    <title>Goliyon Ki Raasleela Ram-Leela</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971946?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202171700 +0000" stop="20261202194400 +0000" channel="91">
     <title>Action Jackson</title>
     <desc />
@@ -217,5 +207,15 @@
     <title>Ishaqzaade</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017237?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207142500 +0000" stop="20261207175100 +0000" channel="91">
+    <title>Ishq</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017238?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207175100 +0000" stop="20261207201500 +0000" channel="91">
+    <title>Maine Pyaar Kyun Kiya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017239?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

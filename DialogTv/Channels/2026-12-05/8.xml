@@ -3,55 +3,6 @@
   <channel id="8">
     <display-name>Channel 5</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202130000 +0000" channel="8">
-    <title>The Y Show</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/706552?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="8">
-    <title>Dawasa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952945?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="8">
-    <title>News 1St</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952832?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="8">
-    <title>Neela Samanalie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952814?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202150000 +0000" channel="8">
-    <title>Aaley</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957191?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="8">
-    <title>Mayavee</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957192?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="8">
-    <title>Ahankara Adare</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/759788?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="8">
-    <title>Prema Dadayama</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/753049?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="8">
-    <title>News 1St</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952832?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202170000 +0000" stop="20261202183000 +0000" channel="8">
-    <title>Muhunata Muhuna</title>
-    <desc />
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202232900 +0000" channel="8">
     <title>End Of Transmission</title>
     <desc />
@@ -705,5 +656,55 @@
     <title>The Y Show</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/706552?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="8">
+    <title>Dawasa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952945?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="8">
+    <title>News 1St</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952832?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="8">
+    <title>Neela Samanalie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952814?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="8">
+    <title>Aaley</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957191?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="8">
+    <title>Mayavee</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957192?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="8">
+    <title>Ahankara Adare</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/759788?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="8">
+    <title>Prema Dadayama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/753049?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="8">
+    <title>News 1St</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952832?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207183000 +0000" channel="8">
+    <title>Lunch Time Tv Night Rewind</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/963549?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207183000 +0000" stop="20261207232900 +0000" channel="8">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

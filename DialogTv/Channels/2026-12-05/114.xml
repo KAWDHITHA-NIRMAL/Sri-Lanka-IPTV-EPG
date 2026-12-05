@@ -3,21 +3,6 @@
   <channel id="114">
     <display-name>Channel 120</display-name>
   </channel>
-  <programme start="20261202121500 +0000" stop="20261202140000 +0000" channel="114">
-    <title>Forbidden Fruits</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970874?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202145000 +0000" channel="114">
-    <title>The Pitt S1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958542?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202145000 +0000" stop="20261202175000 +0000" channel="114">
-    <title>The Lord Of The Rings: The Two Towers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971629?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202175000 +0000" stop="20261202185000 +0000" channel="114">
     <title>The Gilded Age S4</title>
     <desc />
@@ -327,5 +312,25 @@
     <title>Transformers</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971747?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="114">
+    <title>The Gilded Age S4</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/963545?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207153000 +0000" channel="114">
+    <title>Primate</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/963220?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207171500 +0000" channel="114">
+    <title>Wanted</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/963655?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207171500 +0000" stop="20261207191500 +0000" channel="114">
+    <title>Not Without Hope</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967562?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

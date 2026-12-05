@@ -3,31 +3,6 @@
   <channel id="23">
     <display-name>Channel 29</display-name>
   </channel>
-  <programme start="20261202123000 +0000" stop="20261202140000 +0000" channel="23">
-    <title>Ven. Malimbada Pannasara Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36911?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="23">
-    <title>Ven. Delgoda Gnanasumana Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953019?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202155000 +0000" channel="23">
-    <title>Kelaniya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949699?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202155000 +0000" stop="20261202165000 +0000" channel="23">
-    <title>Ven. Hasalaka Seelawimala Thero - Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951707?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202165000 +0000" stop="20261202183000 +0000" channel="23">
-    <title>Dayakathawa Anumodana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965462?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202183000 +0000" stop="20261202193500 +0000" channel="23">
     <title>Ven. Kiriwattuduwe Ariyadassana Thero - Dharma Deshanaya</title>
     <desc />
@@ -677,5 +652,25 @@
     <title>Ven. Mirahawatte Pannasiri Thero - Dharma Deshanaya</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952860?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="23">
+    <title>Ven. Hasalaka Seelawimala Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951707?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207153000 +0000" channel="23">
+    <title>Youtube Link</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952819?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207163000 +0000" channel="23">
+    <title>Ven. Puhulwelle Sarada Thero - Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953013?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207183500 +0000" channel="23">
+    <title>Dayakathawa Anumodana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965462?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

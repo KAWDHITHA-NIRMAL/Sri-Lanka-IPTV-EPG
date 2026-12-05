@@ -3,16 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261202113000 +0000" stop="20261202143000 +0000" channel="19">
-    <title>Awarjana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971774?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202173000 +0000" channel="19">
-    <title>Wasana Wewa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971771?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202173000 +0000" stop="20261202203000 +0000" channel="19">
     <title>Mahogaya</title>
     <desc />
@@ -232,5 +222,15 @@
     <title>Nethu Piyana Thuru</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981065?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207173000 +0000" channel="19">
+    <title>Bala Binduma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981066?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207173000 +0000" stop="20261207203000 +0000" channel="19">
+    <title>Thimira</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981064?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

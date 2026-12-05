@@ -3,56 +3,6 @@
   <channel id="14">
     <display-name>Channel 20</display-name>
   </channel>
-  <programme start="20261202124000 +0000" stop="20261202130000 +0000" channel="14">
-    <title>Around The Ground</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956521?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="14">
-    <title>Siwdesa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957270?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="14">
-    <title>Get Real</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965805?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="14">
-    <title>Get Real</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965805?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202153000 +0000" channel="14">
-    <title>Prime Time News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/62947?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202160500 +0000" channel="14">
-    <title>First At 9</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956554?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202160500 +0000" stop="20261202163000 +0000" channel="14">
-    <title>World News - English</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957271?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="14">
-    <title>Nightly Business Report - English</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/146472?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="14">
-    <title>Nightly Business Report - Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/146472?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="14">
-    <title>Late Night News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957069?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261202180000 +0000" stop="20261202190000 +0000" channel="14">
     <title>Get Real</title>
     <desc />
@@ -967,5 +917,55 @@
     <title>Press Box</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957968?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="14">
+    <title>Siwdesa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957270?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="14">
+    <title>State Of The Nation</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956558?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="14">
+    <title>State Of The Nation</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956558?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="14">
+    <title>Prime Time News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/62947?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="14">
+    <title>Earth Tv</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958225?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207160500 +0000" channel="14">
+    <title>First At 9</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956554?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207160500 +0000" stop="20261207163000 +0000" channel="14">
+    <title>World News - English</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957271?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207173000 +0000" channel="14">
+    <title>Gen Xyz</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957963?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207173000 +0000" stop="20261207180000 +0000" channel="14">
+    <title>Late Night News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957069?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="14">
+    <title>Nature-Englis</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958226?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
