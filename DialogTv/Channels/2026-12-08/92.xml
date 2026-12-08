@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261204180000 +0000" stop="20261204210000 +0000" channel="92">
-    <title>Kho Gaye Hum Kahan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981232?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204210000 +0000" stop="20261205000000 +0000" channel="92">
-    <title>Wanted</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981233?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205030000 +0000" channel="92">
-    <title>Khalnayak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970705?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205030000 +0000" stop="20261205060000 +0000" channel="92">
-    <title>Nanhe Jaisalmer</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981613?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261205060000 +0000" stop="20261205090000 +0000" channel="92">
     <title>Kasoor</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Koyla</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971739?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261210000000 +0000" channel="92">
+    <title>Karz</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972333?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210000000 +0000" stop="20261210030000 +0000" channel="92">
+    <title>Phool Bane Angaray</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972334?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210060000 +0000" channel="92">
+    <title>URI: The Surgical Strike</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972335?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210060000 +0000" stop="20261210090000 +0000" channel="92">
+    <title>Bhabiji Ghar Par Hai!</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017029?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

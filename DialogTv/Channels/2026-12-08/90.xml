@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="90">
-    <title>Azad Desh Ka Andha Kanoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970558?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204200000 +0000" stop="20261204230000 +0000" channel="90">
-    <title>Krishna Arjun</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981673?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204230000 +0000" stop="20261205020000 +0000" channel="90">
-    <title>Jagan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960408?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205020000 +0000" stop="20261205050000 +0000" channel="90">
-    <title>Anokhi Ada (1973)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965883?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="90">
     <title>Mast</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Ranbanka</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/972331?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209230000 +0000" channel="90">
+    <title>Kusthi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972332?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261210020000 +0000" channel="90">
+    <title>Ishq Ki Aag</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966744?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210020000 +0000" stop="20261210050000 +0000" channel="90">
+    <title>Kundan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017020?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210081600 +0000" channel="90">
+    <title>Mast</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967205?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

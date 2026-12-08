@@ -3,41 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261204160300 +0000" stop="20261204183600 +0000" channel="101">
-    <title>Latchiyam - Oru Thayin Aasai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968557?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204183600 +0000" stop="20261204190000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204193000 +0000" stop="20261204214500 +0000" channel="101">
-    <title>Brother</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969219?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204214500 +0000" stop="20261204220000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261205013000 +0000" channel="101">
-    <title>Paapan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970818?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205013000 +0000" stop="20261205050000 +0000" channel="101">
-    <title>Kantara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981267?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261205050000 +0000" stop="20261205083000 +0000" channel="101">
     <title>Idhu Ennoda Jilla</title>
     <desc />
@@ -183,15 +148,20 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981281?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261208130000 +0000" stop="20261208160000 +0000" channel="101">
+  <programme start="20261208130000 +0000" stop="20261208160400 +0000" channel="101">
     <title>Demonte Colony 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981282?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261208160000 +0000" stop="20261208183000 +0000" channel="101">
+  <programme start="20261208160400 +0000" stop="20261208182000 +0000" channel="101">
     <title>Kalavani 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/968327?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261208182000 +0000" stop="20261208183000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261208183000 +0000" stop="20261208190000 +0000" channel="101">
     <title>Free Ticket</title>
@@ -203,10 +173,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261208193000 +0000" stop="20261208220000 +0000" channel="101">
+  <programme start="20261208193000 +0000" stop="20261208214400 +0000" channel="101">
     <title>Kathar Basha</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981283?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261208214400 +0000" stop="20261208220000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261208220000 +0000" stop="20261209010000 +0000" channel="101">
     <title>Lokpal</title>
@@ -247,5 +222,30 @@
     <title>Free Ticket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209193000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209220000 +0000" channel="101">
+    <title>Enai Nokki Payum Thotta</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968949?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261210010000 +0000" channel="101">
+    <title>Velan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017037?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261210040000 +0000" channel="101">
+    <title>Chiyaangal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017038?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210073000 +0000" channel="101">
+    <title>Maaman Magal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017039?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

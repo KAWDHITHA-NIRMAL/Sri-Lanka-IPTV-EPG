@@ -3,61 +3,6 @@
   <channel id="25">
     <display-name>Channel 31</display-name>
   </channel>
-  <programme start="20261204183000 +0000" stop="20261204233000 +0000" channel="25">
-    <title>National Anthem</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956856?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204233000 +0000" stop="20261204233300 +0000" channel="25">
-    <title>Channel Theme Song</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956455?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204233300 +0000" stop="20261205000500 +0000" channel="25">
-    <title>Morning Piritha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956459?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205000500 +0000" stop="20261205005200 +0000" channel="25">
-    <title>Buddha Wandana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/34358?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205005200 +0000" stop="20261205010000 +0000" channel="25">
-    <title>Fill With Gatha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/33391?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="25">
-    <title>Nigrodhabimana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/35471?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205013000 +0000" stop="20261205023000 +0000" channel="25">
-    <title>Indrakeelaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965920?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205023000 +0000" stop="20261205033000 +0000" channel="25">
-    <title>Dayakathwa Deshana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/34357?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205033000 +0000" stop="20261205043000 +0000" channel="25">
-    <title>Challenge</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957275?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205043000 +0000" stop="20261205050500 +0000" channel="25">
-    <title>Gewaththa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957086?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205050500 +0000" stop="20261205063000 +0000" channel="25">
-    <title>Gamin Gamata</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957117?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261205063000 +0000" stop="20261205073000 +0000" channel="25">
     <title>Sathisbodhipakshika</title>
     <desc />
@@ -642,5 +587,65 @@
     <title>National Anthem</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956856?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209233000 +0000" stop="20261209233300 +0000" channel="25">
+    <title>Channel Theme Song</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209233300 +0000" stop="20261210000500 +0000" channel="25">
+    <title>Morning Piritha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956459?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210000500 +0000" stop="20261210005200 +0000" channel="25">
+    <title>Buddha Wandana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/34358?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210005200 +0000" stop="20261210010000 +0000" channel="25">
+    <title>Fill With Gatha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/33391?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261210013000 +0000" channel="25">
+    <title>Nigrodhabimana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35471?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210013000 +0000" stop="20261210023000 +0000" channel="25">
+    <title>Prathyaweksha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/33390?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210023000 +0000" stop="20261210033000 +0000" channel="25">
+    <title>Arunella</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956456?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210033000 +0000" stop="20261210040000 +0000" channel="25">
+    <title>Craft Idea</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956484?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="25">
+    <title>Suwethi Arunella</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956457?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210053000 +0000" channel="25">
+    <title>Samapaththi Mulasita</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/38724?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210053000 +0000" stop="20261210063000 +0000" channel="25">
+    <title>Thathagatha Shri Saddarmaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956458?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210063000 +0000" stop="20261210073000 +0000" channel="25">
+    <title>Sathishbodhipakshika</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35111?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

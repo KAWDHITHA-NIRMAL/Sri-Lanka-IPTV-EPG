@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="95">
-    <title>Shankar Lal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981568?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204200000 +0000" stop="20261204223000 +0000" channel="95">
-    <title>Urimai Geetham</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981569?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261204223000 +0000" stop="20261205013000 +0000" channel="95">
-    <title>Sengathu Boomiyile</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981551?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205013000 +0000" stop="20261205043000 +0000" channel="95">
-    <title>Rasigan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981546?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261205043000 +0000" stop="20261205073000 +0000" channel="95">
     <title>Amma Vandhachu</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Kadal Pookal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017522?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209223000 +0000" channel="95">
+    <title>Pudhiya Vaarpugal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017519?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209223000 +0000" stop="20261210013000 +0000" channel="95">
+    <title>Yennamo Yedho</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017524?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210013000 +0000" stop="20261210043000 +0000" channel="95">
+    <title>Paarai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017525?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210073000 +0000" channel="95">
+    <title>Annan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017526?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
