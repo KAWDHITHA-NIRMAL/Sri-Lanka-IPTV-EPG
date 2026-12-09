@@ -3,31 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261205173000 +0000" stop="20261205203000 +0000" channel="19">
-    <title>Thimira</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981064?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205203000 +0000" stop="20261205233000 +0000" channel="19">
-    <title>Dedunu Sihina</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981420?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205233000 +0000" stop="20261206013000 +0000" channel="19">
-    <title>Nethu Piyana Thuru</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981065?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206013000 +0000" stop="20261206023000 +0000" channel="19">
-    <title>Rathana Suthra Deshanawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206023000 +0000" stop="20261206053000 +0000" channel="19">
-    <title>Bala Binduma</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981066?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261206053000 +0000" stop="20261206083000 +0000" channel="19">
     <title>Thimira</title>
     <desc />
@@ -232,5 +207,30 @@
     <title>Sodhuru Sithaththi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/960208?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210203000 +0000" stop="20261210233000 +0000" channel="19">
+    <title>Sisila Ima</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960371?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261211013000 +0000" channel="19">
+    <title>Ammai Doolai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972293?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211023000 +0000" channel="19">
+    <title>Rathana Suthra Deshanawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211053000 +0000" channel="19">
+    <title>Sihinayak Wage</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972013?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211083000 +0000" channel="19">
+    <title>Samanthanna</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017884?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

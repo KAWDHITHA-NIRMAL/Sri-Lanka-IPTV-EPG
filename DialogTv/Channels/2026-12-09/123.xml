@@ -3,48 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261205180000 +0000" stop="20261205210000 +0000" channel="123">
-    <title>Live UFC Fight Night - Adesanya vs Magomedov</title>
-    <desc />
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205213000 +0000" channel="123">
-    <title>ISL 2026-27 MD 8 - Odissa FC vs Bengaluru FC Highlights</title>
-    <desc />
-  </programme>
-  <programme start="20261205213000 +0000" stop="20261205223000 +0000" channel="123">
-    <title>UCL 2026-27 : League Phase MD 5 - MN Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970228?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205223000 +0000" stop="20261206003000 +0000" channel="123">
-    <title>Indian Super League 2026-27 East Bengal FC vs Punjab FC</title>
-    <desc />
-  </programme>
-  <programme start="20261206003000 +0000" stop="20261206013000 +0000" channel="123">
-    <title>WWE Evolve</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981357?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="123">
-    <title>ISL 2026-27 MD 8 - Inter Kashi vs Mohun Bagan Super Giant Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971476?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="123">
-    <title>ISL 2026-27 MD 8 - FC Goa vs Mumbai City FC Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971477?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206023000 +0000" stop="20261206060000 +0000" channel="123">
-    <title>Live DP World Tour 2027 Capital.com Australian Open</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972217?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206063000 +0000" channel="123">
-    <title>ISL 2026-27 MD 8 - Inter Kashi vs Mohun Bagan Super Giant Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971476?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261206063000 +0000" stop="20261206093000 +0000" channel="123">
     <title>UFC Fight Night - Adesanya vs Magomedov</title>
     <desc />
@@ -335,10 +293,12 @@
   <programme start="20261209013000 +0000" stop="20261209020000 +0000" channel="123">
     <title>UCL 2026-27 League Phase MD 6 Aston Villa vs Paris Saint-Germain Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018716?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209020000 +0000" stop="20261209023000 +0000" channel="123">
     <title>UCL 2026-27 League Phase MD 6 FC Barcelona vs Manchester City Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018717?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209023000 +0000" stop="20261209033000 +0000" channel="123">
     <title>WSL Replay 2026 - Phillipines Pro Finals Day</title>
@@ -351,6 +311,7 @@
   <programme start="20261209053000 +0000" stop="20261209063000 +0000" channel="123">
     <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209063000 +0000" stop="20261209073000 +0000" channel="123">
     <title>UFC FIGHT O'CLOCK 2.0 - FLYWEIGHT</title>
@@ -360,6 +321,7 @@
   <programme start="20261209073000 +0000" stop="20261209080000 +0000" channel="123">
     <title>UCL 2026-27 League Phase MD 6 FC Bayern Munchen vs SK Slavia Praha Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018719?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209080000 +0000" stop="20261209083000 +0000" channel="123">
     <title>UCL 2026-27 League Phase MD 6 Manchester United vs RB Leipzig Highlights</title>
@@ -372,6 +334,7 @@
   <programme start="20261209103000 +0000" stop="20261209110000 +0000" channel="123">
     <title>ISL 2026-27 MD 8 - North East United FC vs Chennaiyin FC Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018759?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209110000 +0000" stop="20261209133000 +0000" channel="123">
     <title>Live Indian Super League 2026-27 Odissa FC vs FC Goa</title>
@@ -385,14 +348,17 @@
   <programme start="20261209160000 +0000" stop="20261209164500 +0000" channel="123">
     <title>UCL 2026-27 League Phase MD 6 FC Barcelona vs Manchester City Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018717?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209164500 +0000" stop="20261209174500 +0000" channel="123">
     <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209174500 +0000" stop="20261209194500 +0000" channel="123">
     <title>Live UEFA Champions League 2026/27 Slovan Bratislava vs FC Shakhtar Donetsk</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018718?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209194500 +0000" stop="20261209200000 +0000" channel="123">
     <title>Snippets</title>
@@ -406,6 +372,7 @@
   <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="123">
     <title>UCL 2026-27 League Phase MD 6 FC Bayern Munchen vs SK Slavia Praha Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018719?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209223000 +0000" stop="20261210003000 +0000" channel="123">
     <title>UEFA Champions League 2026/27 Manchester United vs RB Leipzig</title>
@@ -440,6 +407,7 @@
   <programme start="20261210053000 +0000" stop="20261210063000 +0000" channel="123">
     <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261210063000 +0000" stop="20261210073000 +0000" channel="123">
     <title>UFC FIGHT O'CLOCK 2.0 - FLYWEIGHT</title>
@@ -477,9 +445,61 @@
   <programme start="20261210164500 +0000" stop="20261210174500 +0000" channel="123">
     <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261210174500 +0000" stop="20261210194500 +0000" channel="123">
     <title>Live UEFA Europa League 2026/27 Hapoel Beer-Sheva FC vs Juventus</title>
     <desc />
+  </programme>
+  <programme start="20261210194500 +0000" stop="20261210200000 +0000" channel="123">
+    <title>Snippets</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/938486?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210220000 +0000" channel="123">
+    <title>Live UEFA Europa League 2026/27 AC Milan vs Sunderland AFC</title>
+    <desc />
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 6 Borussia Dortmund vs FC Internazionale Milano Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261211003000 +0000" channel="123">
+    <title>UEFA Champions League 2026/27 Liverpool vs FC Porto Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211013000 +0000" channel="123">
+    <title>UFC 315 - Muhammad vs Della Maddalena</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017944?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 6 Hapoel Beer-Sheva FC vs Juventus Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 6 Jagiellonia Bialystok vs Crystal Palace FC Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="123">
+    <title>ISL 2026-27 MD 9 - Kerala Blasters FC vs Sporting Club Delhi Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="123">
+    <title>ISL 2026-27 MD 9 - Chennaiyin FC vs Churchill Brothers FC Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211053000 +0000" channel="123">
+    <title>UEFA Europa League 2026/27 AC Milan vs Sunderland AFC</title>
+    <desc />
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211063000 +0000" channel="123">
+    <title>UEL 2026-27 Highlightss s :League Phase MD6</title>
+    <desc />
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211073000 +0000" channel="123">
+    <title>UFC FIGHT O'CLOCK 2.0 - FLYWEIGHT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017941?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

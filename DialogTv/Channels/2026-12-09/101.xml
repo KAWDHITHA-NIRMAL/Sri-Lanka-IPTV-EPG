@@ -3,26 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261205163000 +0000" stop="20261205190000 +0000" channel="101">
-    <title>Regai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981270?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205220000 +0000" channel="101">
-    <title>Mersal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969220?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261206013000 +0000" channel="101">
-    <title>Saaho</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971136?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206013000 +0000" stop="20261206050000 +0000" channel="101">
-    <title>Kedi Billa Killadi Ranga</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981644?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261206050000 +0000" stop="20261206083000 +0000" channel="101">
     <title>Rathnam</title>
     <desc />
@@ -193,10 +173,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209160000 +0000" stop="20261209183000 +0000" channel="101">
+  <programme start="20261209160000 +0000" stop="20261209181300 +0000" channel="101">
     <title>F3 Fun And Frustration</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981288?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209181300 +0000" stop="20261209183000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209183000 +0000" stop="20261209190000 +0000" channel="101">
     <title>Free Ticket</title>
@@ -208,10 +193,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209193000 +0000" stop="20261209220000 +0000" channel="101">
+  <programme start="20261209193000 +0000" stop="20261209214200 +0000" channel="101">
     <title>Enai Nokki Payum Thotta</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/968949?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209214200 +0000" stop="20261209220000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209220000 +0000" stop="20261210010000 +0000" channel="101">
     <title>Velan</title>
@@ -252,5 +242,30 @@
     <title>Free Ticket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210193000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210220000 +0000" channel="101">
+    <title>Brother</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969219?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261211010000 +0000" channel="101">
+    <title>Gypsy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017390?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211040000 +0000" channel="101">
+    <title>Pudhupatti Ponnuthayi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211073000 +0000" channel="101">
+    <title>Mirchi Masala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018235?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

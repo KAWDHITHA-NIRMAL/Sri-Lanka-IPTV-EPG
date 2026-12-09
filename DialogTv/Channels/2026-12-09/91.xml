@@ -3,26 +3,6 @@
   <channel id="91">
     <display-name>Channel 98</display-name>
   </channel>
-  <programme start="20261205172500 +0000" stop="20261205202400 +0000" channel="91">
-    <title>Abcd 2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970624?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205202400 +0000" stop="20261205223400 +0000" channel="91">
-    <title>Abhimaan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017224?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205223400 +0000" stop="20261206010100 +0000" channel="91">
-    <title>Khoobsurat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017225?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206010100 +0000" stop="20261206035700 +0000" channel="91">
-    <title>Ek Tha Tiger</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017226?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261206035700 +0000" stop="20261206072500 +0000" channel="91">
     <title>Padmaavat</title>
     <desc />
@@ -153,35 +133,40 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209033000 +0000" stop="20261209063000 +0000" channel="91">
-    <title>Movie</title>
+  <programme start="20261209033000 +0000" stop="20261209064400 +0000" channel="91">
+    <title>Souten</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018806?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209063000 +0000" stop="20261209093000 +0000" channel="91">
-    <title>Movie</title>
+  <programme start="20261209064400 +0000" stop="20261209085300 +0000" channel="91">
+    <title>Shershaah</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018807?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209093000 +0000" stop="20261209123000 +0000" channel="91">
-    <title>Movie</title>
+  <programme start="20261209085300 +0000" stop="20261209114500 +0000" channel="91">
+    <title>Hadh Kar Di Aapne</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018808?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209123000 +0000" stop="20261209153000 +0000" channel="91">
-    <title>Movie</title>
+  <programme start="20261209114500 +0000" stop="20261209142500 +0000" channel="91">
+    <title>Daag: The Fire</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018809?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209153000 +0000" stop="20261209183000 +0000" channel="91">
-    <title>Movie</title>
+  <programme start="20261209142500 +0000" stop="20261209173200 +0000" channel="91">
+    <title>Welcome</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018810?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261209183000 +0000" stop="20261209213000 +0000" channel="91">
-    <title>Movie</title>
+  <programme start="20261209173200 +0000" stop="20261209202200 +0000" channel="91">
+    <title>Dhaai Akshar Prem Ke</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018811?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261209202200 +0000" stop="20261209213000 +0000" channel="91">
+    <title>Team 5</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018812?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261209213000 +0000" stop="20261210003000 +0000" channel="91">
     <title>Movie</title>
@@ -219,6 +204,26 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261210183000 +0000" stop="20261210213000 +0000" channel="91">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261211003000 +0000" channel="91">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211033000 +0000" channel="91">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211063000 +0000" channel="91">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211093000 +0000" channel="91">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />

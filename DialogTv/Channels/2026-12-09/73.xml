@@ -3,31 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261205171500 +0000" stop="20261205190000 +0000" channel="73">
-    <title>Liar Liar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971197?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205211500 +0000" channel="73">
-    <title>The Specialist</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981298?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261205211500 +0000" stop="20261206000000 +0000" channel="73">
-    <title>The Karate Kid</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981212?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206023000 +0000" channel="73">
-    <title>The Matrix</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981213?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261206023000 +0000" stop="20261206043000 +0000" channel="73">
-    <title>Honey</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261206043000 +0000" stop="20261206064500 +0000" channel="73">
     <title>The Specialist</title>
     <desc />
@@ -292,5 +267,35 @@
     <title>The Accused</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/972084?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210201500 +0000" stop="20261210221500 +0000" channel="73">
+    <title>Ice Castles</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970182?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261210221500 +0000" stop="20261211001500 +0000" channel="73">
+    <title>Gone Baby Gone</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1016984?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211001500 +0000" stop="20261211020000 +0000" channel="73">
+    <title>Puss In Boots</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971707?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211040000 +0000" channel="73">
+    <title>The Usual Suspects</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972300?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211060000 +0000" channel="73">
+    <title>Ice Castles</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970182?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211080000 +0000" channel="73">
+    <title>Gone Baby Gone</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1016984?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
