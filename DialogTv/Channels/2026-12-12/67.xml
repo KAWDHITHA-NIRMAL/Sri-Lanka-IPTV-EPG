@@ -3,64 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261208183000 +0000" stop="20261208193000 +0000" channel="67">
-    <title>Superbike Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981120?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261208193000 +0000" stop="20261208213000 +0000" channel="67">
-    <title>Eredivisie Soccer</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/151253?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="67">
-    <title>T20 Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261208220000 +0000" stop="20261208233000 +0000" channel="67">
-    <title>FIH Pro League</title>
-    <desc />
-  </programme>
-  <programme start="20261208233000 +0000" stop="20261209003000 +0000" channel="67">
-    <title>TNA Wrestling: Greatest Matches</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261209003000 +0000" stop="20261209014500 +0000" channel="67">
-    <title>Live - FIH Pro League</title>
-    <desc />
-  </programme>
-  <programme start="20261209014500 +0000" stop="20261209101500 +0000" channel="67">
-    <title>Test Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261209101500 +0000" stop="20261209120000 +0000" channel="67">
-    <title>AEW Collision</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981118?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261209120000 +0000" stop="20261209141500 +0000" channel="67">
-    <title>Live - BWF World Tour Badminton</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017937?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261209141500 +0000" stop="20261209150000 +0000" channel="67">
-    <title>Playing With Purpose</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017938?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261209150000 +0000" stop="20261209153000 +0000" channel="67">
-    <title>Cricket Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971864?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261209153000 +0000" stop="20261209163000 +0000" channel="67">
-    <title>Dutch League Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969133?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261209163000 +0000" stop="20261209183000 +0000" channel="67">
     <title>TNA Impact</title>
     <desc />
@@ -284,5 +226,85 @@
     <title>Showtime With Rohit Sharma</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/967705?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261213184500 +0000" stop="20261213204500 +0000" channel="67">
+    <title>Eredivisie Soccer</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/151253?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261213204500 +0000" stop="20261213220000 +0000" channel="67">
+    <title>TNA British Boot Camp</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019915?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261213220000 +0000" stop="20261213234500 +0000" channel="67">
+    <title>FIH Pro League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018842?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261213234500 +0000" stop="20261214003000 +0000" channel="67">
+    <title>TNA Wrestling</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214003000 +0000" stop="20261214021500 +0000" channel="67">
+    <title>Women's FIH Pro League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019269?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214021500 +0000" stop="20261214023000 +0000" channel="67">
+    <title>Showtime With Rohit Sharma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967705?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214023000 +0000" stop="20261214043000 +0000" channel="67">
+    <title>AEW Collision</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981118?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214043000 +0000" stop="20261214053000 +0000" channel="67">
+    <title>TNA Wrestling: Pehalwani Patakha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951496?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214053000 +0000" stop="20261214093000 +0000" channel="67">
+    <title>T20 Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="67">
+    <title>WWE LFG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951970?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="67">
+    <title>T20 Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214110000 +0000" stop="20261214124500 +0000" channel="67">
+    <title>Women's FIH Pro League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019269?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214124500 +0000" stop="20261214133000 +0000" channel="67">
+    <title>TNA Wrestling</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214133000 +0000" stop="20261214151500 +0000" channel="67">
+    <title>FIH Pro League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018842?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214151500 +0000" stop="20261214160000 +0000" channel="67">
+    <title>TNA Wrestling</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261214160000 +0000" stop="20261214174500 +0000" channel="67">
+    <title>Women's FIH Pro League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019269?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
