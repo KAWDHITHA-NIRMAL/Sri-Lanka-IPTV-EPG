@@ -3,36 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261210040000 +0000" stop="20261210073000 +0000" channel="101">
-    <title>Maaman Magal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017039?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261210073000 +0000" stop="20261210100000 +0000" channel="101">
-    <title>Dhuruvangal Pathinaaru</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017040?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261210100000 +0000" stop="20261210130000 +0000" channel="101">
-    <title>Officer On Duty</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017041?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261210130000 +0000" stop="20261210160000 +0000" channel="101">
-    <title>Varappogum 24 Manikkul</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970324?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261210160000 +0000" stop="20261210181800 +0000" channel="101">
-    <title>Operation Java</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017042?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261210181800 +0000" stop="20261210183000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261210183000 +0000" stop="20261210192700 +0000" channel="101">
     <title>Free Ticket</title>
     <desc />
@@ -272,5 +242,30 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215100000 +0000" channel="101">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215130000 +0000" channel="101">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215160000 +0000" channel="101">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261215160000 +0000" stop="20261215183000 +0000" channel="101">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261215183000 +0000" stop="20261215190000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
