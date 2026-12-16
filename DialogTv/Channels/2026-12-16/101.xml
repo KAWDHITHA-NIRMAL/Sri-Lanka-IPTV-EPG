@@ -3,26 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261213050000 +0000" stop="20261213101000 +0000" channel="101">
-    <title>Vilangu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018246?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213101000 +0000" stop="20261213130800 +0000" channel="101">
-    <title>Vikram Vedha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018247?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213130800 +0000" stop="20261213161000 +0000" channel="101">
-    <title>Kadaisi Nodigal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018248?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213161000 +0000" stop="20261213183000 +0000" channel="101">
-    <title>Kanaa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018249?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261213183000 +0000" stop="20261213190000 +0000" channel="101">
     <title>Free Ticket</title>
     <desc />
@@ -287,5 +267,30 @@
     <title>Khiladi Mrumagan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021305?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218100000 +0000" channel="101">
+    <title>Taana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021306?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218130000 +0000" channel="101">
+    <title>Kappal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021307?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218160000 +0000" channel="101">
+    <title>Tuck Jagadish</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021308?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218183000 +0000" channel="101">
+    <title>CBI 5</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021309?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

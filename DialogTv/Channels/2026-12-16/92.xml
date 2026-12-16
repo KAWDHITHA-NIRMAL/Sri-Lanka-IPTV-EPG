@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261213060000 +0000" stop="20261213090000 +0000" channel="92">
-    <title>Dil Chahta Hai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018165?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213090000 +0000" stop="20261213120000 +0000" channel="92">
-    <title>Main Khiladi Tu Anari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018166?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213150000 +0000" channel="92">
-    <title>Gulaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020793?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213150000 +0000" stop="20261213180000 +0000" channel="92">
-    <title>Mughal-E-Azam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018132?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="92">
     <title>Rascals</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Zindagi Na Milegi Dobara</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020403?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218120000 +0000" channel="92">
+    <title>Blurr</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020404?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218150000 +0000" channel="92">
+    <title>Gangubai Kathiawadi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020405?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218180000 +0000" channel="92">
+    <title>Singh Saab The Great</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019531?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218210000 +0000" channel="92">
+    <title>Zeher</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019524?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
