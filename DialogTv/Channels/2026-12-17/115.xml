@@ -3,16 +3,6 @@
   <channel id="115">
     <display-name>Channel 121</display-name>
   </channel>
-  <programme start="20261214054900 +0000" stop="20261214082600 +0000" channel="115">
-    <title>Ford V Ferrari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020820?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214082600 +0000" stop="20261214102500 +0000" channel="115">
-    <title>Speed</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018258?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214102500 +0000" stop="20261214120000 +0000" channel="115">
     <title>Encanto</title>
     <desc />
@@ -334,6 +324,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955124?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219063000 +0000" stop="20261219093000 +0000" channel="115">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955124?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219123000 +0000" channel="115">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955124?accessKey=WkVjNWNscFhORDBLCg==" />

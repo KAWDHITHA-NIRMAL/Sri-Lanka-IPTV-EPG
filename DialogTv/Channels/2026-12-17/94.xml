@@ -3,15 +3,6 @@
   <channel id="94">
     <display-name>Channel 101</display-name>
   </channel>
-  <programme start="20261214053000 +0000" stop="20261214073000 +0000" channel="94">
-    <title>Vikatan</title>
-    <desc />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214080000 +0000" channel="94">
-    <title>Rasika Rusika</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952492?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214080000 +0000" stop="20261214113000 +0000" channel="94">
     <title>Bharathan</title>
     <desc />
@@ -504,5 +495,20 @@
     <title>Parasuram</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022138?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219103000 +0000" channel="94">
+    <title>Thavamai Thavamirunthu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022139?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="94">
+    <title>Rukku Rukku Rukumani</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966237?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219143000 +0000" channel="94">
+    <title>Bhoologam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022140?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

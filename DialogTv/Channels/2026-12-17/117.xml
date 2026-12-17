@@ -3,16 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261214054000 +0000" stop="20261214073000 +0000" channel="117">
-    <title>Super 8</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018311?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214094000 +0000" channel="117">
-    <title>Indictment: The McMartin Trial</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965269?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214094000 +0000" stop="20261214122000 +0000" channel="117">
     <title>Path To War</title>
     <desc />
@@ -357,5 +347,20 @@
     <title>Ghost In The Shell</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017080?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073500 +0000" stop="20261219091000 +0000" channel="117">
+    <title>Starter For 10</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019544?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219091000 +0000" stop="20261219103500 +0000" channel="117">
+    <title>Life Support</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965892?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103500 +0000" stop="20261219121000 +0000" channel="117">
+    <title>Nacho Libre</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972113?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

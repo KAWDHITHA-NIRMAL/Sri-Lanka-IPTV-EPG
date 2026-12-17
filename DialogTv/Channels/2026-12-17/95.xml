@@ -3,16 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261214043000 +0000" stop="20261214073000 +0000" channel="95">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214103000 +0000" channel="95">
-    <title>Namma Veetu Kalyanam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020877?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103000 +0000" stop="20261214133000 +0000" channel="95">
     <title>En Bommakkutti Ammavukku</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Nadigan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020939?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219103000 +0000" channel="95">
+    <title>Janakiraman</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020940?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219133000 +0000" channel="95">
+    <title>Nootrenbathu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020941?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

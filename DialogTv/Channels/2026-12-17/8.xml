@@ -3,36 +3,6 @@
   <channel id="8">
     <display-name>Channel 5</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214070000 +0000" channel="8">
-    <title>Lunch Time News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965440?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214080000 +0000" channel="8">
-    <title>Lunch Time TV</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952949?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214080000 +0000" stop="20261214093000 +0000" channel="8">
-    <title>Neela Pabalu Mula Sita</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952815?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="8">
-    <title>Podi Dagaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952943?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="8">
-    <title>Pink Panther</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965448?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="8">
-    <title>Garfield</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50764?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="8">
     <title>Giripura Aththo</title>
     <desc />
@@ -827,5 +797,10 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219113000 +0000" channel="8">
+    <title>Sirasa Chart Show</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952812?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

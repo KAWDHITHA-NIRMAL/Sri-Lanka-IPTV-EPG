@@ -3,16 +3,6 @@
   <channel id="74">
     <display-name>Channel 81</display-name>
   </channel>
-  <programme start="20261214062200 +0000" stop="20261214081800 +0000" channel="74">
-    <title>Ghostbusters: Afterlife</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018798?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214081800 +0000" stop="20261214100200 +0000" channel="74">
-    <title>Bloodshot</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981453?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214100200 +0000" stop="20261214114000 +0000" channel="74">
     <title>Venom: The Last Dance</title>
     <desc />
@@ -357,5 +347,20 @@
     <title>Hijack (1971)</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969009?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219063900 +0000" stop="20261219082300 +0000" channel="74">
+    <title>Bloodshot</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981453?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219082300 +0000" stop="20261219101100 +0000" channel="74">
+    <title>Kraven The Hunter</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018789?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219101100 +0000" stop="20261219115100 +0000" channel="74">
+    <title>I Know What You Did Last Summer</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971921?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

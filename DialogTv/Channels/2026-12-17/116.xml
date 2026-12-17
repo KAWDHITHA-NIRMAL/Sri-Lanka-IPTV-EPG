@@ -3,21 +3,6 @@
   <channel id="116">
     <display-name>Channel 122</display-name>
   </channel>
-  <programme start="20261214050500 +0000" stop="20261214065500 +0000" channel="116">
-    <title>The Pension Heist</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020682?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214065500 +0000" stop="20261214083500 +0000" channel="116">
-    <title>Love At First Fight</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981629?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214083500 +0000" stop="20261214100000 +0000" channel="116">
-    <title>Through Rocks and Clouds</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018274?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214100000 +0000" stop="20261214113000 +0000" channel="116">
     <title>Confetti</title>
     <desc />
@@ -367,5 +352,15 @@
     <title>The Village of the Cursed</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981344?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073500 +0000" stop="20261219092500 +0000" channel="116">
+    <title>The Cuban</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020717?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219092500 +0000" stop="20261219112500 +0000" channel="116">
+    <title>Nick-Off Duty</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981105?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

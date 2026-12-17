@@ -3,26 +3,6 @@
   <channel id="15">
     <display-name>Channel 21</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214070000 +0000" channel="15">
-    <title>Siyatha News-Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956837?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214073000 +0000" channel="15">
-    <title>Lunch Time Music</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965842?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214090000 +0000" channel="15">
-    <title>Olamola Pure Ekapokurata</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981077?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214103000 +0000" channel="15">
-    <title>Sanda Hangila Ekapokurata</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981070?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103000 +0000" stop="20261214113000 +0000" channel="15">
     <title>Studio One</title>
     <desc />
@@ -516,5 +496,10 @@
     <title>Siyatha News-Live</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956837?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219123000 +0000" channel="15">
+    <title>7th ODI Rti- Series Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970826?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

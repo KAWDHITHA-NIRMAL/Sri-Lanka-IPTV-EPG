@@ -3,16 +3,6 @@
   <channel id="114">
     <display-name>Channel 120</display-name>
   </channel>
-  <programme start="20261214044500 +0000" stop="20261214070000 +0000" channel="114">
-    <title>A Star Is Born</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018511?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214093500 +0000" channel="114">
-    <title>Harry Potter And The Goblet Of Fire</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972106?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214093500 +0000" stop="20261214112000 +0000" channel="114">
     <title>Ghost Town</title>
     <desc />
@@ -362,5 +352,20 @@
     <title>How To Train Your Dragon: The Hidden World</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020725?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219081500 +0000" stop="20261219084000 +0000" channel="114">
+    <title>Hollywood On Set S1</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956503?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219084000 +0000" stop="20261219104500 +0000" channel="114">
+    <title>Stardust</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020433?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219104500 +0000" stop="20261219130000 +0000" channel="114">
+    <title>Harry Potter And The Order Of The Phoenix</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018991?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

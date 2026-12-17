@@ -3,16 +3,6 @@
   <channel id="112">
     <display-name>Channel 125</display-name>
   </channel>
-  <programme start="20261214053100 +0000" stop="20261214070000 +0000" channel="112">
-    <title>Bad Connection</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020824?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214091200 +0000" channel="112">
-    <title>Dead Poets Society</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020107?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214091200 +0000" stop="20261214110800 +0000" channel="112">
     <title>The Captain</title>
     <desc />
@@ -304,6 +294,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219063000 +0000" stop="20261219093000 +0000" channel="112">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219123000 +0000" channel="112">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />

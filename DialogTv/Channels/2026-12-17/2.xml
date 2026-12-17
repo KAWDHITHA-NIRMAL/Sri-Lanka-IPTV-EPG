@@ -3,46 +3,6 @@
   <channel id="2">
     <display-name>Channel 12</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214070000 +0000" channel="2">
-    <title>News - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214082500 +0000" channel="2">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956810?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214082500 +0000" stop="20261214083000 +0000" channel="2">
-    <title>News - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214090000 +0000" channel="2">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956810?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="2">
-    <title>NHK Documentary</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956803?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214102500 +0000" channel="2">
-    <title>Sea So</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017751?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214102500 +0000" stop="20261214103000 +0000" channel="2">
-    <title>News - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="2">
-    <title>Apple Adipada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018715?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="2">
     <title>Kubichchi</title>
     <desc />
@@ -851,5 +811,39 @@
     <title>News - Live</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="2">
+    <title>Documentary</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981068?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="2">
+    <title>Didulana Mawatha - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017758?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="2">
+    <title>Musical Programme</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957975?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="2">
+    <title>Rataa - Magazine</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020594?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219103000 +0000" channel="2">
+    <title>Senehase Nawathena</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021215?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="2">
+    <title>Sukkanama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021216?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="2">
+    <title>Dheertha</title>
+    <desc />
   </programme>
 </tv>

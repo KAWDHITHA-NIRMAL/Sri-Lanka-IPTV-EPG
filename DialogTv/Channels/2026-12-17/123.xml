@@ -3,24 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214073000 +0000" channel="123">
-    <title>UFC 335 - Oliveira vs Lopes</title>
-    <desc />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214083000 +0000" channel="123">
-    <title>WWE Evolve 30 Mins</title>
-    <desc />
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214103000 +0000" channel="123">
-    <title>Indian Super League 2026-27 NorthEast United FC vs Chennaiyin FC</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018911?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="123">
-    <title>UCL 2026-27 Magazine Programme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950123?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="123">
     <title>UEL/UECL 2026-27 Magazine Programme</title>
     <desc />
@@ -520,5 +502,23 @@
     <title>UFC FIGHT O'CLOCK 2.0 - BANTAMWEIGHT</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020994?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="123">
+    <title>WWE Evolve 30 Mins</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021209?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219103000 +0000" channel="123">
+    <title>UEFA Champions League 2026/27 Borussia Dortmund vs FC Internazionale Milano</title>
+    <desc />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="123">
+    <title>ISL 2026-27 MD 10 - Bengaluru FC vs East Bengal FCHighlights</title>
+    <desc />
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="123">
+    <title>UEFA Champions League 2026/27 Arsenal FC vs Real Madrid</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019424?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

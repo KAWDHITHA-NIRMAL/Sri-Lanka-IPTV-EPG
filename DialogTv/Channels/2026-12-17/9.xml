@@ -3,21 +3,6 @@
   <channel id="9">
     <display-name>Channel 6</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214073000 +0000" channel="9">
-    <title>Retro Ragangal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/52087?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214074500 +0000" channel="9">
-    <title>News 1st</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952854?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214074500 +0000" stop="20261214110000 +0000" channel="9">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966631?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="9">
     <title>Toon Time</title>
     <desc />
@@ -720,5 +705,10 @@
     <title>Weekend Morning Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022016?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219120000 +0000" channel="9">
+    <title>Weekend Afternoon Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022017?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,16 +3,6 @@
   <channel id="87">
     <display-name>Channel 94</display-name>
   </channel>
-  <programme start="20261214043000 +0000" stop="20261214074000 +0000" channel="87">
-    <title>Lamhe</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018455?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214074000 +0000" stop="20261214103000 +0000" channel="87">
-    <title>Baabul</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018456?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103000 +0000" stop="20261214125500 +0000" channel="87">
     <title>No Problem</title>
     <desc />
@@ -262,5 +252,15 @@
     <title>Namak Halaal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219070500 +0000" stop="20261219095000 +0000" channel="87">
+    <title>777 Charlie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020639?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219095000 +0000" stop="20261219115500 +0000" channel="87">
+    <title>Dhoom</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020640?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

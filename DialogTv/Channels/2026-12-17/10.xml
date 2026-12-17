@@ -3,26 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214070000 +0000" channel="10">
-    <title>Lunch Time News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954663?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214080000 +0000" channel="10">
-    <title>Hitha Langa Hinahuna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965457?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214080000 +0000" stop="20261214090000 +0000" channel="10">
-    <title>Alone Australia</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/962777?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="10">
-    <title>Recipe Of The Year</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981073?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214100000 +0000" stop="20261214130000 +0000" channel="10">
     <title>Tamil Movie</title>
     <desc />
@@ -547,5 +527,20 @@
     <title>Shaun Micallef'S Origin Odyssey - Michael Wippa Wipfli</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981427?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="10">
+    <title>Our Medicine</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955306?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219093000 +0000" channel="10">
+    <title>Kindurangana Drama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965065?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219123000 +0000" channel="10">
+    <title>Tamil Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962780?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

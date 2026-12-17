@@ -3,26 +3,6 @@
   <channel id="58">
     <display-name>Channel 64</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214080000 +0000" channel="58">
-    <title>Pitmasters</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020460?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214080000 +0000" stop="20261214083000 +0000" channel="58">
-    <title>Say Yes To The Dress UK</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981123?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="58">
-    <title>Food Paradise</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/137663?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="58">
-    <title>Say Yes: Wedding SOS</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970699?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103000 +0000" stop="20261214113000 +0000" channel="58">
     <title>Harry Potter: Wizards of Baking</title>
     <desc />
@@ -627,5 +607,25 @@
     <title>Growing Floret</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/967048?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="58">
+    <title>Restaurant: Impossible</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/871443?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219093000 +0000" channel="58">
+    <title>Food Paradise</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/137663?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219103000 +0000" channel="58">
+    <title>Say Yes To The Dress</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949721?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="58">
+    <title>Harry Potter: Wizards of Baking</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972353?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

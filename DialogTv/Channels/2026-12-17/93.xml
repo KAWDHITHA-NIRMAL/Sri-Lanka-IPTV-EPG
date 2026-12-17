@@ -3,16 +3,6 @@
   <channel id="93">
     <display-name>Channel 100</display-name>
   </channel>
-  <programme start="20261214040000 +0000" stop="20261214070000 +0000" channel="93">
-    <title>Padayottam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019372?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214070000 +0000" stop="20261214100000 +0000" channel="93">
-    <title>Vellivizha Nayagan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019373?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214100000 +0000" stop="20261214123000 +0000" channel="93">
     <title>Dejavu</title>
     <desc />
@@ -477,5 +467,10 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219123000 +0000" channel="93">
+    <title>U Turn</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020674?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

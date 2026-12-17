@@ -3,36 +3,6 @@
   <channel id="60">
     <display-name>Channel 60</display-name>
   </channel>
-  <programme start="20261214055700 +0000" stop="20261214064100 +0000" channel="60">
-    <title>Animal Fight Club</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950443?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214064100 +0000" stop="20261214072800 +0000" channel="60">
-    <title>Savage Kingdom Compilations:</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017454?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214072800 +0000" stop="20261214081600 +0000" channel="60">
-    <title>Killer Safari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950442?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214081600 +0000" stop="20261214090300 +0000" channel="60">
-    <title>Lion Brothers: Cubs To Kings</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214090300 +0000" stop="20261214094600 +0000" channel="60">
-    <title>Sri Lanka: Leopard Dynasty</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952476?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214094600 +0000" stop="20261214103300 +0000" channel="60">
-    <title>Africa's Deadliest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103300 +0000" stop="20261214111700 +0000" channel="60">
     <title>Death At The River</title>
     <desc />
@@ -697,5 +667,25 @@
     <title>Cheetah Speed Trap</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/967094?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="60">
+    <title>The Pack</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950128?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219093000 +0000" channel="60">
+    <title>Wild Transylvania: Dracula's Hidden Kingdom</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950461?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219103000 +0000" channel="60">
+    <title>Animal Fight Club</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950443?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="60">
+    <title>Lion Dynasty</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950445?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

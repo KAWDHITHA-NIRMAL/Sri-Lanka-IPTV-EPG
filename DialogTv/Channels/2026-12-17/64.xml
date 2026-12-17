@@ -3,14 +3,6 @@
   <channel id="64">
     <display-name>Channel 71</display-name>
   </channel>
-  <programme start="20261214053000 +0000" stop="20261214083000 +0000" channel="64">
-    <title>Live DP World Women's U19 Asia Cup 2026 Sri Lanka vs UAE</title>
-    <desc />
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214090000 +0000" channel="64">
-    <title>DP World Women's U19 Asia Cup 2026 : India vs Pakistan Highlights</title>
-    <desc />
-  </programme>
   <programme start="20261214090000 +0000" stop="20261214123000 +0000" channel="64">
     <title>Live DP World Women's U19 Asia Cup 2026 Bangladesh vs Nepal</title>
     <desc />
@@ -591,5 +583,33 @@
     <title>DP World Asia Cup 2025: Final - India vs Pakistan Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021020?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="64">
+    <title>DP World Men's Rising Stars Asia Cup 2026 : India A vs Nepal Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017863?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="64">
+    <title>DP World Men's Rising Stars Asia Cup 2026 : India A vs UAE Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017864?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219093000 +0000" channel="64">
+    <title>DP World Men's Asia Cup Rising Stars 2026 Final : Sri Lanka A vs Pakistan A Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971904?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="64">
+    <title>DP World Women's U19 Asia Cup 2026 : SF1 Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="64">
+    <title>DP World Women's U19 Asia Cup 2026 : SF2 Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="64">
+    <title>DP World Men's Rising Stars Asia Cup 2026 : India A vs UAE Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017864?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

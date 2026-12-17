@@ -3,26 +3,6 @@
   <channel id="27">
     <display-name>Channel 33</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214073000 +0000" channel="27">
-    <title>Dayakathwa Deshana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952928?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214083000 +0000" channel="27">
-    <title>Swakkatha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952929?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="27">
-    <title>Pabasakara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965468?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="27">
-    <title>Asirimath Maggama Nikaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965467?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103000 +0000" stop="20261214113000 +0000" channel="27">
     <title>Sampasadhini</title>
     <desc />
@@ -612,5 +592,30 @@
     <title>Dayakathwa Deshana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952928?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="27">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952841?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219083000 +0000" channel="27">
+    <title>Sasaraka Gamana Nawathana Nuwana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952925?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219093000 +0000" channel="27">
+    <title>Pujacha Pujaniyanan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952926?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219103000 +0000" channel="27">
+    <title>Nuwanesa Padana Siri Sadhaham</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/769603?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="27">
+    <title>Sampasadhini</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952905?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

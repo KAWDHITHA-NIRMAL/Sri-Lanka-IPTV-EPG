@@ -3,31 +3,6 @@
   <channel id="1">
     <display-name>Channel 11</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214073000 +0000" channel="1">
-    <title>Sindu Choice</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/750866?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214080000 +0000" channel="1">
-    <title>Me Wasantha Kalayai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965431?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214080000 +0000" stop="20261214083000 +0000" channel="1">
-    <title>Api Api Wage</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957035?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="1">
-    <title>World Wide</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956323?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="1">
-    <title>Kandula</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965432?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214103000 +0000" stop="20261214113000 +0000" channel="1">
     <title>Tharusakmana</title>
     <desc />
@@ -672,5 +647,20 @@
     <title>Sindu Choice</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/750866?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219100000 +0000" channel="1">
+    <title>Me Wasantha Kalayai -  Back to Back</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965434?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="1">
+    <title>Mathaka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/954880?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="1">
+    <title>Suwa Arana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957193?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

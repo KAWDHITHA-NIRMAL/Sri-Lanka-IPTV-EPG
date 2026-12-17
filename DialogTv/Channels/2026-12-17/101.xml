@@ -3,16 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261214040000 +0000" stop="20261214073000 +0000" channel="101">
-    <title>Power</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020846?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214073000 +0000" stop="20261214100000 +0000" channel="101">
-    <title>Thirunaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020847?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214100000 +0000" stop="20261214130000 +0000" channel="101">
     <title>Endrendrum Punnagai</title>
     <desc />
@@ -297,5 +287,15 @@
     <title>Chinna Thambi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021313?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219100000 +0000" channel="101">
+    <title>Sowkarpettai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219130000 +0000" channel="101">
+    <title>Mirugaa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021315?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

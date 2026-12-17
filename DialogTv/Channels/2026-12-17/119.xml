@@ -3,23 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261214045000 +0000" stop="20261214064000 +0000" channel="119">
-    <title>Champions Cup Montpellier v Bulls</title>
-    <desc />
-  </programme>
-  <programme start="20261214064000 +0000" stop="20261214071000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2012 - France v England</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960946?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214071000 +0000" stop="20261214090000 +0000" channel="119">
-    <title>Champions Cup Exeter v Connacht</title>
-    <desc />
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214105000 +0000" channel="119">
-    <title>Champions Cup Bordeaux Begles v Stormers</title>
-    <desc />
-  </programme>
   <programme start="20261214105000 +0000" stop="20261214112000 +0000" channel="119">
     <title>5 and 6 Nations Classics 2001 - Ireland v France</title>
     <desc />
@@ -436,5 +419,29 @@
     <title>Champions Cup Bordeaux Begles v Stormers</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022166?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219075000 +0000" stop="20261219080000 +0000" channel="119">
+    <title>Premier Sports Extra Premier Sports Extra</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/714028?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="119">
+    <title>Top 14 Highlights Round 11</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017845?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="119">
+    <title>Gallagher Premiership Gallagher Premiership</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2004 - Ireland v Scotland</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020716?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219112000 +0000" channel="119">
+    <title>United Rugby Championship Munster v Scarlets</title>
+    <desc />
   </programme>
 </tv>

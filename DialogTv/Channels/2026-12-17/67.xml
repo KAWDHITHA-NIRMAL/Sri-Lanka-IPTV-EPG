@@ -3,21 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261214053000 +0000" stop="20261214093000 +0000" channel="67">
-    <title>T20 Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="67">
-    <title>WWE LFG</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951970?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="67">
-    <title>T20 Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214110000 +0000" stop="20261214124500 +0000" channel="67">
     <title>Women's FIH Pro League</title>
     <desc />
@@ -312,5 +297,10 @@
     <title>Test Cricket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219120000 +0000" channel="67">
+    <title>Big Bash League Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020300?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,21 +3,6 @@
   <channel id="6">
     <display-name>Channel 16</display-name>
   </channel>
-  <programme start="20261214063000 +0000" stop="20261214071000 +0000" channel="6">
-    <title>Mid-Day News Bulletin Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/768122?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214071000 +0000" stop="20261214103000 +0000" channel="6">
-    <title>Thittam Irandu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954660?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214105500 +0000" channel="6">
-    <title>Soortin Martin</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957945?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214105500 +0000" stop="20261214112500 +0000" channel="6">
     <title>Zoom The White Dolphin</title>
     <desc />
@@ -667,5 +652,15 @@
     <title>Mid-Day News Bulletin Live</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/768122?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219071000 +0000" stop="20261219100000 +0000" channel="6">
+    <title>Kshama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981669?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219112500 +0000" channel="6">
+    <title>Tea Party</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956765?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

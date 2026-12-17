@@ -3,21 +3,6 @@
   <channel id="38">
     <display-name>Channel 44</display-name>
   </channel>
-  <programme start="20261214060000 +0000" stop="20261214080000 +0000" channel="38">
-    <title>Bloomberg: The Opening Trade</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965793?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214080000 +0000" stop="20261214090000 +0000" channel="38">
-    <title>The Pulse with Francine Lacqua</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965497?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="38">
-    <title>Bloomberg Brief</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965539?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214100000 +0000" stop="20261214130000 +0000" channel="38">
     <title>Bloomberg Surveillance</title>
     <desc />
@@ -492,5 +477,40 @@
     <title>The Mishal Husain Show</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965500?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="38">
+    <title>Bloomberg Wall Street Week</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956538?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="38">
+    <title>Bloomberg Originals</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965501?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="38">
+    <title>Posthuman</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965491?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="38">
+    <title>Bloomberg New Economy: Thriving In An Age Of Extremes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965502?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="38">
+    <title>The Mishal Husain Show</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965500?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="38">
+    <title>Bloomberg Wall Street Week</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956538?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="38">
+    <title>Bloomberg This Weekend</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965503?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
