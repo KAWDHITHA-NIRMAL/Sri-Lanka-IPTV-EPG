@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261213170000 +0000" stop="20261213200000 +0000" channel="90">
-    <title>Bloody Mary</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018213?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213200000 +0000" stop="20261213230000 +0000" channel="90">
-    <title>Badmash No.1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018214?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213230000 +0000" stop="20261214020000 +0000" channel="90">
-    <title>Khatarnak Khel</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018441?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214020000 +0000" stop="20261214050000 +0000" channel="90">
-    <title>Sweekar Kiya Maine</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970556?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214050000 +0000" stop="20261214080000 +0000" channel="90">
     <title>Anari Ishq</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>100 Days Of Love</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020369?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218230000 +0000" channel="90">
+    <title>Aar Ya Paar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020370?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="90">
+    <title>Daring Aashique</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020628?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="90">
+    <title>Teri Kasam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020675?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="90">
+    <title>Mela</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020676?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

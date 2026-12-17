@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261213170000 +0000" stop="20261213200000 +0000" channel="95">
-    <title>Pokiri Raja</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018155?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213200000 +0000" stop="20261213223000 +0000" channel="95">
-    <title>Oru Kaidhiyin Diary</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018159?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261213223000 +0000" stop="20261214013000 +0000" channel="95">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214013000 +0000" stop="20261214043000 +0000" channel="95">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214043000 +0000" stop="20261214073000 +0000" channel="95">
     <title>Movie</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Engeyo Ketta Kural</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218223000 +0000" channel="95">
+    <title>Udhiri Pookal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020932?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261219013000 +0000" channel="95">
+    <title>Janvury One</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020937?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219043000 +0000" channel="95">
+    <title>Doss</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020938?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219073000 +0000" channel="95">
+    <title>Nadigan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020939?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
