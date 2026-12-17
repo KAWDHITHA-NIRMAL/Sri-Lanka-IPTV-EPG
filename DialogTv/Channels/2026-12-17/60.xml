@@ -3,51 +3,6 @@
   <channel id="60">
     <display-name>Channel 60</display-name>
   </channel>
-  <programme start="20261214103300 +0000" stop="20261214111700 +0000" channel="60">
-    <title>Death At The River</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964448?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214111700 +0000" stop="20261214120400 +0000" channel="60">
-    <title>Animal Fight Club</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950443?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214120400 +0000" stop="20261214125100 +0000" channel="60">
-    <title>Katavi: Africa's Fallen Paradise</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950465?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214125100 +0000" stop="20261214133600 +0000" channel="60">
-    <title>Serengeti Speed Queen</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955933?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214133600 +0000" stop="20261214142700 +0000" channel="60">
-    <title>Africa's Deadliest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214142700 +0000" stop="20261214152200 +0000" channel="60">
-    <title>Big Cat Games</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953468?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214152200 +0000" stop="20261214161500 +0000" channel="60">
-    <title>Creative Killers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950127?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214161500 +0000" stop="20261214165900 +0000" channel="60">
-    <title>Wild Transylvania Dracula's Hidden Kingdom</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020827?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214165900 +0000" stop="20261214174600 +0000" channel="60">
-    <title>Mashatu: Land Of Leopard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/791189?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214174600 +0000" stop="20261214183200 +0000" channel="60">
     <title>Africa's Deadliest</title>
     <desc />
@@ -687,5 +642,45 @@
     <title>Lion Dynasty</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950445?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219123000 +0000" channel="60">
+    <title>Strangest Nature</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/963195?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219133000 +0000" channel="60">
+    <title>Wild Science</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219143000 +0000" channel="60">
+    <title>Africa's Deadliest</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219153000 +0000" channel="60">
+    <title>Cheetah The Masai Brotherhood</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950452?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219163000 +0000" channel="60">
+    <title>Predator V Prey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950447?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219173000 +0000" channel="60">
+    <title>Malika - Leopard Huntress</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953736?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219183000 +0000" channel="60">
+    <title>Africa's Deadliest</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219193000 +0000" channel="60">
+    <title>The Way Of The Cheetah</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950481?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

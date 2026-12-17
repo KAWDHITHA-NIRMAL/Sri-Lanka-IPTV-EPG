@@ -3,34 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261214105000 +0000" stop="20261214112000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2001 - Ireland v France</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/963665?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214112000 +0000" stop="20261214131000 +0000" channel="119">
-    <title>Champions Cup Racing 92 v Gloucester</title>
-    <desc />
-  </programme>
-  <programme start="20261214131000 +0000" stop="20261214150000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ulster v Bayonne</title>
-    <desc />
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214165000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ospreys v Harlequins</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020754?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214165000 +0000" stop="20261214172000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 1990 - Scotland v England</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965950?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214172000 +0000" stop="20261214175000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2007 - Italy v France</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954375?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214175000 +0000" stop="20261214194000 +0000" channel="119">
     <title>Champions Cup Stade Francais v Northampton</title>
     <desc />
@@ -442,6 +414,28 @@
   </programme>
   <programme start="20261219093000 +0000" stop="20261219112000 +0000" channel="119">
     <title>United Rugby Championship Munster v Scarlets</title>
+    <desc />
+  </programme>
+  <programme start="20261219112000 +0000" stop="20261219131000 +0000" channel="119">
+    <title>United Rugby Championship Ulster v Ospreys</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020710?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219131000 +0000" stop="20261219150000 +0000" channel="119">
+    <title>Gallagher Premiership Newcastle v Bath</title>
+    <desc />
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="119">
+    <title>Live Gallagher Premiership Leicester v Sale</title>
+    <desc />
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219172500 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2007 - Scotland v Italy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219172500 +0000" stop="20261219193000 +0000" channel="119">
+    <title>Live Gallagher Premiership Northampton v Exeter</title>
     <desc />
   </programme>
 </tv>

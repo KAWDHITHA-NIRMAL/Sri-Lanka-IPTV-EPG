@@ -3,43 +3,6 @@
   <channel id="121">
     <display-name>Channel 127</display-name>
   </channel>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="121">
-    <title>Live FIH Pro League 2026-27 NED v BEL</title>
-    <desc />
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="121">
-    <title>PL Highlights Aston villa v Chelsea</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019415?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214153000 +0000" channel="121">
-    <title>Live FIH Pro League 2026-27 NED v BEL</title>
-    <desc />
-  </programme>
-  <programme start="20261214153000 +0000" stop="20261214154500 +0000" channel="121">
-    <title>PL Highlights Bournemouth v Liverpool</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970340?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214154500 +0000" stop="20261214160000 +0000" channel="121">
-    <title>PL Highlights Liverpool v Nottm Forest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950982?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214160000 +0000" stop="20261214180000 +0000" channel="121">
-    <title>Live FIH Pro League 2026-27 ESP v GER</title>
-    <desc />
-  </programme>
-  <programme start="20261214180000 +0000" stop="20261214181500 +0000" channel="121">
-    <title>PL Highlights Liverpool v Leeds United</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972187?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214181500 +0000" stop="20261214183000 +0000" channel="121">
-    <title>PL Highlights Man City v Chelsea</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972186?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214183000 +0000" stop="20261214184500 +0000" channel="121">
     <title>PL Highlights Arsenal v Bournemouth</title>
     <desc />
@@ -1201,5 +1164,32 @@
     <title>PL Highlights Tottenham Hotspur v Liverpool</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1019684?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219122000 +0000" channel="121">
+    <title>Premier League Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967481?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219122000 +0000" stop="20261219143000 +0000" channel="121">
+    <title>Live PL 2026-27 Brentford v Newcastle</title>
+    <desc />
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219145000 +0000" channel="121">
+    <title>Premier League Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967481?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219145000 +0000" stop="20261219170000 +0000" channel="121">
+    <title>Live PL 2026-27 Man City v Hull City</title>
+    <desc />
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219172000 +0000" channel="121">
+    <title>Premier League Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967481?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219172000 +0000" stop="20261219193000 +0000" channel="121">
+    <title>Live PL 2026-27 Liverpool v Tottenham Hotspur</title>
+    <desc />
   </programme>
 </tv>

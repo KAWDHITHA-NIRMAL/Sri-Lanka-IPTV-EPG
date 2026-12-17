@@ -3,21 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261214080000 +0000" stop="20261214110400 +0000" channel="90">
-    <title>Asmaan Se Ooncha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981519?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214110400 +0000" stop="20261214141000 +0000" channel="90">
-    <title>15th August</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018477?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214141000 +0000" stop="20261214170000 +0000" channel="90">
-    <title>Chak DE Phatte Hockey Ke Dum Pe</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018478?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214170000 +0000" stop="20261214200000 +0000" channel="90">
     <title>China Gate</title>
     <desc />
@@ -212,5 +197,15 @@
     <title>Mera Karam Mera Dharam</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020678?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="90">
+    <title>Naya Kadam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020679?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="90">
+    <title>Man On Mission Fauladi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020680?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

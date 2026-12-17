@@ -3,26 +3,6 @@
   <channel id="140">
     <display-name>Channel 2381</display-name>
   </channel>
-  <programme start="20261214090000 +0000" stop="20261214123000 +0000" channel="140">
-    <title>Live DP World Women's U19 Asia Cup 2026 Bangladesh vs Nepal</title>
-    <desc />
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="140">
-    <title>PVL 2026 - Delhi Toofans vs Chennai Blitz Highlights</title>
-    <desc />
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="140">
-    <title>Live PVL 2026 - Mumbai Meteors vs Calicut Heroes</title>
-    <desc />
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214173000 +0000" channel="140">
-    <title>Live PVL 2026 - Telugu Black Hawks vs Bengaluru Torpedoes</title>
-    <desc />
-  </programme>
-  <programme start="20261214173000 +0000" stop="20261214180000 +0000" channel="140">
-    <title>Men's Rising Stars Asia Cup 2026 : India A vs UAE Highlights</title>
-    <desc />
-  </programme>
   <programme start="20261214180000 +0000" stop="20261214190000 +0000" channel="140">
     <title>New Zealand vs India 2026 - 1st ODI Highlights</title>
     <desc />
@@ -611,5 +591,35 @@
     <title>DP World Men's Rising Stars Asia Cup 2026 : India A vs UAE Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017864?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="140">
+    <title>DP World Women's U19 Asia Cup 2026 : SF1 Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="140">
+    <title>DP World Women's U19 Asia Cup 2026 : SF2 Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="140">
+    <title>PVL 2026 - Mumbai Meteors vs Goa Guardians Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="140">
+    <title>Live PVL 2026 - Chennai Blitz vs Bengaluru Torpedoes</title>
+    <desc />
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219173000 +0000" channel="140">
+    <title>Live PVL 2026 - Kolkata Thunderbolts vs Ahmedabad Defenders</title>
+    <desc />
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="140">
+    <title>Best of the ODIs: New Zealand vs India 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017542?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="140">
+    <title>New Zealand vs India 2026 - 3rd T20I Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960306?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

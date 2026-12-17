@@ -3,51 +3,6 @@
   <channel id="103">
     <display-name>Channel 110</display-name>
   </channel>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="103">
-    <title>G8 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957051?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="103">
-    <title>Nirmana kauluwa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957456?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="103">
-    <title>Raga Madala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958088?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="103">
-    <title>Sathipasala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956947?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="103">
-    <title>Suwa Nenasa-Jpu/OD</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957741?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="103">
-    <title>G9 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958152?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="103">
-    <title>G6 English</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957726?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214160000 +0000" stop="20261214170000 +0000" channel="103">
-    <title>G6 Hpe</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957936?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214170000 +0000" stop="20261214180000 +0000" channel="103">
-    <title>G6 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956944?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214180000 +0000" stop="20261214190000 +0000" channel="103">
     <title>G7 Sinhala</title>
     <desc />
@@ -692,5 +647,40 @@
     <title>G 7 English</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021897?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="103">
+    <title>G7 Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956949?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="103">
+    <title>G8 Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956704?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="103">
+    <title>G9 Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956950?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="103">
+    <title>G 8 English</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021898?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="103">
+    <title>G7Sinhala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021896?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="103">
+    <title>G8 Sinhala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957051?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="103">
+    <title>G9 Sinhala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958152?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

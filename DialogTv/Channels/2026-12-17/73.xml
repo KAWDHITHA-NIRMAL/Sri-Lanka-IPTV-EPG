@@ -3,21 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261214091500 +0000" stop="20261214120000 +0000" channel="73">
-    <title>The Karate Kid</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981212?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="73">
-    <title>Meet The Parents</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018435?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214163000 +0000" channel="73">
-    <title>Red Dragon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018463?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261214163000 +0000" stop="20261214191500 +0000" channel="73">
     <title>Public Enemies</title>
     <desc />
@@ -277,5 +262,25 @@
     <title>Kung Fu Panda 3</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020654?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="73">
+    <title>It Takes Two</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020655?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219161500 +0000" channel="73">
+    <title>Constantine</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020656?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219161500 +0000" stop="20261219180000 +0000" channel="73">
+    <title>Tremors</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019512?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219201500 +0000" channel="73">
+    <title>The Best Little House In Texas</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
