@@ -3,56 +3,6 @@
   <channel id="93">
     <display-name>Channel 100</display-name>
   </channel>
-  <programme start="20261214173000 +0000" stop="20261214210000 +0000" channel="93">
-    <title>Oru Yamanin Kadhal Kathai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970210?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214210000 +0000" stop="20261214233000 +0000" channel="93">
-    <title>Pon Ondru Kanden</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969939?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214233000 +0000" stop="20261215000000 +0000" channel="93">
-    <title>Skandha Sashti Kavasam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/51857?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215003000 +0000" channel="93">
-    <title>Shri Venkateswara Suprabhatam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215003000 +0000" stop="20261215010000 +0000" channel="93">
-    <title>Skandha Sashti Kavasam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/51857?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215010000 +0000" stop="20261215013000 +0000" channel="93">
-    <title>Shri Venkateswara Suprabhatam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215013000 +0000" stop="20261215020000 +0000" channel="93">
-    <title>Dardnashak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215020000 +0000" stop="20261215023000 +0000" channel="93">
-    <title>Dardnashak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215023000 +0000" stop="20261215040000 +0000" channel="93">
-    <title>Bigg Boss Tamil S10</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981316?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215040000 +0000" stop="20261215063000 +0000" channel="93">
-    <title>Varmaa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019376?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215090000 +0000" channel="93">
     <title>Thugs</title>
     <desc />
@@ -303,20 +253,35 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="93">
+  <programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="93">
     <title>Dardnashak</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="93">
-    <title>Dardnashak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218050000 +0000" channel="93">
+  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="93">
     <title>Kanmani Anbudan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952342?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="93">
+    <title>Thendrale Mella Pesu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951191?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="93">
+    <title>Sri Vignesh Ad Agencey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966426?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="93">
+    <title>Sri Vignesh Ad Agencey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966426?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="93">
+    <title>Sri Vignesh Ad Agencey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966426?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261218050000 +0000" stop="20261218063000 +0000" channel="93">
     <title>Bigg Boss Tamil S10 Unseen</title>
@@ -363,20 +328,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1019375?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261218173000 +0000" stop="20261218183000 +0000" channel="93">
+  <programme start="20261218173000 +0000" stop="20261218210000 +0000" channel="93">
     <title>Calls</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020408?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261218183000 +0000" stop="20261218200000 +0000" channel="93">
-    <title>Movie</title>
+  <programme start="20261218210000 +0000" stop="20261218233000 +0000" channel="93">
+    <title>Dark</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218233000 +0000" channel="93">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022537?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="93">
     <title>Skandha Sashti Kavasam</title>
@@ -398,30 +358,35 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="93">
-    <title>Movie</title>
+  <programme start="20261219013000 +0000" stop="20261219023000 +0000" channel="93">
+    <title>Dardnashak</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="93">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="93">
     <title>Mahabharatham</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950987?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="93">
-    <title>Mahabharatham</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950987?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="93">
+  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="93">
     <title>Kanmani Anbudan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952342?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="93">
+    <title>Sri Vignesh Ad Agencey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966426?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="93">
+    <title>Sri Vignesh Ad Agencey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966426?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="93">
+    <title>Sri Vignesh Ad Agencey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966426?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219050000 +0000" stop="20261219063000 +0000" channel="93">
     <title>Bigg Boss Tamil S10 Unseen</title>
@@ -429,14 +394,14 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/959007?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219063000 +0000" stop="20261219093000 +0000" channel="93">
-    <title>Movie</title>
+    <title>NGK</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022538?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219093000 +0000" stop="20261219123000 +0000" channel="93">
-    <title>U Turn</title>
+    <title>Meegamann</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020674?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022539?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219123000 +0000" stop="20261219140000 +0000" channel="93">
     <title>Bigg Boss Tamil S10 Unseen</title>
@@ -444,18 +409,58 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/959007?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219140000 +0000" stop="20261219173000 +0000" channel="93">
-    <title>Movie</title>
+    <title>Maara</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022540?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261219173000 +0000" stop="20261219183000 +0000" channel="93">
-    <title>Movie</title>
+  <programme start="20261219173000 +0000" stop="20261219210000 +0000" channel="93">
+    <title>Porinchu Mariyam Jose</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018175?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261219183000 +0000" stop="20261219203000 +0000" channel="93">
-    <title>Movie</title>
+  <programme start="20261219210000 +0000" stop="20261219233000 +0000" channel="93">
+    <title>Jothi</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964609?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022541?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="93">
+    <title>Skandha Sashti Kavasam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/51857?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="93">
+    <title>Shri Venkateswara Suprabhatam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="93">
+    <title>Skandha Sashti Kavasam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/51857?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="93">
+    <title>Shri Venkateswara Suprabhatam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="93">
+    <title>Amrita Gangai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/948747?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220050000 +0000" channel="93">
+    <title>Writer</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022542?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220063000 +0000" channel="93">
+    <title>Bigg Boss Tamil S10 Unseen</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959007?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220090000 +0000" channel="93">
+    <title>Chandi Veeran</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022543?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

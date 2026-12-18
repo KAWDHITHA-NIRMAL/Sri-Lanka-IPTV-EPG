@@ -3,56 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261214173000 +0000" stop="20261215005900 +0000" channel="10">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215005900 +0000" stop="20261215010000 +0000" channel="10">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215010000 +0000" stop="20261215013000 +0000" channel="10">
-    <title>English News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215013000 +0000" stop="20261215020000 +0000" channel="10">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215020000 +0000" stop="20261215023000 +0000" channel="10">
-    <title>Pathikada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956589?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215023000 +0000" stop="20261215033000 +0000" channel="10">
-    <title>The World</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957106?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215033000 +0000" stop="20261215043000 +0000" channel="10">
-    <title>Landline</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/815052?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215043000 +0000" stop="20261215050000 +0000" channel="10">
-    <title>Roads Unknown India</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957782?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215050000 +0000" stop="20261215053000 +0000" channel="10">
-    <title>The Full Story</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957263?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215053000 +0000" stop="20261215063000 +0000" channel="10">
-    <title>Jathiak Mehewara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957107?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="10">
     <title>Lunch Time News</title>
     <desc />
@@ -542,5 +492,45 @@
     <title>End Of Transmission</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220005900 +0000" stop="20261220010000 +0000" channel="10">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="10">
+    <title>English News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="10">
+    <title>Punchi Panchi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957264?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="10">
+    <title>Kids First</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965454?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220043000 +0000" channel="10">
+    <title>Weekend Kids English Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962903?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220053000 +0000" channel="10">
+    <title>Gardening Australia</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956801?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220063000 +0000" channel="10">
+    <title>Alone Australia</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962777?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220073000 +0000" channel="10">
+    <title>Wildlife Er</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956584?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

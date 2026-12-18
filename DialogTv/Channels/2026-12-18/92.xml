@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261214180000 +0000" stop="20261214210000 +0000" channel="92">
-    <title>Players</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018162?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261214210000 +0000" stop="20261215000000 +0000" channel="92">
-    <title>Entertainment</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018450?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215030000 +0000" channel="92">
-    <title>Arzoo</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018451?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215030000 +0000" stop="20261215060000 +0000" channel="92">
-    <title>Jaat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018452?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261215060000 +0000" stop="20261215090000 +0000" channel="92">
     <title>Gangster: A Love Story</title>
     <desc />
@@ -206,5 +186,24 @@
     <title>Kalyug</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020074?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="92">
+    <title>Coolie No. 1 (2020)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020685?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="92">
+    <title>Zinda</title>
+    <desc />
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220060000 +0000" channel="92">
+    <title>Crew</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020916?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="92">
+    <title>Dil dhadakne do</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020917?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
