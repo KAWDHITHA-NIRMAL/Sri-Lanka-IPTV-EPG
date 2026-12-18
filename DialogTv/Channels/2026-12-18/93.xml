@@ -3,46 +3,6 @@
   <channel id="93">
     <display-name>Channel 100</display-name>
   </channel>
-  <programme start="20261215063000 +0000" stop="20261215090000 +0000" channel="93">
-    <title>Thugs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019377?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215090000 +0000" stop="20261215123000 +0000" channel="93">
-    <title>Yutham Sei</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019378?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215123000 +0000" stop="20261215140000 +0000" channel="93">
-    <title>Bigg Boss Tamil S10 Unseen</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/959007?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="93">
-    <title>Sangadam Theerkum Saneeswaran</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019375?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="93">
-    <title>Kanmani Anbudan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952342?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="93">
-    <title>Thendrale Mella Pesu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951191?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="93">
-    <title>Suttum Vizhi Sudare</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/737901?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215163000 +0000" stop="20261215173000 +0000" channel="93">
-    <title>Sangadam Theerkum Saneeswaran</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019375?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261215173000 +0000" stop="20261215203000 +0000" channel="93">
     <title>Paranthu Sella Vaa</title>
     <desc />
@@ -358,7 +318,12 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261219013000 +0000" stop="20261219023000 +0000" channel="93">
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="93">
+    <title>Dardnashak</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="93">
     <title>Dardnashak</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952075?accessKey=WkVjNWNscFhORDBLCg==" />
@@ -462,5 +427,25 @@
     <title>Chandi Veeran</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022543?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220123000 +0000" channel="93">
+    <title>Bachelor</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022544?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220140000 +0000" channel="93">
+    <title>Bigg Boss Tamil S10</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981316?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="93">
+    <title>Arjun Varma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022546?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="93">
+    <title>Most Eligible Bachelor</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

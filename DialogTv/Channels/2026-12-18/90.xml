@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261215050800 +0000" stop="20261215080000 +0000" channel="90">
-    <title>Pardesi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018976?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215080000 +0000" stop="20261215110600 +0000" channel="90">
-    <title>Farz</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967204?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215110600 +0000" stop="20261215141100 +0000" channel="90">
-    <title>Antim Nyay</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018977?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215141100 +0000" stop="20261215170000 +0000" channel="90">
-    <title>Katilon Ke Kaatil</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968426?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261215170000 +0000" stop="20261215200000 +0000" channel="90">
     <title>Powerfull Yoddha</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Sultanat</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020893?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220080500 +0000" stop="20261220110000 +0000" channel="90">
+    <title>Majaal (1987)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020894?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220140900 +0000" channel="90">
+    <title>Satya (1998)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020947?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220140900 +0000" stop="20261220171100 +0000" channel="90">
+    <title>Daraar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020948?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220171100 +0000" stop="20261220200000 +0000" channel="90">
+    <title>Kaise Kahoon Ke... Pyaar Hai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020949?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

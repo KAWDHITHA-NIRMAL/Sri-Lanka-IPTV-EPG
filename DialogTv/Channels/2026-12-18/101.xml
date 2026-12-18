@@ -3,36 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261215040000 +0000" stop="20261215073000 +0000" channel="101">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018475?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215073000 +0000" stop="20261215100000 +0000" channel="101">
-    <title>Deiva Machan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021223?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215130000 +0000" channel="101">
-    <title>Mannar Vagaiyara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021224?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215130000 +0000" stop="20261215160000 +0000" channel="101">
-    <title>Kalathil Santhippom</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021225?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215160000 +0000" stop="20261215181500 +0000" channel="101">
-    <title>Karumegangal Kalaigindrana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021226?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215181500 +0000" stop="20261215183000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261215183000 +0000" stop="20261215190000 +0000" channel="101">
     <title>Free Ticket</title>
     <desc />
@@ -287,5 +257,30 @@
     <title>Patriot</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021320?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220100000 +0000" channel="101">
+    <title>Kaari</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021321?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220130000 +0000" channel="101">
+    <title>Vetrivel</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021322?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220160000 +0000" channel="101">
+    <title>Bhagamathie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021323?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220183000 +0000" channel="101">
+    <title>Regai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021324?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
