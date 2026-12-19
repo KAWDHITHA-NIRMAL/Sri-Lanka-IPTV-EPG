@@ -3,46 +3,6 @@
   <channel id="38">
     <display-name>Channel 44</display-name>
   </channel>
-  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="38">
-    <title>Bloomberg: The Opening Trade</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965793?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="38">
-    <title>The Pulse with Francine Lacqua</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965497?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216090000 +0000" stop="20261216100000 +0000" channel="38">
-    <title>Bloomberg Brief</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965539?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216100000 +0000" stop="20261216130000 +0000" channel="38">
-    <title>Bloomberg Surveillance</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956875?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="38">
-    <title>Bloomberg Open Interest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965498?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216150000 +0000" stop="20261216160000 +0000" channel="38">
-    <title>Bloomberg Tech</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965544?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="38">
-    <title>Bloomberg Deals</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965932?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="38">
-    <title>Bloomberg: Balance Of Power</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957940?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="38">
     <title>Bloomberg Businessweek Daily</title>
     <desc />
@@ -637,5 +597,45 @@
     <title>Bloomberg: The Opening Trade</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965793?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="38">
+    <title>The Pulse with Francine Lacqua</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965497?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="38">
+    <title>Bloomberg Brief</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965539?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221130000 +0000" channel="38">
+    <title>Bloomberg Surveillance</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956875?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="38">
+    <title>Bloomberg Open Interest</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965498?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="38">
+    <title>Bloomberg Tech</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965544?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="38">
+    <title>Bloomberg ETF IQ</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965926?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="38">
+    <title>Bloomberg: Balance Of Power</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957940?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="38">
+    <title>Bloomberg Businessweek Daily</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965816?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

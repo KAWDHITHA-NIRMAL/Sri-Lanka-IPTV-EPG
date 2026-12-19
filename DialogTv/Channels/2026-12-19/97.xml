@@ -3,56 +3,6 @@
   <channel id="97">
     <display-name>Channel 104</display-name>
   </channel>
-  <programme start="20261216053000 +0000" stop="20261216073000 +0000" channel="97">
-    <title>Saroja</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020699?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216073000 +0000" stop="20261216080000 +0000" channel="97">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216113000 +0000" channel="97">
-    <title>Kalloori</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216113000 +0000" stop="20261216120000 +0000" channel="97">
-    <title>Inthavaara Kalakalappu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950245?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="97">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="97">
-    <title>Katrathu Samayal S08</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/754335?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216133000 +0000" channel="97">
-    <title>Ramanujar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950487?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216133000 +0000" stop="20261216143000 +0000" channel="97">
-    <title>Priyamanaval</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951139?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216143000 +0000" stop="20261216150000 +0000" channel="97">
-    <title>Kannethirey Thondrinaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950919?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216150000 +0000" stop="20261216153000 +0000" channel="97">
-    <title>Thendral</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951136?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216153000 +0000" stop="20261216190000 +0000" channel="97">
     <title>Goripalayam</title>
     <desc />
@@ -562,5 +512,55 @@
     <title>Mozhi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020708?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="97">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221113000 +0000" channel="97">
+    <title>Indhiralogathiil Na Azhagappan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023622?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221113000 +0000" stop="20261221120000 +0000" channel="97">
+    <title>Inthavaara Kalakalappu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950245?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="97">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="97">
+    <title>Katrathu Samayal S08</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/754335?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221133000 +0000" channel="97">
+    <title>Ramanujar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950487?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221133000 +0000" stop="20261221143000 +0000" channel="97">
+    <title>Priyamanaval</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951139?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="97">
+    <title>Kannethirey Thondrinaal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950919?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="97">
+    <title>Thendral</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951136?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221153000 +0000" stop="20261221190000 +0000" channel="97">
+    <title>Aanantha Thaandavam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023623?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

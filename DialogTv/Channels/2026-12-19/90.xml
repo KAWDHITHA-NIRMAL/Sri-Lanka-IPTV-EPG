@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261216050000 +0000" stop="20261216080000 +0000" channel="90">
-    <title>16 December</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019527?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216110000 +0000" channel="90">
-    <title>Marshal (2019)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970554?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216140000 +0000" channel="90">
-    <title>Saajan Ki Saheli</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019528?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216171400 +0000" channel="90">
-    <title>Haisiyat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019529?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216171400 +0000" stop="20261216200000 +0000" channel="90">
     <title>Lashkar</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Naach Govinda Naach</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021284?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221081400 +0000" stop="20261221110000 +0000" channel="90">
+    <title>Ghar Mein Ram Gali Mein Shyam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021285?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221140700 +0000" channel="90">
+    <title>Jaan Se Pyaara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018204?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221140700 +0000" stop="20261221170000 +0000" channel="90">
+    <title>Shiva Shakti</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021286?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221200000 +0000" channel="90">
+    <title>Guddu Ki Gun</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972089?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

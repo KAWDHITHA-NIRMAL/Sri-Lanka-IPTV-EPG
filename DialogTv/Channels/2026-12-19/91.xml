@@ -3,26 +3,6 @@
   <channel id="91">
     <display-name>Channel 98</display-name>
   </channel>
-  <programme start="20261216044100 +0000" stop="20261216080000 +0000" channel="91">
-    <title>Yamla Pagla Deewana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021602?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216115600 +0000" channel="91">
-    <title>Hum Dil De Chuke Sanam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021603?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216115600 +0000" stop="20261216142500 +0000" channel="91">
-    <title>Tanu Weds Manu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021604?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216142500 +0000" stop="20261216173300 +0000" channel="91">
-    <title>Mujhse Dosti Karoge!</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021605?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216173300 +0000" stop="20261216202000 +0000" channel="91">
     <title>Dhoom 2</title>
     <desc />
@@ -217,5 +197,25 @@
     <title>Akhiyon Se Goli Maare</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020058?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221083600 +0000" stop="20261221112700 +0000" channel="91">
+    <title>Raja Babu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023600?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221112700 +0000" stop="20261221142500 +0000" channel="91">
+    <title>Deewana Mastana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023601?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221142500 +0000" stop="20261221174100 +0000" channel="91">
+    <title>Haseena Maan Jaayegi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023602?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221174100 +0000" stop="20261221202600 +0000" channel="91">
+    <title>Duplicate</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023603?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

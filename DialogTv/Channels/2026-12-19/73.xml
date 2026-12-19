@@ -3,31 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261216054500 +0000" stop="20261216080000 +0000" channel="73">
-    <title>The International</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018963?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216101500 +0000" channel="73">
-    <title>The Frighteners</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018964?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216101500 +0000" stop="20261216120000 +0000" channel="73">
-    <title>Tremors</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019512?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="73">
-    <title>The Smurfs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020311?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216163000 +0000" channel="73">
-    <title>The Blind Side</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019513?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216163000 +0000" stop="20261216190000 +0000" channel="73">
     <title>Red Dragon</title>
     <desc />
@@ -282,5 +257,35 @@
     <title>A Civil Action</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020909?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221093000 +0000" channel="73">
+    <title>The Smurfs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020311?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221093000 +0000" stop="20261221120000 +0000" channel="73">
+    <title>The Bodyguard</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021256?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221141500 +0000" channel="73">
+    <title>Meet The Fockers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021257?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221141500 +0000" stop="20261221161500 +0000" channel="73">
+    <title>Practical Magic</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021258?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221161500 +0000" stop="20261221180000 +0000" channel="73">
+    <title>Monsters Vs. Aliens</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020907?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221203000 +0000" channel="73">
+    <title>The Bodyguard</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021256?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
