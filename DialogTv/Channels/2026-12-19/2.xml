@@ -3,61 +3,6 @@
   <channel id="2">
     <display-name>Channel 12</display-name>
   </channel>
-  <programme start="20261215183000 +0000" stop="20261215184500 +0000" channel="2">
-    <title>Seth Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215184500 +0000" stop="20261216000100 +0000" channel="2">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216000100 +0000" stop="20261216000300 +0000" channel="2">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952906?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216000300 +0000" stop="20261216003000 +0000" channel="2">
-    <title>Manudam Prarthana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50815?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="2">
-    <title>Sivu Desa Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021213?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="2">
-    <title>Paththara Sirasthala - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956366?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216013000 +0000" stop="20261216023000 +0000" channel="2">
-    <title>Aluth Dinak - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957023?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216023000 +0000" stop="20261216042500 +0000" channel="2">
-    <title>Nuga Sevana - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36390?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216042500 +0000" stop="20261216043000 +0000" channel="2">
-    <title>News - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216052500 +0000" channel="2">
-    <title>Nuga Sevana - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36390?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216052500 +0000" stop="20261216063000 +0000" channel="2">
-    <title>Ruu Tunes - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958067?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216063000 +0000" stop="20261216070000 +0000" channel="2">
     <title>News - Live</title>
     <desc />
@@ -591,6 +536,7 @@
   <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="2">
     <title>Dheertha</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023493?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="2">
     <title>Bollywood Hitz</title>
@@ -806,5 +752,60 @@
     <title>Seth Pirith</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220184300 +0000" stop="20261221000000 +0000" channel="2">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221000300 +0000" channel="2">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952906?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221000300 +0000" stop="20261221003000 +0000" channel="2">
+    <title>Manudam Prarthana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50815?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="2">
+    <title>Sivu Desa - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/57903?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="2">
+    <title>Paththara Sirasthala - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956366?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221023000 +0000" channel="2">
+    <title>Aluth Dinak - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957023?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221042500 +0000" channel="2">
+    <title>Nuga Sevana - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/36390?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221042500 +0000" stop="20261221043000 +0000" channel="2">
+    <title>News - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221052500 +0000" channel="2">
+    <title>Nuga Sevana - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/36390?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221052500 +0000" stop="20261221063000 +0000" channel="2">
+    <title>Ruu Tunes - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958067?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="2">
+    <title>News - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

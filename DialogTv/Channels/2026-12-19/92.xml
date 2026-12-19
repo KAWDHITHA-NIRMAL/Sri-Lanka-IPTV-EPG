@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261215180000 +0000" stop="20261215210000 +0000" channel="92">
-    <title>Main Khiladi Tu Anari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018166?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215210000 +0000" stop="20261216000000 +0000" channel="92">
-    <title>Gangster: A Love Story</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018979?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216030000 +0000" channel="92">
-    <title>Commando - A One Man Army</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018980?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216060000 +0000" channel="92">
-    <title>Phool Aur Kaante</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018981?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216060000 +0000" stop="20261216090000 +0000" channel="92">
     <title>Khiladiyon Ka Khiladi</title>
     <desc />
@@ -156,6 +136,7 @@
   <programme start="20261219120000 +0000" stop="20261219150000 +0000" channel="92">
     <title>Zinda</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023773?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219150000 +0000" stop="20261219180000 +0000" channel="92">
     <title>Prabhu Donor</title>
@@ -175,6 +156,7 @@
   <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="92">
     <title>Zinda</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023773?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220030000 +0000" stop="20261220060000 +0000" channel="92">
     <title>Crew</title>
@@ -205,5 +187,25 @@
     <title>Blurr</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020404?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="92">
+    <title>Dil dhadakne do</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020917?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221030000 +0000" channel="92">
+    <title>Mela</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020918?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221060000 +0000" channel="92">
+    <title>Shaan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020919?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="92">
+    <title>Hero No. 1</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021287?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

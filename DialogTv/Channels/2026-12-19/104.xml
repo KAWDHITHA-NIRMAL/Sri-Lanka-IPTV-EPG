@@ -3,66 +3,6 @@
   <channel id="104">
     <display-name>Channel 111</display-name>
   </channel>
-  <programme start="20261215183000 +0000" stop="20261215193000 +0000" channel="104">
-    <title>G 13 Physics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957049?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215193000 +0000" stop="20261215203000 +0000" channel="104">
-    <title>G 13 Chemistry</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957695?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215203000 +0000" stop="20261215213000 +0000" channel="104">
-    <title>G 12 Biology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957696?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215213000 +0000" stop="20261215223000 +0000" channel="104">
-    <title>G 12 Physics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956830?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215223000 +0000" stop="20261215233000 +0000" channel="104">
-    <title>G 12 Chemistry</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957047?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215233000 +0000" stop="20261216003000 +0000" channel="104">
-    <title>G 13 Biology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957048?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216013000 +0000" channel="104">
-    <title>G 13 Physics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957049?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216013000 +0000" stop="20261216023000 +0000" channel="104">
-    <title>G 12 Engineering Technology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956831?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216023000 +0000" stop="20261216033000 +0000" channel="104">
-    <title>G 12 Bio System Technology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957722?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216033000 +0000" stop="20261216043000 +0000" channel="104">
-    <title>G 12 Science for Technology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956832?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="104">
-    <title>Agriculture</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957050?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216060000 +0000" channel="104">
-    <title>G 13 Engineering Technology</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956833?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216060000 +0000" stop="20261216070000 +0000" channel="104">
     <title>G 13 Bio System Technology</title>
     <desc />
@@ -632,5 +572,65 @@
     <title>G 13 Information Technology</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956940?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="104">
+    <title>G 13 Agriculture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957723?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220213000 +0000" channel="104">
+    <title>G 12 Combine Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956836?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220223000 +0000" channel="104">
+    <title>G 12 Information Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956732?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="104">
+    <title>G 12 Agriculture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956480?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="104">
+    <title>G 13 Combine Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956691?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="104">
+    <title>G 13 Information Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956940?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221023000 +0000" channel="104">
+    <title>G 12 Engineering Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956831?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221033000 +0000" channel="104">
+    <title>G 12 Bio System Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957722?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221043000 +0000" channel="104">
+    <title>G 12 Science for Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956832?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="104">
+    <title>Agriculture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957050?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="104">
+    <title>G 13 Engineering Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956833?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="104">
+    <title>G 13 Bio System Technology</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956835?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

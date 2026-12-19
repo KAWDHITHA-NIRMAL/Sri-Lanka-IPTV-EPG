@@ -3,41 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261215173500 +0000" stop="20261215193000 +0000" channel="117">
-    <title>Scream 2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019000?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215193000 +0000" stop="20261215212500 +0000" channel="117">
-    <title>The Many Saints Of Newark</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019001?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215212500 +0000" stop="20261215225500 +0000" channel="117">
-    <title>Fellow Traveller</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018308?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261215225500 +0000" stop="20261216003000 +0000" channel="117">
-    <title>Rocket Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966495?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216003000 +0000" stop="20261216022500 +0000" channel="117">
-    <title>The Brothers Grimm</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969258?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216022500 +0000" stop="20261216043000 +0000" channel="117">
-    <title>Jurassic Park</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981350?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216061500 +0000" channel="117">
-    <title>Mountainhead</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019540?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261216061500 +0000" stop="20261216080000 +0000" channel="117">
     <title>Caddo Lake</title>
     <desc />
@@ -286,7 +251,7 @@
   <programme start="20261219154500 +0000" stop="20261219172500 +0000" channel="117">
     <title>Wrath Of The Titans</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020720?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023494?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261219172500 +0000" stop="20261219192000 +0000" channel="117">
     <title>Blade</title>
@@ -351,7 +316,7 @@
   <programme start="20261220140000 +0000" stop="20261220154000 +0000" channel="117">
     <title>Wrath Of The Titans</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020720?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023494?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220154000 +0000" stop="20261220173500 +0000" channel="117">
     <title>Blade</title>
@@ -362,5 +327,40 @@
     <title>Blade Ii</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020969?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220192500 +0000" stop="20261220210000 +0000" channel="117">
+    <title>Armor</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020970?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220230500 +0000" channel="117">
+    <title>Jurassic Park</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981350?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220230500 +0000" stop="20261221004500 +0000" channel="117">
+    <title>Cry Macho</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018305?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221004500 +0000" stop="20261221024500 +0000" channel="117">
+    <title>Indiana Jones And The Kingdom Of The Crystal Skull</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018307?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221024500 +0000" stop="20261221043000 +0000" channel="117">
+    <title>Mountainhead</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019540?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221060000 +0000" channel="117">
+    <title>The 15:17 To Paris</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971376?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221075000 +0000" channel="117">
+    <title>London Calling</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953804?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
