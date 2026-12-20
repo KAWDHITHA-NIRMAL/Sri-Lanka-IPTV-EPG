@@ -3,16 +3,6 @@
   <channel id="35">
     <display-name>Channel 41</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="35">
-    <title>Bharat Ki Baat Batata Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="35">
-    <title>Bharat Ki Baat Batata Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="35">
     <title>Mic ON Hai</title>
     <desc />
@@ -1203,5 +1193,15 @@
     <title>Bharat Ki Baat Batata Hoon</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="35">
+    <title>Bharat Ki Baat Batata Hoon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="35">
+    <title>Mic ON Hai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965519?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

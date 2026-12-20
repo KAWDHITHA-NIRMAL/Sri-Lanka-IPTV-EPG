@@ -3,11 +3,6 @@
   <channel id="66">
     <display-name>Channel 73</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217183000 +0000" channel="66">
-    <title>UEL/UECL 2026-27 Magazine Programme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967161?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217193000 +0000" channel="66">
     <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
     <desc />
@@ -536,5 +531,10 @@
     <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="66">
+    <title>ISL 2026-27 MD 10 - Kerala Blasters FC vs Punjab FC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021401?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

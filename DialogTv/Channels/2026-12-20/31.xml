@@ -3,16 +3,6 @@
   <channel id="31">
     <display-name>Channel 37</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="31">
-    <title>Our Medicine</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955306?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="31">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="31">
     <title>7.30</title>
     <desc />
@@ -757,5 +747,15 @@
     <title>Extraordinary Animals</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956369?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="31">
+    <title>Abc National News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="31">
+    <title>7.30</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956568?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

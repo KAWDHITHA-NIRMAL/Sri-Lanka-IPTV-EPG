@@ -3,11 +3,6 @@
   <channel id="72">
     <display-name>Channel 79</display-name>
   </channel>
-  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="72">
-    <title>Drone</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019499?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="72">
     <title>Nefarious</title>
     <desc />
@@ -307,5 +302,10 @@
     <title>Rob B Hood</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021271?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="72">
+    <title>Perfect Nanny</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021272?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

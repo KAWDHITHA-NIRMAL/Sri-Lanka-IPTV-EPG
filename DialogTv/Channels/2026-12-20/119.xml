@@ -3,16 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261217155000 +0000" stop="20261217174000 +0000" channel="119">
-    <title>Champions Cup Saracens v La Rochelle</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020570?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217174000 +0000" stop="20261217181000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2003 - England v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965911?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217181000 +0000" stop="20261217184000 +0000" channel="119">
     <title>5 and 6 Nations Classics 2003 - Italy v Wales</title>
     <desc />
@@ -423,5 +413,10 @@
     <title>URC Zebre v Benetton</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024038?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222202000 +0000" channel="119">
+    <title>URC Stormers v Lions</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024033?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

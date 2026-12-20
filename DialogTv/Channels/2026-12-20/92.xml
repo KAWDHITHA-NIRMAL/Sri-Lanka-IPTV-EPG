@@ -3,11 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261217150000 +0000" stop="20261217180000 +0000" channel="92">
-    <title>Phool Aur Kaante</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018981?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217180000 +0000" stop="20261217210000 +0000" channel="92">
     <title>Commando - A One Man Army</title>
     <desc />
@@ -207,5 +202,10 @@
     <title>Shaan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024142?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="92">
+    <title>Mela</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020918?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

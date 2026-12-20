@@ -3,26 +3,6 @@
   <channel id="36">
     <display-name>Channel 42</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217174500 +0000" channel="36">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217174500 +0000" stop="20261217175100 +0000" channel="36">
-    <title>Business</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952781?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217175100 +0000" stop="20261217180000 +0000" channel="36">
-    <title>Sports Soir</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964437?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217181000 +0000" channel="36">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217181000 +0000" stop="20261217185300 +0000" channel="36">
     <title>The Debate</title>
     <desc />
@@ -2967,5 +2947,25 @@
     <title>News</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222174500 +0000" stop="20261222175100 +0000" channel="36">
+    <title>Business</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952781?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222175100 +0000" stop="20261222180000 +0000" channel="36">
+    <title>Sports Soir</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964437?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222181000 +0000" channel="36">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222181000 +0000" stop="20261222185300 +0000" channel="36">
+    <title>The Debate</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/709896?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

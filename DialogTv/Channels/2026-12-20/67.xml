@@ -3,11 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261217170000 +0000" stop="20261217183000 +0000" channel="67">
-    <title>Women's FIH Pro League</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019269?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217184500 +0000" channel="67">
     <title>Women's FIH Pro League</title>
     <desc />
@@ -292,5 +287,10 @@
     <title>WWE LFG</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951970?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222213000 +0000" channel="67">
+    <title>Big Cricket League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022501?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

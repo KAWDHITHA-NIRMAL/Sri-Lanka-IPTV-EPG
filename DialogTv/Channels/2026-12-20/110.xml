@@ -3,11 +3,6 @@
   <channel id="110">
     <display-name>Channel 116</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217183000 +0000" channel="110">
-    <title>Viper Queens</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020527?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217193000 +0000" channel="110">
     <title>Air Jaws: Red, White And Breach</title>
     <desc />
@@ -615,5 +610,10 @@
     <title>Surviving Australia</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023821?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222193000 +0000" channel="110">
+    <title>Beach Jackals</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023834?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

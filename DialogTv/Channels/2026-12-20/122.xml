@@ -3,21 +3,6 @@
   <channel id="122">
     <display-name>Channel 128</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="122">
-    <title>ONE : Championship Classics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951367?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217181500 +0000" channel="122">
-    <title>2nd ODI HLs IND v SL</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217181500 +0000" stop="20261217183000 +0000" channel="122">
-    <title>WPL Countdown - Best of Smriti</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022054?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217203000 +0000" channel="122">
     <title>PL 2026-27 Crystal Palace v Liverpool</title>
     <desc />
@@ -1209,5 +1194,15 @@
     <title>ONE : Championship Classics</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951367?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="122">
+    <title>ICC World T20 2007 Hlts.</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020446?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222203000 +0000" channel="122">
+    <title>PL 2026-27 Aston villa v Sunderland</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022169?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,16 +3,6 @@
   <channel id="11">
     <display-name>Channel 17</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="11">
-    <title>Balaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956506?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="11">
-    <title>Balaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956506?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217230000 +0000" channel="11">
     <title>Balaya</title>
     <desc />
@@ -857,5 +847,15 @@
     <title>Sewanali Season 02</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/962155?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="11">
+    <title>Mega Blast Count Down</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952820?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222230000 +0000" channel="11">
+    <title>Mega Blast Count Down</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952820?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

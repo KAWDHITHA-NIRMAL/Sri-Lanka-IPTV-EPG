@@ -3,11 +3,6 @@
   <channel id="124">
     <display-name>Channel 130</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217183000 +0000" channel="124">
-    <title>New Zealand vs India 2026 - 1st T20I Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960359?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217193000 +0000" channel="124">
     <title>The Ashes 2005 Eng vs Aus 2005 - 4th Test Highlights</title>
     <desc />
@@ -564,5 +559,10 @@
     <title>ASIA CUP 2023 M10 SL v IND Highlightss</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020978?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222193000 +0000" channel="124">
+    <title>The Ashes 2005 Eng vs Aus 2005 - 2nd Test Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020976?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

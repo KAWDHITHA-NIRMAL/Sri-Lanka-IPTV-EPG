@@ -3,11 +3,6 @@
   <channel id="64">
     <display-name>Channel 71</display-name>
   </channel>
-  <programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="64">
-    <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967086?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="64">
     <title>New Zealand vs India 2026 - 1st T20I Highlights</title>
     <desc />
@@ -710,5 +705,10 @@
     <title>ENG vs IND 2025 1st Test Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024293?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="64">
+    <title>DP World Men's Asia Cup Rising Stars 2026 : India A vs Pakistan A Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024291?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

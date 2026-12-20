@@ -3,16 +3,6 @@
   <channel id="128">
     <display-name>Channel 2418</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="128">
-    <title>Highlights - England vs Australia - 1st ODI - England tour of Australia 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017841?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="128">
-    <title>Highlights - Sri Lanka Schools Alumni Padel Championship Women's 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021113?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217203000 +0000" channel="128">
     <title>Repeat - LSEG vs David Pieris Group Women's 'B' Division - 34th MSBA League 2026</title>
     <desc />
@@ -945,5 +935,20 @@
     <title>Highlights - England vs Australia - 3rd ODI - England Tour of Australia 2026</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017841?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222181500 +0000" channel="128">
+    <title>Highlights - Havelock SC Vs Kandy SC - Cup Segment - Maliban Inter-Club Rugby League 2025/26</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020138?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222181500 +0000" stop="20261222183000 +0000" channel="128">
+    <title>Highlights - CH and FC Vs CR and FC - Cup Segment - Maliban Inter-Club Rugby League 2025/26</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021690?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="128">
+    <title>Repeat - Dinking Divas Season Finale - Rising Divas category 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021035?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,11 +3,6 @@
   <channel id="108">
     <display-name>Channel 59</display-name>
   </channel>
-  <programme start="20261217172400 +0000" stop="20261217181200 +0000" channel="108">
-    <title>Food Network's Top 10 S1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968553?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217181200 +0000" stop="20261217190000 +0000" channel="108">
     <title>Bobby And Giada In Italy S1</title>
     <desc />
@@ -912,5 +907,10 @@
     <title>Holiday Baking Championship S12</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969652?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222181200 +0000" stop="20261222183600 +0000" channel="108">
+    <title>Beach Bites With Katie Lee S2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981296?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

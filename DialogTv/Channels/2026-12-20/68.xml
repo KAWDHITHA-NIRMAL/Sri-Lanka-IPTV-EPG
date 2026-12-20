@@ -3,26 +3,6 @@
   <channel id="68">
     <display-name>Channel 75</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217174200 +0000" channel="68">
-    <title>Top Knocks</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960575?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217174200 +0000" stop="20261217180000 +0000" channel="68">
-    <title>THE TOUGHEST RIVALRY FACE-OFF</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020567?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217181500 +0000" channel="68">
-    <title>1st ODI HLs SA W v India W</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019680?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217181500 +0000" stop="20261217183000 +0000" channel="68">
-    <title>2nd ODI HLs IND v SL</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="68">
     <title>IDFC FIRST Bank IND v SA T20I 2025 HLs</title>
     <desc />
@@ -1680,5 +1660,20 @@
     <title>THE TOUGHEST RIVALRY FACE-OFF</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020567?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222174500 +0000" stop="20261222181500 +0000" channel="68">
+    <title>1st T20I HLs IND v SL</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022520?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222181500 +0000" stop="20261222183000 +0000" channel="68">
+    <title>Muthoot Fincorp 1st T20I HLs IND v WI</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/954518?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="68">
+    <title>1st T20I HLs IND v SL</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022520?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

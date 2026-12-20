@@ -3,11 +3,6 @@
   <channel id="118">
     <display-name>Channel 124</display-name>
   </channel>
-  <programme start="20261217164000 +0000" stop="20261217182500 +0000" channel="118">
-    <title>The Phoenician Scheme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019007?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217182500 +0000" stop="20261217195500 +0000" channel="118">
     <title>Jurassic Park III</title>
     <desc />
@@ -359,5 +354,10 @@
     <title>Ma</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022206?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222181000 +0000" stop="20261222194000 +0000" channel="118">
+    <title>Gray Matter</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964067?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

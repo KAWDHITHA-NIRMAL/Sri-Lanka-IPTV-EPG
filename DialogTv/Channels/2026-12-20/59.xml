@@ -3,16 +3,6 @@
   <channel id="59">
     <display-name>Channel 2</display-name>
   </channel>
-  <programme start="20261217171200 +0000" stop="20261217173500 +0000" channel="59">
-    <title>Edge Of The Unknown With Jimmy Chin</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017290?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217173500 +0000" stop="20261217182200 +0000" channel="59">
-    <title>To Catch A Smuggler</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217182200 +0000" stop="20261217190600 +0000" channel="59">
     <title>To Catch A Smuggler</title>
     <desc />
@@ -855,5 +845,15 @@
     <title>Construction Fails</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950544?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="59">
+    <title>To Catch A Smuggler: Contraband Capture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971487?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="59">
+    <title>Destruction Decoded</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950549?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

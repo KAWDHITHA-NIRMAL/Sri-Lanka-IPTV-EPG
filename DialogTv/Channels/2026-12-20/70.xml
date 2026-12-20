@@ -3,26 +3,6 @@
   <channel id="70">
     <display-name>Channel 85</display-name>
   </channel>
-  <programme start="20261217171500 +0000" stop="20261217174500 +0000" channel="70">
-    <title>BGT Countdown - Best Knocks</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967101?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217174500 +0000" stop="20261217180000 +0000" channel="70">
-    <title>2nd ODI HLs IND v SL</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217181500 +0000" channel="70">
-    <title>TATA WPL HLs RCB vs DC</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020036?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217181500 +0000" stop="20261217183000 +0000" channel="70">
-    <title>PL Highlights Chelsea v Hull City</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964663?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217184500 +0000" channel="70">
     <title>IDFC FIRST Bank India v Australia 5th T20I HLs</title>
     <desc />
@@ -1671,5 +1651,25 @@
     <title>PL Highlights Arsenal v Man Utd</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021184?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222174500 +0000" stop="20261222180000 +0000" channel="70">
+    <title>PL Highlights Chelsea v Man Utd</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957841?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222181500 +0000" channel="70">
+    <title>PL Highlights Everton v Chelsea</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970651?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222181500 +0000" stop="20261222183000 +0000" channel="70">
+    <title>PL Highlights Liverpool v Sunderland</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018151?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222184500 +0000" channel="70">
+    <title>South Africa vs India T20I HLs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/942901?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

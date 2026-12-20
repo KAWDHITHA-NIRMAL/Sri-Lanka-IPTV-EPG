@@ -3,16 +3,6 @@
   <channel id="141">
     <display-name>Channel 2082</display-name>
   </channel>
-  <programme start="20261217173000 +0000" stop="20261217180000 +0000" channel="141">
-    <title>ACC Women's U19 Asia Cup 2026 - Bangladesh vs UAE Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021647?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="141">
-    <title>ACC Women's U19 Asia Cup 2026 - Sri Lanka vs Nepal Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021687?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217183000 +0000" stop="20261217193000 +0000" channel="141">
     <title>Sri Lanka vs India 2026 - 2nd Test Complete Highlights</title>
     <desc />
@@ -723,5 +713,10 @@
     <title>England vs India 2026 - 5th T20I Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/970977?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222203000 +0000" channel="141">
+    <title>England vs Australia 2023 2nd Test Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024308?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
