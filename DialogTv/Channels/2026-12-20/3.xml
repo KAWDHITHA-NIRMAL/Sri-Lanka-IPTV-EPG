@@ -3,51 +3,6 @@
   <channel id="3">
     <display-name>Channel 13</display-name>
   </channel>
-  <programme start="20261216173600 +0000" stop="20261217002900 +0000" channel="3">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217002900 +0000" stop="20261217003000 +0000" channel="3">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956619?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="3">
-    <title>Iraiyillam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217010000 +0000" stop="20261217013000 +0000" channel="3">
-    <title>News Paper Review</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956775?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217013000 +0000" stop="20261217020000 +0000" channel="3">
-    <title>Dlb Lottery Show</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956776?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="3">
-    <title>Kalakalappu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956777?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217030000 +0000" stop="20261217050000 +0000" channel="3">
-    <title>Vanakkam Nethra Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957824?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="3">
-    <title>Comedy Club</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50781?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217053000 +0000" stop="20261217063000 +0000" channel="3">
-    <title>Hit By Hit Music Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956778?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217063000 +0000" stop="20261217070000 +0000" channel="3">
     <title>Anupallavi</title>
     <desc />
@@ -687,5 +642,50 @@
     <title>End Of Transmission</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222002900 +0000" stop="20261222003000 +0000" channel="3">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956619?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="3">
+    <title>Iraiyillam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222013000 +0000" channel="3">
+    <title>News Paper Review</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956775?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222013000 +0000" stop="20261222020000 +0000" channel="3">
+    <title>Dlb Lottery Show</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956776?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="3">
+    <title>Kalakalappu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956777?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222050000 +0000" channel="3">
+    <title>Vanakkam Nethra Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957824?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222053000 +0000" channel="3">
+    <title>Comedy Club</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50781?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222063000 +0000" channel="3">
+    <title>Hit By Hit Music Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956778?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="3">
+    <title>Anupallavi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956341?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

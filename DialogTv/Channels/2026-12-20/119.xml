@@ -3,48 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261216183000 +0000" stop="20261216202000 +0000" channel="119">
-    <title>Champions Cup Exeter v Connacht</title>
-    <desc />
-  </programme>
-  <programme start="20261216202000 +0000" stop="20261216205000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2014 - Wales v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019548?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216205000 +0000" stop="20261216224000 +0000" channel="119">
-    <title>Champions Cup Bordeaux Begles v Stormers</title>
-    <desc />
-  </programme>
-  <programme start="20261216224000 +0000" stop="20261217003000 +0000" channel="119">
-    <title>Champions Cup Racing 92 v Gloucester</title>
-    <desc />
-  </programme>
-  <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2009 - Italy v Ireland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020093?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217010000 +0000" stop="20261217013000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2000 - Ireland v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018995?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217013000 +0000" stop="20261217032000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ulster v Bayonne</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021671?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217032000 +0000" stop="20261217051000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ospreys v Harlequins</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020754?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217051000 +0000" stop="20261217054000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 1998 - Wales v France</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217054000 +0000" stop="20261217073000 +0000" channel="119">
     <title>Champions Cup Stade Francais v Northampton</title>
     <desc />
@@ -291,12 +249,14 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020960?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220022500 +0000" stop="20261220041500 +0000" channel="119">
-    <title>United Rugby Championship Cardiff v Dragons</title>
+    <title>URC Cardiff v Dragons</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024006?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220041500 +0000" stop="20261220060500 +0000" channel="119">
-    <title>United Rugby Championship Sharks v Bulls</title>
+    <title>URC Sharks v Bulls</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024007?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220060500 +0000" stop="20261220063500 +0000" channel="119">
     <title>5 and 6 Nations Classics 2014 - France v Ireland</title>
@@ -304,20 +264,24 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018277?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220063500 +0000" stop="20261220082500 +0000" channel="119">
-    <title>United Rugby Championship Leinster v Glasgow Warriors</title>
+    <title>URC Leinster v Glasgow Warriors</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024008?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220082500 +0000" stop="20261220101500 +0000" channel="119">
-    <title>Top 14 Round 12</title>
+    <title>Top 14 Lyon v Toulon</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024009?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220101500 +0000" stop="20261220120500 +0000" channel="119">
-    <title>Top 14 Round 12</title>
+    <title>Top 14 Clermont Auvergne v Montpellier</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024010?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220120500 +0000" stop="20261220135500 +0000" channel="119">
-    <title>Top 14 Round 12</title>
+    <title>Top 14 Stade Francais v Toulouse</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024011?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220135500 +0000" stop="20261220145500 +0000" channel="119">
     <title>5 &amp; 6 Nations Classic Tries</title>
@@ -325,8 +289,9 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956649?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220145500 +0000" stop="20261220170000 +0000" channel="119">
-    <title>Live Gallagher Premiership Bristol v Narlequins</title>
+    <title>LIVE Gallagher Premiership Bristol v Harlequins</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024012?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="119">
     <title>5 and 6 Nations Classics 2005 - Wales v Ireland</title>
@@ -339,11 +304,12 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/960946?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220180000 +0000" stop="20261220195500 +0000" channel="119">
-    <title>Top 14 Round 12</title>
+    <title>Top 14 Lyon v Toulon</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024009?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261220195500 +0000" stop="20261220220500 +0000" channel="119">
-    <title>Live Top 14 Round 12</title>
+    <title>LIVE Top 14 Bordeaux Begles v Pau</title>
     <desc />
   </programme>
   <programme start="20261220220500 +0000" stop="20261220223000 +0000" channel="119">
@@ -351,78 +317,105 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020438?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261220223000 +0000" stop="20261221001000 +0000" channel="119">
-    <title>Gallagher Premiership Bristol v Narlequins</title>
+  <programme start="20261220223000 +0000" stop="20261221002000 +0000" channel="119">
+    <title>Gallagher Premiership Bristol v Harlequins</title>
     <desc />
   </programme>
-  <programme start="20261221001000 +0000" stop="20261221020000 +0000" channel="119">
-    <title>Champions Cup Racing 92 v Gloucester</title>
+  <programme start="20261221002000 +0000" stop="20261221021000 +0000" channel="119">
+    <title>Gallagher Premiership Leicester v Sale</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022192?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="119">
-    <title>5 &amp; 6 Nations Classic Tries</title>
+  <programme start="20261221021000 +0000" stop="20261221024000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2001 - Wales v England</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956649?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221045000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ulster v Bayonne</title>
+  <programme start="20261221024000 +0000" stop="20261221043000 +0000" channel="119">
+    <title>Top 14 Bordeaux Begles v Pau</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021671?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221045000 +0000" stop="20261221064000 +0000" channel="119">
-    <title>Champions Cup Montpellier v Bulls</title>
+  <programme start="20261221043000 +0000" stop="20261221062000 +0000" channel="119">
+    <title>URC Stormers v Lions</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021672?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024033?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221064000 +0000" stop="20261221071000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2012 - France v England</title>
+  <programme start="20261221062000 +0000" stop="20261221081000 +0000" channel="119">
+    <title>Gallagher Premiership Newcastle v Bath</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960946?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023523?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221071000 +0000" stop="20261221090000 +0000" channel="119">
-    <title>Champions Cup Exeter v Connacht</title>
+  <programme start="20261221081000 +0000" stop="20261221100000 +0000" channel="119">
+    <title>Gallagher Premiership Leicester v Sale</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022165?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221090000 +0000" stop="20261221105000 +0000" channel="119">
-    <title>Champions Cup Bordeaux Begles v Stormers</title>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 1988 - Wales v Scotland</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022166?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969537?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221105000 +0000" stop="20261221112000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2001 - Ireland v France</title>
+  <programme start="20261221103000 +0000" stop="20261221122000 +0000" channel="119">
+    <title>URC Cardiff v Dragons</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/963665?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024006?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221112000 +0000" stop="20261221131000 +0000" channel="119">
-    <title>Champions Cup Racing 92 v Gloucester</title>
+  <programme start="20261221122000 +0000" stop="20261221125000 +0000" channel="119">
+    <title>Top 14 Highlights Round 12</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022192?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221131000 +0000" stop="20261221150000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ulster v Bayonne</title>
+  <programme start="20261221125000 +0000" stop="20261221144000 +0000" channel="119">
+    <title>URC Sharks v Bulls</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021671?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024007?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221150000 +0000" stop="20261221165000 +0000" channel="119">
-    <title>EPCR Challenge Cup Ospreys v Harlequins</title>
+  <programme start="20261221144000 +0000" stop="20261221163000 +0000" channel="119">
+    <title>URC Leinster v Glasgow Warriors</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020754?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024008?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221165000 +0000" stop="20261221172000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 1990 - Scotland v England</title>
+  <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="119">
+    <title>Top 14 Highlights Round 12</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965950?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221172000 +0000" stop="20261221175000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2007 - Italy v France</title>
+  <programme start="20261221170000 +0000" stop="20261221185000 +0000" channel="119">
+    <title>Gallagher Premiership Northampton v Exeter</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954375?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261221175000 +0000" stop="20261221194000 +0000" channel="119">
-    <title>Champions Cup Stade Francais v Northampton</title>
+  <programme start="20261221185000 +0000" stop="20261221204000 +0000" channel="119">
+    <title>Gallagher Premiership Bristol v Harlequins</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018276?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221204000 +0000" stop="20261221211000 +0000" channel="119">
+    <title>Top 14 Highlights Round 12</title>
+    <desc />
+  </programme>
+  <programme start="20261221211000 +0000" stop="20261221230000 +0000" channel="119">
+    <title>URC Connacht v Edinburgh</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024034?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222005000 +0000" channel="119">
+    <title>Top 14 Lyon v Toulon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024009?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222005000 +0000" stop="20261222024000 +0000" channel="119">
+    <title>Top 14 Clermont Auvergne v Montpellier</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024010?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222024000 +0000" stop="20261222034000 +0000" channel="119">
+    <title>5 &amp; 6 Nations Golden Moments</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024035?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222034000 +0000" stop="20261222053000 +0000" channel="119">
+    <title>URC Munster v Scarlets</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024036?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222072000 +0000" channel="119">
+    <title>URC Ulster v Ospreys</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024037?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

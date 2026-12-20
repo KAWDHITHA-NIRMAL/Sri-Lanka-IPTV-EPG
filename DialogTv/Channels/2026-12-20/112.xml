@@ -3,41 +3,6 @@
   <channel id="112">
     <display-name>Channel 125</display-name>
   </channel>
-  <programme start="20261216171400 +0000" stop="20261216190800 +0000" channel="112">
-    <title>Mojin The Treasure Valley</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018828?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216190800 +0000" stop="20261216202700 +0000" channel="112">
-    <title>Darkroom</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017474?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216202700 +0000" stop="20261216213800 +0000" channel="112">
-    <title>Catch The Dragon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017303?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216213800 +0000" stop="20261216225600 +0000" channel="112">
-    <title>Seven Swords</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017297?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216225600 +0000" stop="20261217003000 +0000" channel="112">
-    <title>Jurassic City</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020470?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217003000 +0000" stop="20261217033000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217033000 +0000" stop="20261217063000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217063000 +0000" stop="20261217065000 +0000" channel="112">
     <title>Tinker Bell And The Great Fairy Rescue</title>
     <desc />
@@ -243,67 +208,147 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261220033000 +0000" stop="20261220063000 +0000" channel="112">
+  <programme start="20261220033000 +0000" stop="20261220041700 +0000" channel="112">
+    <title>Romy And Michele's High School Reunion</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021809?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220041700 +0000" stop="20261220054400 +0000" channel="112">
+    <title>Detective Di Skeleton General</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018256?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220054400 +0000" stop="20261220072700 +0000" channel="112">
+    <title>Resident Evil: Afterlife</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024013?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220072700 +0000" stop="20261220090700 +0000" channel="112">
+    <title>Madagascar 3: Europe's Most Wanted</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022566?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220090700 +0000" stop="20261220104000 +0000" channel="112">
+    <title>Super Icyclone</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022571?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220104000 +0000" stop="20261220121700 +0000" channel="112">
+    <title>Under The Broadwalk</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023606?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220121700 +0000" stop="20261220133800 +0000" channel="112">
+    <title>Tinker Bell And The Great Fairy Rescue</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968567?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220133800 +0000" stop="20261220153000 +0000" channel="112">
+    <title>The Interview</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024027?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220172700 +0000" channel="112">
+    <title>Elysium</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020814?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220172700 +0000" stop="20261220190400 +0000" channel="112">
+    <title>The Dark Tower (2017)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024028?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220190400 +0000" stop="20261220205400 +0000" channel="112">
+    <title>Mojin The Treasure Valley</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018828?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220205400 +0000" stop="20261220224100 +0000" channel="112">
+    <title>Journey To The West:Conquering The Demon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970741?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261220224100 +0000" stop="20261221000100 +0000" channel="112">
+    <title>Jurassic City</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020470?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221000100 +0000" stop="20261221013900 +0000" channel="112">
+    <title>King Of Serpant</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018825?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221013900 +0000" stop="20261221032900 +0000" channel="112">
+    <title>Monster University</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024029?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221032900 +0000" stop="20261221050400 +0000" channel="112">
+    <title>G-Force</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022573?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221050400 +0000" stop="20261221064800 +0000" channel="112">
+    <title>Wall-E</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021812?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221064800 +0000" stop="20261221082700 +0000" channel="112">
+    <title>Penguins Of Madagascar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020102?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221082700 +0000" stop="20261221101000 +0000" channel="112">
+    <title>Up (2009)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021326?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221101000 +0000" stop="20261221114300 +0000" channel="112">
+    <title>The Tiger'S Apprentice</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221114300 +0000" stop="20261221133700 +0000" channel="112">
+    <title>Samson</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019399?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221133700 +0000" stop="20261221152900 +0000" channel="112">
+    <title>Monster Hunt 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022569?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221152900 +0000" stop="20261221174900 +0000" channel="112">
+    <title>Die Hard</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024030?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221174900 +0000" stop="20261221192600 +0000" channel="112">
+    <title>Finding Dory</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024031?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221192600 +0000" stop="20261221205300 +0000" channel="112">
+    <title>Unbending Mr. Fang</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021782?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221205300 +0000" stop="20261222003000 +0000" channel="112">
+    <title>Cosmoball</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024032?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222003000 +0000" stop="20261222033000 +0000" channel="112">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261220063000 +0000" stop="20261220093000 +0000" channel="112">
+  <programme start="20261222033000 +0000" stop="20261222063000 +0000" channel="112">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261220093000 +0000" stop="20261220123000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220123000 +0000" stop="20261220153000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220153000 +0000" stop="20261220183000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220183000 +0000" stop="20261220213000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221003000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221033000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221033000 +0000" stop="20261221063000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221063000 +0000" stop="20261221093000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221093000 +0000" stop="20261221123000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221123000 +0000" stop="20261221153000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221153000 +0000" stop="20261221184400 +0000" channel="112">
+  <programme start="20261222063000 +0000" stop="20261222093000 +0000" channel="112">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />

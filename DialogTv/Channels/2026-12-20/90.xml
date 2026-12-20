@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261216171400 +0000" stop="20261216200000 +0000" channel="90">
-    <title>Lashkar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019530?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216230000 +0000" channel="90">
-    <title>Kaali Topi Laal Roomaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968716?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261216230000 +0000" stop="20261217020000 +0000" channel="90">
-    <title>Ek Aur Prem Deewani</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969470?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217020000 +0000" stop="20261217051100 +0000" channel="90">
-    <title>Aaj Ka Mahaatma</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020064?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217051100 +0000" stop="20261217080900 +0000" channel="90">
     <title>Pighalta Aasman</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Guddu Ki Gun</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/972089?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221230000 +0000" channel="90">
+    <title>Drishyam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017024?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222020000 +0000" channel="90">
+    <title>Hum Hai Champions</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017389?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222050000 +0000" channel="90">
+    <title>Kusthi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972332?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222080000 +0000" channel="90">
+    <title>Agni Varsha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/968942?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
