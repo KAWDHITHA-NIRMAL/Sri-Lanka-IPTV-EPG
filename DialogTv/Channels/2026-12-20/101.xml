@@ -3,26 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261217040000 +0000" stop="20261217073000 +0000" channel="101">
-    <title>Kathirukka Neramillai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021983?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217073000 +0000" stop="20261217100000 +0000" channel="101">
-    <title>Soodhu Kavvum</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021298?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217100000 +0000" stop="20261217130000 +0000" channel="101">
-    <title>Rekka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021299?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217130000 +0000" stop="20261217160300 +0000" channel="101">
-    <title>Veerame Vaagai Soodum</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021300?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217160300 +0000" stop="20261217181900 +0000" channel="101">
     <title>Jawan</title>
     <desc />
@@ -262,5 +242,25 @@
     <title>Periya Kudumbham</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022121?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222073000 +0000" stop="20261222100000 +0000" channel="101">
+    <title>Virupaksha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022122?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222130000 +0000" channel="101">
+    <title>Yellow</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022123?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222163000 +0000" channel="101">
+    <title>Ace</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022124?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222163000 +0000" stop="20261222190000 +0000" channel="101">
+    <title>Kappal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021307?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261217051100 +0000" stop="20261217080900 +0000" channel="90">
-    <title>Pighalta Aasman</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020065?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217080900 +0000" stop="20261217111500 +0000" channel="90">
-    <title>Khel Khilari Ka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020066?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217111500 +0000" stop="20261217140000 +0000" channel="90">
-    <title>Krantiveer</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020067?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217140000 +0000" stop="20261217172100 +0000" channel="90">
-    <title>Aakhri Ghulam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020068?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217172100 +0000" stop="20261217200000 +0000" channel="90">
     <title>International Crook</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Agni Varsha</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/968942?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222110000 +0000" channel="90">
+    <title>China Gate</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981454?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="90">
+    <title>Geet</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018194?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222170000 +0000" channel="90">
+    <title>Maati Maangey Khoon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972329?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222200000 +0000" channel="90">
+    <title>Alag</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972328?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

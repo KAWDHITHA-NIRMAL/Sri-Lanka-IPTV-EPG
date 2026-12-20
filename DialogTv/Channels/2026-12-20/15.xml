@@ -3,31 +3,6 @@
   <channel id="15">
     <display-name>Channel 21</display-name>
   </channel>
-  <programme start="20261217063000 +0000" stop="20261217070000 +0000" channel="15">
-    <title>Siyatha News-Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956837?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217070000 +0000" stop="20261217123000 +0000" channel="15">
-    <title>6th ODI Rti- Series Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970223?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217123000 +0000" stop="20261217133000 +0000" channel="15">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217133000 +0000" stop="20261217153000 +0000" channel="15">
-    <title>6th ODI Rti- Series Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970223?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261217153000 +0000" stop="20261217163000 +0000" channel="15">
-    <title>Siyatha News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961649?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261217163000 +0000" stop="20261217183000 +0000" channel="15">
     <title>Ravana</title>
     <desc />
@@ -481,5 +456,30 @@
     <title>Siyatha News-Live</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956837?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222123000 +0000" channel="15">
+    <title>5Th ODI Rti- Series Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970223?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222123000 +0000" stop="20261222133000 +0000" channel="15">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951763?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222153000 +0000" channel="15">
+    <title>5Th ODI Rti- Series Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970223?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222153000 +0000" stop="20261222163000 +0000" channel="15">
+    <title>Siyatha News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961649?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261222163000 +0000" stop="20261222183000 +0000" channel="15">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
