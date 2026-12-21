@@ -3,41 +3,6 @@
   <channel id="12">
     <display-name>Channel 2417</display-name>
   </channel>
-  <programme start="20261218063000 +0000" stop="20261218093000 +0000" channel="12">
-    <title>TNL Hitz</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019983?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218093000 +0000" stop="20261218123000 +0000" channel="12">
-    <title>Mix Chart</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019984?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218123000 +0000" stop="20261218124000 +0000" channel="12">
-    <title>Pansil</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019985?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218124000 +0000" stop="20261218130000 +0000" channel="12">
-    <title>Budhist Songs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019986?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="12">
-    <title>Deshabimani Gee</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019987?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218133000 +0000" stop="20261218153000 +0000" channel="12">
-    <title>Sith Gath Gee</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019982?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218153000 +0000" stop="20261218183000 +0000" channel="12">
-    <title>Back To Back</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020001?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261218183000 +0000" stop="20261219003000 +0000" channel="12">
     <title>Back To Back</title>
     <desc />
@@ -254,5 +219,35 @@
   <programme start="20261223063000 +0000" stop="20261223093000 +0000" channel="12">
     <title>Poya Day Special Program</title>
     <desc />
+  </programme>
+  <programme start="20261223093000 +0000" stop="20261223123000 +0000" channel="12">
+    <title>Poya Day Special Program</title>
+    <desc />
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223124000 +0000" channel="12">
+    <title>Pansil</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019985?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223124000 +0000" stop="20261223130000 +0000" channel="12">
+    <title>Poya Day Special</title>
+    <desc />
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="12">
+    <title>Poya Day Special</title>
+    <desc />
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223153000 +0000" channel="12">
+    <title>Poya Day Special</title>
+    <desc />
+  </programme>
+  <programme start="20261223153000 +0000" stop="20261223183000 +0000" channel="12">
+    <title>Poya Day Special</title>
+    <desc />
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261224003000 +0000" channel="12">
+    <title>Back To Back</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020001?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

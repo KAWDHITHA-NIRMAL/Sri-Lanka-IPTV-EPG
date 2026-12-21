@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261218050000 +0000" stop="20261218080000 +0000" channel="90">
-    <title>Juaari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020365?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218110000 +0000" channel="90">
-    <title>Main Intequam Loonga</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020366?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218140000 +0000" channel="90">
-    <title>Devta</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020367?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218170000 +0000" channel="90">
-    <title>Jungle (2000)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020368?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261218170000 +0000" stop="20261218200000 +0000" channel="90">
     <title>100 Days Of Love</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Kundan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017020?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223110000 +0000" channel="90">
+    <title>Kaun Kare Kurbanie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022106?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223140000 +0000" channel="90">
+    <title>Chalte Chalte</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022107?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223170600 +0000" channel="90">
+    <title>Wafadaar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018202?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223170600 +0000" stop="20261223200000 +0000" channel="90">
+    <title>Race (2019)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022108?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
