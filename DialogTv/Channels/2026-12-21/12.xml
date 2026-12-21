@@ -3,21 +3,6 @@
   <channel id="12">
     <display-name>Channel 2417</display-name>
   </channel>
-  <programme start="20261217183000 +0000" stop="20261218003000 +0000" channel="12">
-    <title>Back To Back</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020001?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218043000 +0000" channel="12">
-    <title>Morning Mix</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020002?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218043000 +0000" stop="20261218063000 +0000" channel="12">
-    <title>Sith Gath Gee</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019982?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261218063000 +0000" stop="20261218093000 +0000" channel="12">
     <title>TNL Hitz</title>
     <desc />
@@ -257,5 +242,17 @@
     <title>Budhist Songs</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1019986?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223043000 +0000" channel="12">
+    <title>Poya Day Special Program</title>
+    <desc />
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223063000 +0000" channel="12">
+    <title>Poya Day Special Program</title>
+    <desc />
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223093000 +0000" channel="12">
+    <title>Poya Day Special Program</title>
+    <desc />
   </programme>
 </tv>
