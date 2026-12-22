@@ -3,21 +3,6 @@
   <channel id="114">
     <display-name>Channel 120</display-name>
   </channel>
-  <programme start="20261219145000 +0000" stop="20261219174000 +0000" channel="114">
-    <title>Mission: Impossible - The Final Reckoning</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020726?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219174000 +0000" stop="20261219191500 +0000" channel="114">
-    <title>A Quiet Place</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020727?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219191500 +0000" stop="20261219205500 +0000" channel="114">
-    <title>A Quiet Place Part Ii</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018299?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219205500 +0000" stop="20261219222000 +0000" channel="114">
     <title>Paw Patrol: The Movie</title>
     <desc />
@@ -347,5 +332,20 @@
     <title>How To Train Your Dragon</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/971648?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224203000 +0000" channel="114">
+    <title>Four Christmases</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020965?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224220500 +0000" channel="114">
+    <title>Protector</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020312?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224220500 +0000" stop="20261224233500 +0000" channel="114">
+    <title>Paw Patrol: The Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018512?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

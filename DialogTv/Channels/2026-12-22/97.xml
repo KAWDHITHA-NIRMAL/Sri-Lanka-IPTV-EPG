@@ -3,16 +3,6 @@
   <channel id="97">
     <display-name>Channel 104</display-name>
   </channel>
-  <programme start="20261219160000 +0000" stop="20261219193000 +0000" channel="97">
-    <title>Dhanam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023615?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219203000 +0000" channel="97">
-    <title>Inthavaara Kalakalappu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950245?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219203000 +0000" stop="20261219230000 +0000" channel="97">
     <title>Kutram Kadithal</title>
     <desc />
@@ -597,5 +587,15 @@
     <title>Sagaa</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023632?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224203000 +0000" channel="97">
+    <title>Inthavaara Kalakalappu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950245?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224230000 +0000" channel="97">
+    <title>Nandhu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023633?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

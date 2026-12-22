@@ -3,11 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="90">
-    <title>Man On Mission Fauladi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020680?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="90">
     <title>Madrangi</title>
     <desc />
@@ -207,5 +202,10 @@
     <title>Koyelaanchal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022783?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224230000 +0000" channel="90">
+    <title>Demon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022784?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

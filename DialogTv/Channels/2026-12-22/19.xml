@@ -3,11 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261219173000 +0000" stop="20261219203000 +0000" channel="19">
-    <title>Angana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020334?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219203000 +0000" stop="20261219233000 +0000" channel="19">
     <title>Piththala Kondaruma</title>
     <desc />
@@ -232,5 +227,10 @@
     <title>Angana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020334?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224233000 +0000" channel="19">
+    <title>Ahankara Nagare</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,11 +3,6 @@
   <channel id="93">
     <display-name>Channel 100</display-name>
   </channel>
-  <programme start="20261219173000 +0000" stop="20261219210000 +0000" channel="93">
-    <title>Porinchu Mariyam Jose</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018175?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219210000 +0000" stop="20261219233000 +0000" channel="93">
     <title>Jothi</title>
     <desc />
@@ -387,5 +382,10 @@
     <title>Carbon</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022791?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224233000 +0000" channel="93">
+    <title>Appatha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022965?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

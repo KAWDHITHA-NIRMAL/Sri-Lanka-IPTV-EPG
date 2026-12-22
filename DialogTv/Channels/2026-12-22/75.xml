@@ -3,21 +3,6 @@
   <channel id="75">
     <display-name>Channel 77</display-name>
   </channel>
-  <programme start="20261219163500 +0000" stop="20261219173500 +0000" channel="75">
-    <title>C.B. Strike S4</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972303?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219173500 +0000" stop="20261219183500 +0000" channel="75">
-    <title>C.B. Strike S4</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972303?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219183500 +0000" stop="20261219202500 +0000" channel="75">
-    <title>The Conjuring: The Devil Made Me Do It</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981181?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219202500 +0000" stop="20261219221000 +0000" channel="75">
     <title>You, Me &amp; Tuscany</title>
     <desc />
@@ -457,5 +442,20 @@
     <title>Eddington</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020061?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224192500 +0000" stop="20261224195500 +0000" channel="75">
+    <title>Getting On S1</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022085?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224195500 +0000" stop="20261224212500 +0000" channel="75">
+    <title>The Fallout</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018081?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224212500 +0000" stop="20261224233500 +0000" channel="75">
+    <title>Bury My Heart At Wounded Knee</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018077?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

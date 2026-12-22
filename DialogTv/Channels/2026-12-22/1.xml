@@ -3,31 +3,6 @@
   <channel id="1">
     <display-name>Channel 11</display-name>
   </channel>
-  <programme start="20261219163000 +0000" stop="20261219183000 +0000" channel="1">
-    <title>Me Wasantha Kalayai -  Back to Back</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965434?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219183000 +0000" stop="20261219193000 +0000" channel="1">
-    <title>Channel One Highway</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/683753?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219203000 +0000" channel="1">
-    <title>Radio One</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/437045?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="1">
-    <title>Hitha Langa Doc 990</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/684777?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="1">
-    <title>Suwa Arana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957193?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219213000 +0000" stop="20261219223000 +0000" channel="1">
     <title>One Life</title>
     <desc />
@@ -667,5 +642,30 @@
     <title>World Wide</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956323?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224193000 +0000" channel="1">
+    <title>Channel One Highway</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/683753?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224193000 +0000" stop="20261224200000 +0000" channel="1">
+    <title>Me Wasantha Kalayai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965431?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="1">
+    <title>Api Api Wage</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957035?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224213000 +0000" channel="1">
+    <title>Radio One</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/437045?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224213000 +0000" stop="20261224223000 +0000" channel="1">
+    <title>Signal and Noise</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964420?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

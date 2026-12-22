@@ -3,16 +3,6 @@
   <channel id="40">
     <display-name>Channel 46</display-name>
   </channel>
-  <programme start="20261219173000 +0000" stop="20261219183000 +0000" channel="40">
-    <title>Awaaz De Kahan Hai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950028?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219183000 +0000" stop="20261219203000 +0000" channel="40">
-    <title>Bajao</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950029?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219203000 +0000" stop="20261219233000 +0000" channel="40">
     <title>Bajao</title>
     <desc />
@@ -507,5 +497,15 @@
     <title>Awaaz De Kahan Hai</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950028?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224203000 +0000" channel="40">
+    <title>Bajao</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950029?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224233000 +0000" channel="40">
+    <title>Bajao</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950029?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

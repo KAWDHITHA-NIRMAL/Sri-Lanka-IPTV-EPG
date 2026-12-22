@@ -3,11 +3,6 @@
   <channel id="51">
     <display-name>Channel 57</display-name>
   </channel>
-  <programme start="20261219173000 +0000" stop="20261219213000 +0000" channel="51">
-    <title>Lion Guard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950047?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219213000 +0000" stop="20261220003000 +0000" channel="51">
     <title>Mickey Mouse Clubhouse</title>
     <desc />
@@ -332,5 +327,10 @@
     <title>Lion Guard</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950047?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224213000 +0000" stop="20261225003000 +0000" channel="51">
+    <title>Mickey Mouse Clubhouse</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950239?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

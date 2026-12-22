@@ -3,11 +3,6 @@
   <channel id="94">
     <display-name>Channel 101</display-name>
   </channel>
-  <programme start="20261219173000 +0000" stop="20261219203000 +0000" channel="94">
-    <title>Thavamai Thavamirunthu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022139?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219203000 +0000" stop="20261219233000 +0000" channel="94">
     <title>Parasuram</title>
     <desc />
@@ -495,5 +490,15 @@
     <title>Maya Bazaar</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024354?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="94">
+    <title>Hit List</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951939?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224233000 +0000" channel="94">
+    <title>Meenava Nanban</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024353?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

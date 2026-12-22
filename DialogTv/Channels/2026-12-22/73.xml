@@ -3,21 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261219161500 +0000" stop="20261219180000 +0000" channel="73">
-    <title>Tremors</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019512?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219201500 +0000" channel="73">
-    <title>The Best Little House In Texas</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022586?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219201500 +0000" stop="20261219220000 +0000" channel="73">
-    <title>Kung Fu Panda 3</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020654?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="73">
     <title>It Takes Two</title>
     <desc />
@@ -287,5 +272,15 @@
     <title>Bad Teacher</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022073?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224184500 +0000" stop="20261224211500 +0000" channel="73">
+    <title>Mr. Smith Goes To Washington</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022763?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224211500 +0000" stop="20261224234500 +0000" channel="73">
+    <title>It's A Wonderful Life</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022764?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

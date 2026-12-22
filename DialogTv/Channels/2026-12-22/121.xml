@@ -3,36 +3,6 @@
   <channel id="121">
     <display-name>Channel 127</display-name>
   </channel>
-  <programme start="20261219172000 +0000" stop="20261219193000 +0000" channel="121">
-    <title>Live PL 2026-27 Liverpool v Tottenham Hotspur</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023490?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="121">
-    <title>Premier League Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967481?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="121">
-    <title>Live Saturday Wrap</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967750?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="121">
-    <title>PL Netbusters</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951410?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219213000 +0000" stop="20261219214500 +0000" channel="121">
-    <title>PL Highlights Liverpool v Leeds United</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972187?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219214500 +0000" stop="20261219220000 +0000" channel="121">
-    <title>PL Highlights Man City v Chelsea</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972186?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219220000 +0000" stop="20261219221500 +0000" channel="121">
     <title>PL Highlights Arsenal v Bournemouth</title>
     <desc />
@@ -1256,5 +1226,34 @@
     <title>PL Countdown 26/27</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955705?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224174500 +0000" stop="20261224180000 +0000" channel="121">
+    <title>PL Highlights Liverpool v Brighton</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960355?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="121">
+    <title>PL Team Talk</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022835?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224193000 +0000" channel="121">
+    <title>PL Netbusters</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951410?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224193000 +0000" stop="20261224200000 +0000" channel="121">
+    <title>ICC CWC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021186?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="121">
+    <title>PL Highlights Aston villa v Nottm Forest</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025044?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224223000 +0000" channel="121">
+    <title>PL 2026-27 Nottm Forest v Arsenal</title>
+    <desc />
   </programme>
 </tv>

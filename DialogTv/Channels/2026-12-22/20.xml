@@ -3,16 +3,6 @@
   <channel id="20">
     <display-name>Channel 26</display-name>
   </channel>
-  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="20">
-    <title>Itin Itin Kohomada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958022?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="20">
-    <title>End of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219183000 +0000" stop="20261219235400 +0000" channel="20">
     <title>End of Transmission</title>
     <desc />
@@ -637,5 +627,13 @@
     <title>Jingle Jangle: A Christmas Journey</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023331?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="20">
+    <title>Mid Night Mass</title>
+    <desc />
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224235400 +0000" channel="20">
+    <title>Mid Night Mass</title>
+    <desc />
   </programme>
 </tv>

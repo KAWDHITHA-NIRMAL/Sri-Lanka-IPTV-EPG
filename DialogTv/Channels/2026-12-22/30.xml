@@ -3,36 +3,6 @@
   <channel id="30">
     <display-name>Channel 36</display-name>
   </channel>
-  <programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="30">
-    <title>Inside Story</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956405?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="30">
-    <title>Newshour</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956438?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="30">
-    <title>News Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956437?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="30">
-    <title>The Listening Post</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953071?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="30">
-    <title>Witness</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956478?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="30">
-    <title>Newshour</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956438?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="30">
     <title>News Live</title>
     <desc />
@@ -932,5 +902,35 @@
     <title>Inside Story</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956405?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="30">
+    <title>Newshour</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224193000 +0000" channel="30">
+    <title>News Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956437?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224193000 +0000" stop="20261224200000 +0000" channel="30">
+    <title>Talk To Al Jazeera</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953065?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="30">
+    <title>The Scarcer, The Better</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1016958?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="30">
+    <title>Newshour</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="30">
+    <title>News Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956437?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

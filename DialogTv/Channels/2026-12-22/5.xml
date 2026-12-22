@@ -3,16 +3,6 @@
   <channel id="5">
     <display-name>Channel 15</display-name>
   </channel>
-  <programme start="20261219160000 +0000" stop="20261219183000 +0000" channel="5">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219183000 +0000" stop="20261219213000 +0000" channel="5">
-    <title>Filler</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957175?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219213000 +0000" stop="20261220003000 +0000" channel="5">
     <title>Filler</title>
     <desc />
@@ -597,5 +587,15 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224213000 +0000" channel="5">
+    <title>Filler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957175?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224213000 +0000" stop="20261225003000 +0000" channel="5">
+    <title>Filler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957175?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

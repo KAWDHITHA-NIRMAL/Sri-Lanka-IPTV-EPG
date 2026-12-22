@@ -3,16 +3,6 @@
   <channel id="4">
     <display-name>Channel 14</display-name>
   </channel>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="4">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954661?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219190600 +0000" channel="4">
-    <title>Jaya Piritha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949583?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219190600 +0000" stop="20261219233000 +0000" channel="4">
     <title>Close Of Transmission</title>
     <desc />
@@ -902,5 +892,15 @@
     <title>Karaliya</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951958?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224183600 +0000" channel="4">
+    <title>Jaya Piritha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949583?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224183600 +0000" stop="20261224233500 +0000" channel="4">
+    <title>Close Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949554?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

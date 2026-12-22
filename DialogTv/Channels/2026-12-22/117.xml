@@ -3,16 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261219172500 +0000" stop="20261219192000 +0000" channel="117">
-    <title>Blade</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020721?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219192000 +0000" stop="20261219204500 +0000" channel="117">
-    <title>Watchmen: Chapter Ii</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020722?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219204500 +0000" stop="20261219221500 +0000" channel="117">
     <title>Cinema Verite: The Saga Of An American Family</title>
     <desc />
@@ -337,5 +327,20 @@
     <title>Daddy'S Home 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022811?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224180500 +0000" stop="20261224200500 +0000" channel="117">
+    <title>Scream 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019000?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224200500 +0000" stop="20261224220000 +0000" channel="117">
+    <title>Scream 3</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019542?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224220000 +0000" stop="20261224232500 +0000" channel="117">
+    <title>Life Support</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965892?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

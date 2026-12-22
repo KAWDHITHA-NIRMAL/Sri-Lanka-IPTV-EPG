@@ -3,36 +3,6 @@
   <channel id="60">
     <display-name>Channel 60</display-name>
   </channel>
-  <programme start="20261219165900 +0000" stop="20261219174700 +0000" channel="60">
-    <title>The Pack</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950128?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219174700 +0000" stop="20261219183500 +0000" channel="60">
-    <title>Desert Lion</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017453?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219183500 +0000" stop="20261219191400 +0000" channel="60">
-    <title>Secrets of the Elephants</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950460?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219191400 +0000" stop="20261219195900 +0000" channel="60">
-    <title>Animal Fight Club</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950443?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219195900 +0000" stop="20261219204300 +0000" channel="60">
-    <title>Eternal Enemies</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958731?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219204300 +0000" stop="20261219212700 +0000" channel="60">
-    <title>Africa's Deadliest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219212700 +0000" stop="20261219221100 +0000" channel="60">
     <title>Croc Wars: Grumeti Vs Mara</title>
     <desc />
@@ -722,5 +692,25 @@
     <title>Cheetahs Up Close With Bertie Gregory</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/968078?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224193000 +0000" channel="60">
+    <title>Serengeti Speed Queen</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955933?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="60">
+    <title>Africa's Deadliest</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224203000 +0000" stop="20261224213000 +0000" channel="60">
+    <title>Secrets Of The Penguins</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953472?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224213000 +0000" stop="20261224223000 +0000" channel="60">
+    <title>Cheetah The Masai Brotherhood</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950452?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
