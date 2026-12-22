@@ -3,51 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="123">
-    <title>ISL 2026-27 MD 10 - Bengaluru FC vs East Bengal FCHighlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022578?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218223000 +0000" channel="123">
-    <title>UFC 328 - Chimaev vs Strickland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021002?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218223000 +0000" stop="20261219003000 +0000" channel="123">
-    <title>Indian Super League 2026-27 NorthEast United FC vs Chennaiyin FC</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018911?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219003000 +0000" stop="20261219013000 +0000" channel="123">
-    <title>UFC 322 - Della Maddalena vs Makhachev</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021003?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="123">
-    <title>DP World Tour 2027 Highlights Capitol.com Australian Open</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023521?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="123">
-    <title>UCL 2026-27 League Phase MD 6 Manchester United vs RB Leipzig</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019304?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219023000 +0000" stop="20261219033000 +0000" channel="123">
-    <title>UFC FIGHT O'CLOCK 2.0 - BANTAMWEIGHT</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020994?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219053000 +0000" channel="123">
-    <title>UEFA Champions League 2026/27 Manchester United vs RB Leipzig</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019482?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219053000 +0000" stop="20261219063000 +0000" channel="123">
-    <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219063000 +0000" stop="20261219073000 +0000" channel="123">
     <title>UFC FIGHT O'CLOCK 2.0 - BANTAMWEIGHT</title>
     <desc />
@@ -526,5 +481,47 @@
     <title>UFC 313 - Pereira vs Ankalaev</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024439?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223223000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 3 France vs Italy Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024435?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261224003000 +0000" channel="123">
+    <title>Indian Super League 2026-27 FC Goa vs Mohun Bagan Super Giant</title>
+    <desc />
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224013000 +0000" channel="123">
+    <title>UFC Main Event 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224020000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 4 Villarreal vs Paris Saint-Germain Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024440?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 4 AZ Alkmaar vs Juventus Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024441?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224023000 +0000" stop="20261224033000 +0000" channel="123">
+    <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224033000 +0000" stop="20261224053000 +0000" channel="123">
+    <title>Indian Super League 2026-27 Bengaluru FC vs Punjab FC</title>
+    <desc />
+  </programme>
+  <programme start="20261224053000 +0000" stop="20261224063000 +0000" channel="123">
+    <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224063000 +0000" stop="20261224073000 +0000" channel="123">
+    <title>TUF # 3406 Settle the Score</title>
+    <desc />
   </programme>
 </tv>

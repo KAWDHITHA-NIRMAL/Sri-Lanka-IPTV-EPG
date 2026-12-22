@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261218170000 +0000" stop="20261218200000 +0000" channel="95">
-    <title>Engeyo Ketta Kural</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218223000 +0000" channel="95">
-    <title>Udhiri Pookal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020932?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218223000 +0000" stop="20261219013000 +0000" channel="95">
-    <title>Janvury One</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020937?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219043000 +0000" channel="95">
-    <title>Doss</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020938?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219043000 +0000" stop="20261219073000 +0000" channel="95">
     <title>Nadigan</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Gopura Dheepam</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024270?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223223000 +0000" channel="95">
+    <title>Subaash</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024267?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261224013000 +0000" channel="95">
+    <title>Sena</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024272?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224043000 +0000" channel="95">
+    <title>Neruppu Da</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024273?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224043000 +0000" stop="20261224073000 +0000" channel="95">
+    <title>Ponn Vilangu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024274?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

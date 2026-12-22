@@ -3,31 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218193000 +0000" stop="20261218220000 +0000" channel="101">
-    <title>Mark Antony</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021310?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218220000 +0000" stop="20261219013000 +0000" channel="101">
-    <title>Karnan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021311?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219040000 +0000" channel="101">
-    <title>Kadugu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021312?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219040000 +0000" stop="20261219073200 +0000" channel="101">
     <title>Chinna Thambi</title>
     <desc />
@@ -257,5 +232,30 @@
     <title>Free Ticket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223193000 +0000" stop="20261223220000 +0000" channel="101">
+    <title>Karnan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021311?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261224010000 +0000" channel="101">
+    <title>Rummy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022793?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224040000 +0000" channel="101">
+    <title>Kingston</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022794?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224073000 +0000" channel="101">
+    <title>2.0</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022795?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,61 +3,6 @@
   <channel id="26">
     <display-name>Channel 32</display-name>
   </channel>
-  <programme start="20261218183000 +0000" stop="20261218193000 +0000" channel="26">
-    <title>Sadaham Arana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957924?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218193000 +0000" stop="20261218203000 +0000" channel="26">
-    <title>Kandy Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957650?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218203000 +0000" stop="20261218213000 +0000" channel="26">
-    <title>Colombo Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/52148?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218213000 +0000" stop="20261218223000 +0000" channel="26">
-    <title>Sadaham Muthu Wela- By Ven.Koralayagama Saranatissa Thero</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949708?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218223000 +0000" stop="20261218233000 +0000" channel="26">
-    <title>Ku'gala / Naranwala Daayaka Bana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956491?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="26">
-    <title>Seth Pirith Sadjayanawa - Damsak Pewathum Soothraya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956492?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="26">
-    <title>Sath Budu Kiri Ahara Poojawa - Sil Samada Karaveema</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965797?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="26">
-    <title>Arihath Guna Waruna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956547?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="26">
-    <title>Arihath Guna Waruna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956547?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="26">
-    <title>Sangayana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956414?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="26">
-    <title>Sarwagnna Dhaathu Poojaawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956540?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="26">
     <title>Dhamma Sanganee Aththa Deepani</title>
     <desc />
@@ -668,5 +613,70 @@
     <title>Saddharmapprabha- Ven.Balangoda Radha Thero</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/953406?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223193000 +0000" stop="20261223203000 +0000" channel="26">
+    <title>Kandy Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957650?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223203000 +0000" stop="20261223213000 +0000" channel="26">
+    <title>Colombo Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/52148?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223213000 +0000" stop="20261223223000 +0000" channel="26">
+    <title>Sadaham Muthu Wela- By Ven.Koralayagama Saranatissa Thero</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949708?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261223233000 +0000" channel="26">
+    <title>Ku'gala / Naranwala Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956491?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="26">
+    <title>Seth Pirith Sadjayanawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951794?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="26">
+    <title>Sath Budu Kiri Ahara Poojawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956551?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="26">
+    <title>Vishesha Dharmadeshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952995?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="26">
+    <title>Pinbara Udesana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/753059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224023000 +0000" stop="20261224033000 +0000" channel="26">
+    <title>Sasarin Niwanata By Ven.Thapowanaye Ariyadaja Thero</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/698978?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224033000 +0000" stop="20261224043000 +0000" channel="26">
+    <title>Vibajjha Wadha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952996?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224043000 +0000" stop="20261224053000 +0000" channel="26">
+    <title>Colombo Daayaka Bana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/52148?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="26">
+    <title>Sarwagnna Dhaathu Poojaawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956540?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224070000 +0000" channel="26">
+    <title>Uruma Yathra</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952997?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
