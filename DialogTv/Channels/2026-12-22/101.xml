@@ -3,26 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261219040000 +0000" stop="20261219073200 +0000" channel="101">
-    <title>Chinna Thambi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021313?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219073200 +0000" stop="20261219100700 +0000" channel="101">
-    <title>Sowkarpettai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021314?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219100700 +0000" stop="20261219130100 +0000" channel="101">
-    <title>Mirugaa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021315?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219130100 +0000" stop="20261219160000 +0000" channel="101">
-    <title>Cold Case</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021316?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261219160000 +0000" stop="20261219183000 +0000" channel="101">
     <title>Vantha Rajavathaan Varuven</title>
     <desc />
@@ -257,5 +237,25 @@
     <title>2.0</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022795?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224073000 +0000" stop="20261224100000 +0000" channel="101">
+    <title>Thumbaa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022796?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224100000 +0000" stop="20261224130000 +0000" channel="101">
+    <title>Annapoorani</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022797?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224160000 +0000" channel="101">
+    <title>Pournami Alaigal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224183000 +0000" channel="101">
+    <title>Endrendrum Punnagai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020848?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
