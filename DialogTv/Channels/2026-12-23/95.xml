@@ -3,21 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261219200000 +0000" stop="20261219223000 +0000" channel="95">
-    <title>Gowravam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020936?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219223000 +0000" stop="20261220013000 +0000" channel="95">
-    <title>Nootrenbathu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020941?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220013000 +0000" stop="20261220043000 +0000" channel="95">
-    <title>Thalainagaram</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020942?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220043000 +0000" stop="20261220073000 +0000" channel="95">
     <title>Murai Maman</title>
     <desc />
@@ -189,9 +174,9 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024275?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224103000 +0000" stop="20261224133000 +0000" channel="95">
-    <title>Mannavan Vanthanadi</title>
+    <title>Engal Thanga Raja</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024276?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025639?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224133000 +0000" stop="20261224170000 +0000" channel="95">
     <title>Senthamizh Paattu</title>
@@ -207,5 +192,20 @@
     <title>Raja Mariyaadhai</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024271?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224223000 +0000" stop="20261225013000 +0000" channel="95">
+    <title>Engal Thanga Raja</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025639?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225013000 +0000" stop="20261225043000 +0000" channel="95">
+    <title>Senthamizh Paattu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024277?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225043000 +0000" stop="20261225073000 +0000" channel="95">
+    <title>Moovendhar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024278?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

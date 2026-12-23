@@ -3,31 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261219204500 +0000" stop="20261219221500 +0000" channel="117">
-    <title>Cinema Verite: The Saga Of An American Family</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020723?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219221500 +0000" stop="20261220002000 +0000" channel="117">
-    <title>61*</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965710?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220002000 +0000" stop="20261220015000 +0000" channel="117">
-    <title>Fellow Traveller</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018308?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220015000 +0000" stop="20261220033000 +0000" channel="117">
-    <title>Cry Macho</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018305?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220033000 +0000" stop="20261220053000 +0000" channel="117">
-    <title>Indiana Jones And The Kingdom Of The Crystal Skull</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018307?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220053000 +0000" stop="20261220071500 +0000" channel="117">
     <title>The Legend Of Tarzan</title>
     <desc />
@@ -342,5 +317,30 @@
     <title>Life Support</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965892?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224232500 +0000" stop="20261225005500 +0000" channel="117">
+    <title>Cinema Verite: The Saga Of An American Family</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020723?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225005500 +0000" stop="20261225024500 +0000" channel="117">
+    <title>Ghost In The Shell</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017080?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225024500 +0000" stop="20261225043000 +0000" channel="117">
+    <title>Monster Trucks</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022804?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225043000 +0000" stop="20261225061500 +0000" channel="117">
+    <title>Stop-Loss</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023729?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225061500 +0000" stop="20261225080500 +0000" channel="117">
+    <title>Mountainhead</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019540?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

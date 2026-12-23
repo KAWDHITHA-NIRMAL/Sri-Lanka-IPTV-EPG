@@ -3,26 +3,6 @@
   <channel id="114">
     <display-name>Channel 120</display-name>
   </channel>
-  <programme start="20261219205500 +0000" stop="20261219222000 +0000" channel="114">
-    <title>Paw Patrol: The Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018512?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219222000 +0000" stop="20261220003000 +0000" channel="114">
-    <title>Fantastic Beasts: The Crimes Of Grindelwald</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020724?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220003000 +0000" stop="20261220021500 +0000" channel="114">
-    <title>How To Train Your Dragon: The Hidden World</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020725?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220021500 +0000" stop="20261220040000 +0000" channel="114">
-    <title>Supergirl</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023505?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220040000 +0000" stop="20261220064500 +0000" channel="114">
     <title>Mission: Impossible - The Final Reckoning</title>
     <desc />
@@ -347,5 +327,25 @@
     <title>Paw Patrol: The Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018512?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224233500 +0000" stop="20261225014500 +0000" channel="114">
+    <title>Fantastic Beasts: The Crimes Of Grindelwald</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020724?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225014500 +0000" stop="20261225035000 +0000" channel="114">
+    <title>How To Train Your Dragon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971648?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225035000 +0000" stop="20261225054000 +0000" channel="114">
+    <title>Dear Santa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019546?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225054000 +0000" stop="20261225080000 +0000" channel="114">
+    <title>Transformers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022806?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

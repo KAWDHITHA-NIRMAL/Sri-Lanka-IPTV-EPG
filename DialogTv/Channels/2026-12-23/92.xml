@@ -3,21 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="92">
-    <title>Coolie No. 1 (2020)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020685?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="92">
-    <title>Zinda</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023773?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220060000 +0000" channel="92">
-    <title>Crew</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020916?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="92">
     <title>Dil dhadakne do</title>
     <desc />
@@ -207,5 +192,20 @@
     <title>Jawan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022785?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225030000 +0000" channel="92">
+    <title>Pardes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022786?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225030000 +0000" stop="20261225060000 +0000" channel="92">
+    <title>Rudramadevi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022787?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225090000 +0000" channel="92">
+    <title>Don 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023730?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

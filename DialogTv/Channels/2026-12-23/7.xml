@@ -3,56 +3,6 @@
   <channel id="7">
     <display-name>Channel 3</display-name>
   </channel>
-  <programme start="20261219214000 +0000" stop="20261219235000 +0000" channel="7">
-    <title>On Air Promo</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956387?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261219235000 +0000" stop="20261220000500 +0000" channel="7">
-    <title>Dalada Piritha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956393?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220000500 +0000" stop="20261220002500 +0000" channel="7">
-    <title>Dalada Wandanawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965809?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220002500 +0000" stop="20261220005000 +0000" channel="7">
-    <title>Ehipassiko</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965810?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220005000 +0000" stop="20261220013000 +0000" channel="7">
-    <title>Mul Pituwa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956395?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="7">
-    <title>Mul Pituwa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956395?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="7">
-    <title>Loka Sithiyama</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956347?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220023000 +0000" stop="20261220043000 +0000" channel="7">
-    <title>Punchi Theatre</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949527?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220053000 +0000" channel="7">
-    <title>Tele Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958897?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220053000 +0000" stop="20261220062000 +0000" channel="7">
-    <title>Suwa Diwiya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220062000 +0000" stop="20261220070000 +0000" channel="7">
     <title>Swarnavahini News - Mid Day News</title>
     <desc />
@@ -566,9 +516,8 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/945952?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="7">
-    <title>Sponsored Program</title>
+    <title>Vaareta Baarayi - Sripada Documentary</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023533?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="7">
     <title>Yauwanaraamaya</title>
@@ -890,5 +839,90 @@
     <title>Aluth Sir</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949518?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224221000 +0000" stop="20261224224000 +0000" channel="7">
+    <title>Jahuta</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956351?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224224000 +0000" stop="20261224235000 +0000" channel="7">
+    <title>On Air Promo</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956387?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261224235000 +0000" stop="20261225000500 +0000" channel="7">
+    <title>Dalada Piritha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956393?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225000500 +0000" stop="20261225002500 +0000" channel="7">
+    <title>Dalada Wandanawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965809?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225002500 +0000" stop="20261225005000 +0000" channel="7">
+    <title>Ehipassiko</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965810?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225005000 +0000" stop="20261225013000 +0000" channel="7">
+    <title>Mul Pituwa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956395?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225062000 +0000" channel="7">
+    <title>Hada Bendi Naththala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023693?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225062000 +0000" stop="20261225064500 +0000" channel="7">
+    <title>Swarnavahini News - Mid Day News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/945952?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
