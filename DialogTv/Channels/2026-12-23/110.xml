@@ -3,11 +3,6 @@
   <channel id="110">
     <display-name>Channel 116</display-name>
   </channel>
-  <programme start="20261220173000 +0000" stop="20261220183000 +0000" channel="110">
-    <title>River Monsters</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960223?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220193000 +0000" channel="110">
     <title>Nature's Fast Attacks</title>
     <desc />
@@ -615,5 +610,10 @@
     <title>Surviving Australia</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023821?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225193000 +0000" channel="110">
+    <title>Iberian Vipers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023838?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

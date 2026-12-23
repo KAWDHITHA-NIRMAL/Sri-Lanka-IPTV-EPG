@@ -3,16 +3,6 @@
   <channel id="113">
     <display-name>Channel 119</display-name>
   </channel>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="113">
-    <title>Matlock S2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961784?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="113">
-    <title>Family Feud</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965731?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="113">
     <title>Ghosts S5</title>
     <desc />
@@ -652,5 +642,15 @@
     <title>Ghosts S6</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018303?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="113">
+    <title>Ghosts S6</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018303?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225193000 +0000" channel="113">
+    <title>Snapped: Killer Couples S17</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964654?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

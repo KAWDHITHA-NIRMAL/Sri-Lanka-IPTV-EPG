@@ -3,11 +3,6 @@
   <channel id="63">
     <display-name>Channel 70</display-name>
   </channel>
-  <programme start="20261220140000 +0000" stop="20261220183000 +0000" channel="63">
-    <title>Live - Final  - DP World ILT20 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023978?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220203000 +0000" channel="63">
     <title>Repeat - Seylan Bank vs Commercial Credit - -Women's 'A' Division - 34th MSBA League 2026</title>
     <desc />
@@ -964,5 +959,18 @@
   <programme start="20261225171500 +0000" stop="20261225174500 +0000" channel="63">
     <title>Highlights - Seylan Bank vs Fairfirst Insurance - Men's 'A' Division - Finals - 34th MSBA League 2026</title>
     <desc />
+  </programme>
+  <programme start="20261225174500 +0000" stop="20261225181500 +0000" channel="63">
+    <title>Highlights - Desert Vipers vs Gulf Giants - DP World ILT20 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261225181500 +0000" stop="20261225183000 +0000" channel="63">
+    <title>Highlights - Lyceum vs Science College - Inter School U13 Basketball Championship 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225193000 +0000" channel="63">
+    <title>Sports Program</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966835?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

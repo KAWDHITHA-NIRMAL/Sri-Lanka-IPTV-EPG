@@ -3,11 +3,6 @@
   <channel id="72">
     <display-name>Channel 79</display-name>
   </channel>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="72">
-    <title>Rogue Agent</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020669?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="72">
     <title>Extremely Wicked, Shockingly Evil A</title>
     <desc />
@@ -307,5 +302,10 @@
     <title>The Hurt Locker</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022769?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="72">
+    <title>Midway</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022770?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

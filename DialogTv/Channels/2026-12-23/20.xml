@@ -3,16 +3,6 @@
   <channel id="20">
     <display-name>Channel 26</display-name>
   </channel>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="20">
-    <title>CNA On TV Supreme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022495?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="20">
-    <title>End of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220235400 +0000" channel="20">
     <title>End of Transmission</title>
     <desc />
@@ -635,5 +625,15 @@
   <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="20">
     <title>Operation Christmas Drop</title>
     <desc />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="20">
+    <title>End of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="20">
+    <title>End of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

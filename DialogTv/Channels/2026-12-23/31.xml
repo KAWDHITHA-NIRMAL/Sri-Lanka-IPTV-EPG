@@ -3,16 +3,6 @@
   <channel id="31">
     <display-name>Channel 37</display-name>
   </channel>
-  <programme start="20261220170500 +0000" stop="20261220180000 +0000" channel="31">
-    <title>Recipe of the Year</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981073?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="31">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="31">
     <title>Stuff The British Stole</title>
     <desc />
@@ -747,5 +737,10 @@
     <title>Gardening Australia</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956582?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="31">
+    <title>AFLW Grand Final</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981119?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

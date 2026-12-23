@@ -3,21 +3,6 @@
   <channel id="122">
     <display-name>Channel 128</display-name>
   </channel>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="122">
-    <title>ONE : Championship Classics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951367?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220181500 +0000" channel="122">
-    <title>IDFC FIRST Bank India v Australia 1st T20I HLs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019949?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220181500 +0000" stop="20261220183000 +0000" channel="122">
-    <title>IDFC FIRST Bank India v Australia 2nd T20I HLs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019950?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220203000 +0000" channel="122">
     <title>PL 2026-27 Man Utd v Aston villa</title>
     <desc />
@@ -1396,5 +1381,19 @@
     <title>ONE : Championship Classics</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951367?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225181500 +0000" channel="122">
+    <title>TATA IPL 2026 HLs PBKS v SRH</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970085?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225181500 +0000" stop="20261225183000 +0000" channel="122">
+    <title>TATA IPL 2026 HLs MI v SRH</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025056?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225203000 +0000" channel="122">
+    <title>PL 2026-27 Coventry City v Crystal Palace</title>
+    <desc />
   </programme>
 </tv>

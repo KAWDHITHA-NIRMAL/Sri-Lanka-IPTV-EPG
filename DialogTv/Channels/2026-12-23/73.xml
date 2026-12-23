@@ -3,11 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261220161500 +0000" stop="20261220183000 +0000" channel="73">
-    <title>The Best Little House In Texas</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022586?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220210000 +0000" channel="73">
     <title>Red Dragon</title>
     <desc />
@@ -277,5 +272,10 @@
     <title>Kung Fu Panda 3</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020654?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="73">
+    <title>It Takes Two</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023485?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

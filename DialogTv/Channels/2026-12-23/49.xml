@@ -3,21 +3,6 @@
   <channel id="49">
     <display-name>Channel 55</display-name>
   </channel>
-  <programme start="20261220171500 +0000" stop="20261220174000 +0000" channel="49">
-    <title>The Loud House</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220174000 +0000" stop="20261220180000 +0000" channel="49">
-    <title>The Loud House</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220182500 +0000" channel="49">
-    <title>Henry Danger</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961018?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220182500 +0000" stop="20261220185000 +0000" channel="49">
     <title>Henry Danger</title>
     <desc />
@@ -1582,5 +1567,14 @@
     <title>The Loud House</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225175000 +0000" stop="20261225180000 +0000" channel="49">
+    <title>The Loud House</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225191500 +0000" channel="49">
+    <title>A Loud House Christmas Movie: Naughty or Nice</title>
+    <desc />
   </programme>
 </tv>

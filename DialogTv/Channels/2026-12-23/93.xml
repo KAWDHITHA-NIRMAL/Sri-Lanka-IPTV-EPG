@@ -3,11 +3,6 @@
   <channel id="93">
     <display-name>Channel 100</display-name>
   </channel>
-  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="93">
-    <title>Arjun Varma</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022546?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="93">
     <title>Most Eligible Bachelor</title>
     <desc />
@@ -412,5 +407,10 @@
     <title>Mr And Mrs Ramachari</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023744?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225200000 +0000" channel="93">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023745?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

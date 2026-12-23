@@ -3,21 +3,6 @@
   <channel id="68">
     <display-name>Channel 75</display-name>
   </channel>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="68">
-    <title>Cricket Countdown - IND v SL Series 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023969?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220181500 +0000" channel="68">
-    <title>2nd ODI HLs SA W v India W</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019680?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220181500 +0000" stop="20261220183000 +0000" channel="68">
-    <title>3rd ODI HLs IND v SL</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022519?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220184500 +0000" channel="68">
     <title>ICC Champions Trophy 2025 HLTS IND v AUS</title>
     <desc />
@@ -1553,5 +1538,20 @@
   <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="68">
     <title>Pujara Experience: BGT Special</title>
     <desc />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225181500 +0000" channel="68">
+    <title>3rd ODI HLs SA W v India W</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024973?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225181500 +0000" stop="20261225183000 +0000" channel="68">
+    <title>2nd T20I HLs IND v SL</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022755?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="68">
+    <title>Muthoot Fincorp 3rd T20I HLs IND v WI</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955947?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

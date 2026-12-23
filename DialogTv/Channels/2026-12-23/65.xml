@@ -3,16 +3,6 @@
   <channel id="65">
     <display-name>Channel 72</display-name>
   </channel>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="65">
-    <title>New Zealand-W vs Bangladesh-W 2026 - 1st ODI Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="65">
-    <title>ACC Women's U19 Asia Cup 2026 - Semi Final 1 Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023508?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220183000 +0000" stop="20261220193000 +0000" channel="65">
     <title>Sri Lanka vs India 2026 - 1st Test Complete Highlights</title>
     <desc />
@@ -715,5 +705,10 @@
     <title>England vs India 2026 - 3rd ODI Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021062?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225203000 +0000" channel="65">
+    <title>England vs India 2025 1st Test Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024307?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

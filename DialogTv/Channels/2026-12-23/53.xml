@@ -3,16 +3,6 @@
   <channel id="53">
     <display-name>Channel 68</display-name>
   </channel>
-  <programme start="20261220172900 +0000" stop="20261220175900 +0000" channel="53">
-    <title>A Fun Day of Games &amp; Construction</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950353?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220175900 +0000" stop="20261220182800 +0000" channel="53">
-    <title>Underwater Learning Adventures!</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950352?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220182800 +0000" stop="20261220185900 +0000" channel="53">
     <title>A Big Ocean Clean Up Day!</title>
     <desc />
@@ -1127,5 +1117,20 @@
     <title>Joyful Nature November Park Days!</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950308?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225173300 +0000" stop="20261225180000 +0000" channel="53">
+    <title>Gentle Nature November Garden Days!</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950308?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="53">
+    <title>A Big Day Of Games &amp; Fun!</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950352?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225185900 +0000" channel="53">
+    <title>Colors, Shapes &amp; Numbers!</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/762716?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

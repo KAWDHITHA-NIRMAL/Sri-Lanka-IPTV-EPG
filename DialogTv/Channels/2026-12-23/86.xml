@@ -3,11 +3,6 @@
   <channel id="86">
     <display-name>Channel 93</display-name>
   </channel>
-  <programme start="20261220142000 +0000" stop="20261220180500 +0000" channel="86">
-    <title>Taare Zameen Par</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024018?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220180500 +0000" stop="20261220204200 +0000" channel="86">
     <title>Turbo</title>
     <desc />
@@ -234,6 +229,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950002?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225153000 +0000" stop="20261225183000 +0000" channel="86">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950002?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225213000 +0000" channel="86">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950002?accessKey=WkVjNWNscFhORDBLCg==" />
