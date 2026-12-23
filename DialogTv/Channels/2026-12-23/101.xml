@@ -3,26 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261220040300 +0000" stop="20261220073000 +0000" channel="101">
-    <title>Patriot</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021320?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220073000 +0000" stop="20261220100000 +0000" channel="101">
-    <title>Kaari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021321?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220130300 +0000" channel="101">
-    <title>Vetrivel</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021322?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220130300 +0000" stop="20261220160900 +0000" channel="101">
-    <title>Bhagamathie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021323?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220160900 +0000" stop="20261220183000 +0000" channel="101">
     <title>Regai</title>
     <desc />
@@ -272,5 +252,25 @@
     <title>Mersal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969220?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225110000 +0000" channel="101">
+    <title>Rajini Murugan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021318?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225143000 +0000" channel="101">
+    <title>Valimai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021302?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225143000 +0000" stop="20261225170000 +0000" channel="101">
+    <title>Hotspot 2 Much</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023733?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="101">
+    <title>Mannar Vagaiyara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021224?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261220050800 +0000" stop="20261220080500 +0000" channel="90">
-    <title>Sultanat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020893?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220080500 +0000" stop="20261220110000 +0000" channel="90">
-    <title>Majaal (1987)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020894?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220140900 +0000" channel="90">
-    <title>Satya (1998)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020947?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220140900 +0000" stop="20261220171100 +0000" channel="90">
-    <title>Daraar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020948?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220171100 +0000" stop="20261220200000 +0000" channel="90">
     <title>Kaise Kahoon Ke... Pyaar Hai</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Blackmail</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023736?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225110000 +0000" channel="90">
+    <title>Dhadkan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018209?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225140000 +0000" channel="90">
+    <title>Pataakha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023737?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225170500 +0000" channel="90">
+    <title>Sahadev</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023738?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225170500 +0000" stop="20261225200000 +0000" channel="90">
+    <title>Ek Se Bure Do</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018208?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

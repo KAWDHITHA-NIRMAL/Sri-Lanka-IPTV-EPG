@@ -3,21 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="92">
-    <title>Dil dhadakne do</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020917?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220120000 +0000" channel="92">
-    <title>Mela</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020918?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220150000 +0000" channel="92">
-    <title>Shaan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024142?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261220150000 +0000" stop="20261220180000 +0000" channel="92">
     <title>Gangubai Kathiawadi</title>
     <desc />
@@ -207,5 +192,20 @@
     <title>Don 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023730?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225120000 +0000" channel="92">
+    <title>Karan Arjun</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023731?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="92">
+    <title>Dunki</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="92">
+    <title>Phone Bhoot</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022112?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
