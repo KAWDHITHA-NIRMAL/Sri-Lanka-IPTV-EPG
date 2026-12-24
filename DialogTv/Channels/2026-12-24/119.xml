@@ -3,43 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261220180000 +0000" stop="20261220195500 +0000" channel="119">
-    <title>Top 14 Lyon v Toulon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024009?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220195500 +0000" stop="20261220220500 +0000" channel="119">
-    <title>LIVE Top 14 Bordeaux Begles v Pau</title>
-    <desc />
-  </programme>
-  <programme start="20261220220500 +0000" stop="20261220223000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2007 - Scotland v Italy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020438?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261221002000 +0000" channel="119">
-    <title>Gallagher Premiership Bristol v Harlequins</title>
-    <desc />
-  </programme>
-  <programme start="20261221002000 +0000" stop="20261221021000 +0000" channel="119">
-    <title>Gallagher Premiership Leicester v Sale</title>
-    <desc />
-  </programme>
-  <programme start="20261221021000 +0000" stop="20261221024000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2001 - Wales v England</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221024000 +0000" stop="20261221043000 +0000" channel="119">
-    <title>Top 14 Bordeaux Begles v Pau</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024325?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221043000 +0000" stop="20261221062000 +0000" channel="119">
-    <title>URC Stormers v Lions</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024033?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221062000 +0000" stop="20261221081000 +0000" channel="119">
     <title>Gallagher Premiership Newcastle v Bath</title>
     <desc />
@@ -305,6 +268,7 @@
   <programme start="20261224060000 +0000" stop="20261224070000 +0000" channel="119">
     <title>URC in 60 Round 7</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026081?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="119">
     <title>Gallagher Premiership Gallagher Premiership</title>
@@ -324,6 +288,7 @@
   <programme start="20261224111000 +0000" stop="20261224121000 +0000" channel="119">
     <title>URC in 60 Round 7</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026081?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224121000 +0000" stop="20261224140000 +0000" channel="119">
     <title>Gallagher Premiership Northampton v Exeter</title>
@@ -398,6 +363,7 @@
   <programme start="20261225065000 +0000" stop="20261225075000 +0000" channel="119">
     <title>URC in 60 Round 7</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026081?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225075000 +0000" stop="20261225094000 +0000" channel="119">
     <title>Gallagher Premiership Newcastle v Bath</title>
@@ -427,6 +393,7 @@
   <programme start="20261225154000 +0000" stop="20261225164000 +0000" channel="119">
     <title>URC in 60 Round 7</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026081?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225164000 +0000" stop="20261225183000 +0000" channel="119">
     <title>Gallagher Premiership Northampton v Exeter</title>
@@ -437,5 +404,45 @@
     <title>Gallagher Premiership Bristol v Harlequins</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024321?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225202000 +0000" stop="20261225205000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2001 - Wales v England</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225205000 +0000" stop="20261225224000 +0000" channel="119">
+    <title>URC Ulster v Ospreys</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024037?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225224000 +0000" stop="20261226003000 +0000" channel="119">
+    <title>URC Cardiff v Dragons</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024006?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 1998 - Scotland v France</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024213?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2002 - Wales v France</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226032000 +0000" channel="119">
+    <title>URC Munster v Scarlets</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024036?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226032000 +0000" stop="20261226051000 +0000" channel="119">
+    <title>URC Leinster v Glasgow Warriors</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024008?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226051000 +0000" stop="20261226070000 +0000" channel="119">
+    <title>URC Sharks v Bulls</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024007?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

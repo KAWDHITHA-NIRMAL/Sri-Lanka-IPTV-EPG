@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="92">
-    <title>Blurr</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020404?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="92">
-    <title>Dil dhadakne do</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020917?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221030000 +0000" channel="92">
-    <title>Mela</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020918?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221030000 +0000" stop="20261221060000 +0000" channel="92">
-    <title>Shaan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024142?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="92">
     <title>Hero No. 1</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Trimurti</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022111?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="92">
+    <title>Karan Arjun</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023731?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="92">
+    <title>Dunki</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="92">
+    <title>Thank God</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024166?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="92">
+    <title>Hum Saath Saath Hain</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024167?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

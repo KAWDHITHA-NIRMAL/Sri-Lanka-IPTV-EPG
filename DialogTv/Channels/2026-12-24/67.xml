@@ -3,31 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="67">
-    <title>Women's FIH Pro League</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019269?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="67">
-    <title>AEW PPV 2025</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017936?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220193000 +0000" stop="20261220211500 +0000" channel="67">
-    <title>FIH Pro League</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018842?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220211500 +0000" stop="20261220220000 +0000" channel="67">
-    <title>Playing With Purpose</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022499?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="67">
-    <title>Hexagone MMA 48</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022500?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221000000 +0000" stop="20261221080000 +0000" channel="67">
     <title>Test Cricket</title>
     <desc />
@@ -251,6 +226,7 @@
   <programme start="20261224153000 +0000" stop="20261224163000 +0000" channel="67">
     <title>Dutch League : Mid Season Review</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026003?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="67">
     <title>AEW Dynamite</title>
@@ -321,5 +297,20 @@
     <title>Big Cricket League</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022501?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="67">
+    <title>One-Day International Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020616?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="67">
+    <title>Impact In 60</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951723?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226070000 +0000" channel="67">
+    <title>Test Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

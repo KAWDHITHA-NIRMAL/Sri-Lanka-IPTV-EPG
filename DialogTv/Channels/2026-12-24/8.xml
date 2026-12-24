@@ -3,76 +3,6 @@
   <channel id="8">
     <display-name>Channel 5</display-name>
   </channel>
-  <programme start="20261220183000 +0000" stop="20261220232900 +0000" channel="8">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220232900 +0000" stop="20261220233000 +0000" channel="8">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952906?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="8">
-    <title>Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965442?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="8">
-    <title>News @ 7</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952947?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="8">
-    <title>Pathikada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952856?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221010500 +0000" channel="8">
-    <title>Sithanna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/959855?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221010500 +0000" stop="20261221014000 +0000" channel="8">
-    <title>Sirasa Paththare</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957188?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221014000 +0000" stop="20261221014500 +0000" channel="8">
-    <title>Suba Dawasak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957189?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221014500 +0000" stop="20261221033000 +0000" channel="8">
-    <title>Kids Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/959069?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="8">
-    <title>Sirasa Morning</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957190?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="8">
-    <title>Aaley</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957191?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="8">
-    <title>Mayavee</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957192?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="8">
-    <title>Ahankara Adare</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/759788?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221053000 +0000" stop="20261221063000 +0000" channel="8">
-    <title>Hitha Addara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/181081?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="8">
     <title>Lunch Time News</title>
     <desc />
@@ -527,10 +457,12 @@
   <programme start="20261224093000 +0000" stop="20261224113000 +0000" channel="8">
     <title>Taste of Love</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026194?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224113000 +0000" stop="20261224133000 +0000" channel="8">
     <title>Herb Line Christmas queen</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026195?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="8">
     <title>News 1St</title>
@@ -671,5 +603,69 @@
     <title>End Of Transmission</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225232900 +0000" stop="20261225233000 +0000" channel="8">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952906?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="8">
+    <title>Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965442?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="8">
+    <title>News @ 7</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952947?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="8">
+    <title>Niyamaarthaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953282?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="8">
+    <title>Tom &amp; Jerry</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953454?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="8">
+    <title>Kids 1st</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="8">
+    <title>Kids Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959069?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="8">
+    <title>Andun Kundun</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952936?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="8">
+    <title>Pancha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953217?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="8">
+    <title>Sura Pappa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952937?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="8">
+    <title>Kadalla</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953441?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="8">
+    <title>Cinescope</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953402?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226100000 +0000" channel="8">
+    <title>Mother Lanka</title>
+    <desc />
   </programme>
 </tv>

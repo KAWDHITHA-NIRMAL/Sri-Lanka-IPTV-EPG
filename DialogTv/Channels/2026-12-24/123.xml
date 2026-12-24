@@ -3,50 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261220183000 +0000" stop="20261220213000 +0000" channel="123">
-    <title>UFC 330- Makhachev vs Machado Garry</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981356?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220223000 +0000" channel="123">
-    <title>UCL 2026-27 : League Phase MD 6- MN Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018720?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261221003000 +0000" channel="123">
-    <title>Indian Super League 2026-27 Inter Kashi vs NorthEast United FC</title>
-    <desc />
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="123">
-    <title>UFC 317 - Topuria vs Oliveira</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021227?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="123">
-    <title>ISL 2026-27 MD 9 - Mumbai City FC vs East Bengal FC Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021228?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="123">
-    <title>ISL 2026-27 MD 9 - Churchill Brothers FC vs FC Goa Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021229?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221023000 +0000" stop="20261221033000 +0000" channel="123">
-    <title>UFC 335 - Oliveira vs Lopes</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021230?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221033000 +0000" stop="20261221053000 +0000" channel="123">
-    <title>Indian Super League 2026-27 NorthEast United FC vs Chennaiyin FC</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018911?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221053000 +0000" stop="20261221063000 +0000" channel="123">
-    <title>AG 2026 Medal of Glory : Gold medal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024402?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221063000 +0000" stop="20261221073000 +0000" channel="123">
     <title>TUF # 3401 A New Frontier</title>
     <desc />
@@ -395,6 +351,7 @@
   <programme start="20261224063000 +0000" stop="20261224073000 +0000" channel="123">
     <title>TUF # 3406 Settle the Score</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026011?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="123">
     <title>UEFA Nations League 2026-27 MD 3 Croatia vs England Highlights</title>
@@ -429,6 +386,7 @@
   <programme start="20261224133000 +0000" stop="20261224143000 +0000" channel="123">
     <title>TUF # 3407 Thrive in Chaos</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026012?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261224143000 +0000" stop="20261224153000 +0000" channel="123">
     <title>UNL 2026-27 MD3 Matchweek Highlights</title>
@@ -579,5 +537,51 @@
     <title>UFC 315 - Muhammad vs Della Maddalena</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017944?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 5 Czechia vs Spain Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261225223000 +0000" stop="20261226000000 +0000" channel="123">
+    <title>AO 2027 -Serving Sunshine</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024616?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="123">
+    <title>ISL 2026-27 MD 10 - Odissa FC vs Sporting Club Delhi Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="123">
+    <title>UFC Main Event 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 6 Aston Villa vs Paris Saint-Germain</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024617?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 6 Hapoel Beer-Sheva FC vs Juventus</title>
+    <desc />
+  </programme>
+  <programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="123">
+    <title>AG 2026 Medal of Glory : Gold medal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024402?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226053000 +0000" channel="123">
+    <title>Indian Super League 2026-27 Sporting Club Delhi vs Churchill Brothers FC</title>
+    <desc />
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="123">
+    <title>AG 2026 Medal of Glory : Gold medal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024402?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="123">
+    <title>TUF # 3410 Forget About Friendship</title>
+    <desc />
   </programme>
 </tv>
