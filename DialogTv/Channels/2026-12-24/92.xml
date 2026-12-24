@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="92">
-    <title>Hero No. 1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021287?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221090000 +0000" stop="20261221120000 +0000" channel="92">
-    <title>Kyon KI.Its Fate</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021288?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221150000 +0000" channel="92">
-    <title>Jodi No.1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021289?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221150000 +0000" stop="20261221180000 +0000" channel="92">
-    <title>Zinda</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023773?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="92">
     <title>Coolie No. 1 (2020)</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Hum Saath Saath Hain</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024167?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="92">
+    <title>Dil Aashna Hai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024168?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226150000 +0000" channel="92">
+    <title>Sholay</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024205?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="92">
+    <title>Rudramadevi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022787?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="92">
+    <title>Pardes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022786?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

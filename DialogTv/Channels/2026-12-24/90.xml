@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261221050000 +0000" stop="20261221081400 +0000" channel="90">
-    <title>Naach Govinda Naach</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021284?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221081400 +0000" stop="20261221110000 +0000" channel="90">
-    <title>Ghar Mein Ram Gali Mein Shyam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021285?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221110000 +0000" stop="20261221140700 +0000" channel="90">
-    <title>Jaan Se Pyaara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018204?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221140700 +0000" stop="20261221170000 +0000" channel="90">
-    <title>Shiva Shakti</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021286?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221170000 +0000" stop="20261221200000 +0000" channel="90">
     <title>Guddu Ki Gun</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Mr. Natwarlal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024155?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226082600 +0000" stop="20261226110900 +0000" channel="90">
+    <title>Yes Boss</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024156?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226110900 +0000" stop="20261226140000 +0000" channel="90">
+    <title>Pyar Ke Kabil</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018975?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226170000 +0000" channel="90">
+    <title>Baadshah</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018210?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="90">
+    <title>Ghar Mein Ram Gali Mein Shyam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021285?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

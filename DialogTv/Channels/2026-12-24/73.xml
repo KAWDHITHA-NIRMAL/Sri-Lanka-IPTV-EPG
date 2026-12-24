@@ -3,36 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261221051500 +0000" stop="20261221073000 +0000" channel="73">
-    <title>A Civil Action</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023973?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221073000 +0000" stop="20261221093000 +0000" channel="73">
-    <title>The Smurfs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020311?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221093000 +0000" stop="20261221120000 +0000" channel="73">
-    <title>The Bodyguard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021256?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221141500 +0000" channel="73">
-    <title>Meet The Fockers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021257?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221141500 +0000" stop="20261221161500 +0000" channel="73">
-    <title>Practical Magic</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021258?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221161500 +0000" stop="20261221180000 +0000" channel="73">
-    <title>Monsters Vs. Aliens</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020907?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221180000 +0000" stop="20261221203000 +0000" channel="73">
     <title>The Bodyguard</title>
     <desc />
@@ -277,5 +247,35 @@
     <title>Goodfellas</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024169?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226074500 +0000" stop="20261226094500 +0000" channel="73">
+    <title>Evan Almighty</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023712?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226094500 +0000" stop="20261226120000 +0000" channel="73">
+    <title>A Civil Action</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023973?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226140000 +0000" channel="73">
+    <title>Hotel Transylvania</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024170?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="73">
+    <title>The Fast And The Furious</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024171?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261226183000 +0000" channel="73">
+    <title>Goodfellas</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024169?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="73">
+    <title>Hotel Transylvania</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024170?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

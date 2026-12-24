@@ -3,36 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261221040000 +0000" stop="20261221073000 +0000" channel="101">
-    <title>Madrasi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022116?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221073000 +0000" stop="20261221100000 +0000" channel="101">
-    <title>Gorilla</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022117?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221100000 +0000" stop="20261221130000 +0000" channel="101">
-    <title>Pathu Thala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022118?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221130000 +0000" stop="20261221160000 +0000" channel="101">
-    <title>Narathan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024340?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221181700 +0000" channel="101">
-    <title>Rekka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021299?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221181700 +0000" stop="20261221183000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="101">
     <title>Free Ticket</title>
     <desc />
@@ -277,5 +247,30 @@
     <title>Mark Antony</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021310?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226100000 +0000" channel="101">
+    <title>Dhilluku Dhuddu 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024201?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="101">
+    <title>Pookie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024202?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226160000 +0000" channel="101">
+    <title>Kishkindapuri</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024203?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261226183000 +0000" channel="101">
+    <title>Krack</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021294?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
