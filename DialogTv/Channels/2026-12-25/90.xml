@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261222050000 +0000" stop="20261222080000 +0000" channel="90">
-    <title>Agni Varsha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968942?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222080000 +0000" stop="20261222110000 +0000" channel="90">
-    <title>China Gate</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981454?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="90">
-    <title>Geet</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018194?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222170000 +0000" channel="90">
-    <title>Maati Maangey Khoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972329?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261222170000 +0000" stop="20261222200000 +0000" channel="90">
     <title>Alag</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Sikka</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024526?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227081700 +0000" stop="20261227111700 +0000" channel="90">
+    <title>Ajab Gazabb Love</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024527?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227111700 +0000" stop="20261227143000 +0000" channel="90">
+    <title>Josh (2000)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024528?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227172600 +0000" channel="90">
+    <title>Jung ka Maidan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024529?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227172600 +0000" stop="20261227200000 +0000" channel="90">
+    <title>Hiraasat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024530?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

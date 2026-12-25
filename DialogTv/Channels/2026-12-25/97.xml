@@ -3,56 +3,6 @@
   <channel id="97">
     <display-name>Channel 104</display-name>
   </channel>
-  <programme start="20261222053000 +0000" stop="20261222073000 +0000" channel="97">
-    <title>Aanantha Thaandavam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023623?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="97">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222080000 +0000" stop="20261222113000 +0000" channel="97">
-    <title>Malaikottai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023625?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222113000 +0000" stop="20261222120000 +0000" channel="97">
-    <title>Inthavaara Kalakalappu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950245?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="97">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="97">
-    <title>Katrathu Samayal S08</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/754335?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="97">
-    <title>Ramanujar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950487?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222133000 +0000" stop="20261222143000 +0000" channel="97">
-    <title>Priyamanaval</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951139?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="97">
-    <title>Kannethirey Thondrinaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950919?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="97">
-    <title>Thendral</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951136?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261222153000 +0000" stop="20261222190000 +0000" channel="97">
     <title>Veyil</title>
     <desc />
@@ -547,5 +497,35 @@
     <title>Vellithirai Vibes</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/953886?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="97">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227080000 +0000" stop="20261227110000 +0000" channel="97">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024552?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="97">
+    <title>Inthavaara Kalakalappu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950245?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="97">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950914?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227160000 +0000" channel="97">
+    <title>Vel</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023619?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227193000 +0000" channel="97">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024552?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
