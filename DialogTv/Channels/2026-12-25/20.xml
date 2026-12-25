@@ -3,46 +3,6 @@
   <channel id="20">
     <display-name>Channel 26</display-name>
   </channel>
-  <programme start="20261221183000 +0000" stop="20261221235400 +0000" channel="20">
-    <title>End of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221235400 +0000" stop="20261222003000 +0000" channel="20">
-    <title>Piritha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957034?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="20">
-    <title>Saddharmalankaraya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/157780?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="20">
-    <title>Digital First</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/912514?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222023000 +0000" channel="20">
-    <title>PJFM</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965451?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222023000 +0000" stop="20261222043000 +0000" channel="20">
-    <title>Supreme Life</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/912515?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222043000 +0000" stop="20261222053000 +0000" channel="20">
-    <title>Supreme Life</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/912515?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222053000 +0000" stop="20261222063000 +0000" channel="20">
-    <title>Hot Studio</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/912516?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="20">
     <title>Tv Supreme News | Live</title>
     <desc />
@@ -418,10 +378,12 @@
   <programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="20">
     <title>Pjfm | Christmas Special</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026326?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225023000 +0000" stop="20261225050000 +0000" channel="20">
     <title>The Magic Flute</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026327?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="20">
     <title>Christmas Tree</title>
@@ -441,26 +403,32 @@
   <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="20">
     <title>Amuthu Thagga</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026462?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225073000 +0000" stop="20261225100000 +0000" channel="20">
     <title>A Christmas Star</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026455?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="20">
     <title>Teledrama</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026456?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225103000 +0000" stop="20261225113000 +0000" channel="20">
     <title>The Legends Of Santa</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026289?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="20">
     <title>Christmas Around The World</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026461?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225120000 +0000" stop="20261225132000 +0000" channel="20">
     <title>Christmas Carols | St. Joseph'S College Nugegoda</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026343?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225132000 +0000" stop="20261225135000 +0000" channel="20">
     <title>Tv Supreme News | Live</title>
@@ -480,6 +448,7 @@
   <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="20">
     <title>Pjfm | Christmas Special</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026326?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="20">
     <title>London Christmas Lights</title>
@@ -494,6 +463,7 @@
   <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="20">
     <title>Operation Christmas Drop</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026344?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="20">
     <title>End of Transmission</title>
@@ -694,5 +664,50 @@
     <title>End of Transmission</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226235400 +0000" stop="20261227003000 +0000" channel="20">
+    <title>Piritha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957034?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="20">
+    <title>Saddharmalankaraya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/157780?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="20">
+    <title>The Most Dangerous Ways To School - Vishwa Serisara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/911725?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="20">
+    <title>PJFM</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965451?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227040000 +0000" channel="20">
+    <title>The Snow Queen 4</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023962?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="20">
+    <title>CNA - Sinhala Narrated</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959913?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227053000 +0000" channel="20">
+    <title>Christmas Program</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023963?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227053000 +0000" stop="20261227063000 +0000" channel="20">
+    <title>Mirror Mirror</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957285?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227063000 +0000" stop="20261227093000 +0000" channel="20">
+    <title>Friendship</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023964?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

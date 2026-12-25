@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261221170000 +0000" stop="20261221200000 +0000" channel="90">
-    <title>Guddu Ki Gun</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972089?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261221230000 +0000" channel="90">
-    <title>Drishyam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017024?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221230000 +0000" stop="20261222020000 +0000" channel="90">
-    <title>Hum Hai Champions</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017389?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222050000 +0000" channel="90">
-    <title>Kusthi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972332?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261222050000 +0000" stop="20261222080000 +0000" channel="90">
     <title>Agni Varsha</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Ghar Mein Ram Gali Mein Shyam</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021285?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226200000 +0000" stop="20261226230000 +0000" channel="90">
+    <title>Anari Ishq</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018476?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226230000 +0000" stop="20261227020000 +0000" channel="90">
+    <title>The Real Hunter</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024524?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227051400 +0000" channel="90">
+    <title>Kahani Kismat Ki</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024525?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227051400 +0000" stop="20261227081700 +0000" channel="90">
+    <title>Sikka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024526?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

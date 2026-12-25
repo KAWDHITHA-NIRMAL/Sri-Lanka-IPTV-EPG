@@ -3,46 +3,6 @@
   <channel id="51">
     <display-name>Channel 57</display-name>
   </channel>
-  <programme start="20261221173000 +0000" stop="20261221213000 +0000" channel="51">
-    <title>Lion Guard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950047?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261221213000 +0000" stop="20261222003000 +0000" channel="51">
-    <title>Mickey Mouse Clubhouse</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950239?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222003000 +0000" stop="20261222013000 +0000" channel="51">
-    <title>PJ Masks</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950043?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222013000 +0000" stop="20261222023000 +0000" channel="51">
-    <title>The Lion Guard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950044?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222023000 +0000" stop="20261222030000 +0000" channel="51">
-    <title>The Lion Guard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950044?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222030000 +0000" stop="20261222050000 +0000" channel="51">
-    <title>The Lion Guard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950044?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="51">
-    <title>Bluey</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950045?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222060000 +0000" stop="20261222063000 +0000" channel="51">
-    <title>Bluey</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950045?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261222063000 +0000" stop="20261222083000 +0000" channel="51">
     <title>Bluey</title>
     <desc />
@@ -236,6 +196,7 @@
   <programme start="20261225060000 +0000" stop="20261225083000 +0000" channel="51">
     <title>Bluey Special - Bluey's Crazy Christmas</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026282?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="51">
     <title>The Lion Guard</title>
@@ -250,6 +211,7 @@
   <programme start="20261225113000 +0000" stop="20261225140000 +0000" channel="51">
     <title>Bluey Special - Bluey's Crazy Christmas</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026282?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="51">
     <title>Bluey</title>
@@ -330,5 +292,44 @@
     <title>Lion Guard</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950047?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227003000 +0000" channel="51">
+    <title>Mickey Mouse Clubhouse</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950239?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227013000 +0000" channel="51">
+    <title>PJ Masks</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950043?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227023000 +0000" channel="51">
+    <title>The Lion Guard</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950044?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="51">
+    <title>Lion Guard - Return Of Scar</title>
+    <desc />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="51">
+    <title>The Lion Guard</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950044?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="51">
+    <title>Bluey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950045?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="51">
+    <title>Bluey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950045?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227063000 +0000" stop="20261227083000 +0000" channel="51">
+    <title>Bluey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950045?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
