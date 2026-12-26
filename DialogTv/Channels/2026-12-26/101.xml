@@ -3,31 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261222163000 +0000" stop="20261222190000 +0000" channel="101">
-    <title>Kappal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021307?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222193000 +0000" stop="20261222220000 +0000" channel="101">
-    <title>Kather Basha Endra Muthuramalingam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021303?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261223010000 +0000" channel="101">
-    <title>Pyaar Prema Kadhal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022125?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223040000 +0000" channel="101">
-    <title>Pattathu Yaanai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022126?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261223040000 +0000" stop="20261223073000 +0000" channel="101">
     <title>Sarkarin Elam</title>
     <desc />
@@ -213,20 +188,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024201?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="101">
+  <programme start="20261226100000 +0000" stop="20261226130200 +0000" channel="101">
     <title>Pookie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024202?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226160000 +0000" channel="101">
+  <programme start="20261226130200 +0000" stop="20261226160200 +0000" channel="101">
     <title>Kishkindapuri</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024203?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226183000 +0000" channel="101">
+  <programme start="20261226160200 +0000" stop="20261226181700 +0000" channel="101">
     <title>Krack</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021294?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226181700 +0000" stop="20261226183000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="101">
     <title>Free Ticket</title>
@@ -238,10 +218,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226193000 +0000" stop="20261226220000 +0000" channel="101">
+  <programme start="20261226193000 +0000" stop="20261226214400 +0000" channel="101">
     <title>Lakshmi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021296?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261226214400 +0000" stop="20261226220000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226220000 +0000" stop="20261227010000 +0000" channel="101">
     <title>Raghu Thatha</title>
@@ -282,5 +267,30 @@
     <title>Free Ticket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="101">
+    <title>Free Ticket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227220000 +0000" channel="101">
+    <title>Maaman</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021319?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261228010000 +0000" channel="101">
+    <title>Endravathu Oru Naal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026050?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228040000 +0000" channel="101">
+    <title>August 16 1947</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026051?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228073000 +0000" channel="101">
+    <title>Idhu Kathirvelan Kadhal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026052?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

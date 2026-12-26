@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="92">
-    <title>Mela</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020918?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="92">
-    <title>Singh Is Kinng</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021796?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223030000 +0000" channel="92">
-    <title>Khamoshiyan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021797?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223060000 +0000" channel="92">
-    <title>Toilet: Ek Prem Katha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021798?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="92">
     <title>The Xpose</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Karan Arjun</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1023731?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="92">
+    <title>Maine Pyar Kiya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024550?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="92">
+    <title>Hum Aapke Hain Koun</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024551?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="92">
+    <title>Pati Patni Aur Woh Do</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="92">
+    <title>Rahu Ketu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025126?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

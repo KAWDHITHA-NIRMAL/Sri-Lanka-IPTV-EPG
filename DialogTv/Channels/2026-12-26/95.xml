@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261222170000 +0000" stop="20261222200000 +0000" channel="95">
-    <title>December Pookal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024266?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222223000 +0000" channel="95">
-    <title>Kallukkul Eeram</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024247?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261222223000 +0000" stop="20261223013000 +0000" channel="95">
-    <title>Oru Kai Osai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024268?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223013000 +0000" stop="20261223043000 +0000" channel="95">
-    <title>Pattukku Oru Thalaivan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024269?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261223043000 +0000" stop="20261223073000 +0000" channel="95">
     <title>Gopura Dheepam</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Aanazhagan</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024536?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227223000 +0000" channel="95">
+    <title>Thayagam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024283?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261227223000 +0000" stop="20261228013000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228013000 +0000" stop="20261228043000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228043000 +0000" stop="20261228073000 +0000" channel="95">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949621?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
