@@ -3,76 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261223063000 +0000" stop="20261223073000 +0000" channel="123">
-    <title>TUF # 3404 I Am The Future</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025553?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 2 Czechia vs England Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024432?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 3 Germany vs Serbia Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 3 Denmark vs Portugal Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024434?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 3 France vs Italy Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024435?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223093000 +0000" stop="20261223123000 +0000" channel="123">
-    <title>UFC Reloaded 2026 UFC 327 - Prochazka vs Ulberg</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024436?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223123000 +0000" stop="20261223133000 +0000" channel="123">
-    <title>AG 2026 Medal of Glory : Gold medal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024402?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223133000 +0000" stop="20261223143000 +0000" channel="123">
-    <title>TUF # 3405 How Bad Do You Want It</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025553?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223153000 +0000" channel="123">
-    <title>UNL 2026-27 MD2 Matchweek Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024412?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="123">
-    <title>UEL 2026-27 League Phase MD 1 Bayer Leverkusen vs Celje Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024437?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="123">
-    <title>UCL 2026-27 League Phase MD 3 Real Madrid vs Leipzig Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024438?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="123">
-    <title>UCL 2026-27 League Phase MD 3 Paris vs Barcelona Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024429?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="123">
-    <title>UEL 2026-27 League Phase MD 3 Juventus vs Rennes Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024430?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223183000 +0000" channel="123">
-    <title>UFC Main Event 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261223183000 +0000" stop="20261223220000 +0000" channel="123">
     <title>UFC 313 - Pereira vs Ankalaev</title>
     <desc />
@@ -598,5 +528,80 @@
     <title>TUF # 3401 A New Frontier</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024403?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 1 Portugal vs Wales Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024404?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 1 Netherlands vs Germany Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024405?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 1 Italy vs Belgium Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024406?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 1 Turkiye vs France Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024407?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228093000 +0000" stop="20261228103000 +0000" channel="123">
+    <title>UFC 335 - Oliveira vs Lopes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021230?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="123">
+    <title>ISL 2026-27 MD 11 - Odissa FC vs Kerala Blasters FC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024408?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228133000 +0000" channel="123">
+    <title>ISL 2026-27 MD 11 - Odissa FC vs Kerala Blasters FC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024408?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228133000 +0000" stop="20261228143000 +0000" channel="123">
+    <title>TUF # 3402 Don't Get Knocked Out</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024411?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228143000 +0000" stop="20261228153000 +0000" channel="123">
+    <title>UNL 2026-27 MD1 Matchweek Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024412?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="123">
+    <title>ISL 2026-27 MD 11 - Sporting Club Delhi vs Churchill Brothers FC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024413?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 1 Real Madrid vs Inter Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024414?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 1 Barcelona vs Feyenoord Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024415?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228173000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 1 Juventus vs N.E.C.</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024416?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228173000 +0000" stop="20261228183000 +0000" channel="123">
+    <title>UFC Main Event 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228220000 +0000" channel="123">
+    <title>UFC 311 - Makhachev vs Tsarukyan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024418?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
