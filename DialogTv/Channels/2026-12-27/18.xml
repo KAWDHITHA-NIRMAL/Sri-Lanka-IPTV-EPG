@@ -3,62 +3,6 @@
   <channel id="18">
     <display-name>Channel 24</display-name>
   </channel>
-  <programme start="20261223173000 +0000" stop="20261223200000 +0000" channel="18">
-    <title>Saama Kumaru Kathawa</title>
-    <desc />
-  </programme>
-  <programme start="20261223200000 +0000" stop="20261223203000 +0000" channel="18">
-    <title>Kaikawala Rajamaha Viharaya - Mahawa</title>
-    <desc />
-  </programme>
-  <programme start="20261223203000 +0000" stop="20261223210000 +0000" channel="18">
-    <title>Lindara Rajamaha Viharaya - Mirigama</title>
-    <desc />
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="18">
-    <title>Nisakala Nuwara Rajamaha Viharaya - Kurunagala</title>
-    <desc />
-  </programme>
-  <programme start="20261223213000 +0000" stop="20261224000000 +0000" channel="18">
-    <title>Hitha Hoda Pisso</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024639?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="18">
-    <title>Hoduwawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="18">
-    <title>Hoduwawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="18">
-    <title>Hoduwawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224013000 +0000" stop="20261224040000 +0000" channel="18">
-    <title>Raja Horu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026082?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261224053000 +0000" stop="20261224080000 +0000" channel="18">
     <title>Raja Horu</title>
     <desc />
@@ -592,5 +536,65 @@
   <programme start="20261228173000 +0000" stop="20261228200000 +0000" channel="18">
     <title>Colombo</title>
     <desc />
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="18">
+    <title>Sakura Mal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="18">
+    <title>Sakura Mal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="18">
+    <title>Sakura Mal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261229000000 +0000" channel="18">
+    <title>Gindaree</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024122?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229010000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229040000 +0000" channel="18">
+    <title>Hitha Hoda Pisso</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024639?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229053000 +0000" stop="20261229080000 +0000" channel="18">
+    <title>Hitha Hoda Pisso</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024639?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
