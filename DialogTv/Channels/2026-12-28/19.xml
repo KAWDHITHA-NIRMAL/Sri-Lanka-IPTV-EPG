@@ -3,31 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261224173000 +0000" stop="20261224203000 +0000" channel="19">
-    <title>Angana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020334?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224233000 +0000" channel="19">
-    <title>Ahankara Nagare</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022021?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225013000 +0000" channel="19">
-    <title>Golu Yahana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022749?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="19">
-    <title>Rathana Suthra Deshanawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225053000 +0000" channel="19">
-    <title>Tharu Piri Ahasa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020333?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261225053000 +0000" stop="20261225083000 +0000" channel="19">
     <title>Angana</title>
     <desc />
@@ -232,5 +207,30 @@
     <title>Dandubasnamanaya</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1025703?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229233000 +0000" channel="19">
+    <title>Situ Gedara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025704?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261230013000 +0000" channel="19">
+    <title>Maha Naduwa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025705?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230013000 +0000" stop="20261230023000 +0000" channel="19">
+    <title>Rathana Suthra Deshanawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230023000 +0000" stop="20261230053000 +0000" channel="19">
+    <title>Pichchamal Bisau</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025702?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230083000 +0000" channel="19">
+    <title>Suwadai Panadara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026124?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,36 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224192800 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224192800 +0000" stop="20261224214000 +0000" channel="101">
-    <title>Naan Sirithal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021297?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224214000 +0000" stop="20261224220000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261225010000 +0000" channel="101">
-    <title>Kuzhanthai Yesu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225040000 +0000" channel="101">
-    <title>Vadakkupatti Ramasamy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023732?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261225040000 +0000" stop="20261225073000 +0000" channel="101">
     <title>Mersal</title>
     <desc />
@@ -228,20 +198,30 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026055?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="101">
+  <programme start="20261228160000 +0000" stop="20261228175300 +0000" channel="101">
     <title>Gorilla</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022117?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="101">
+  <programme start="20261228175300 +0000" stop="20261228180000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228185800 +0000" channel="101">
     <title>Free Ticket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="101">
+  <programme start="20261228185800 +0000" stop="20261228213200 +0000" channel="101">
     <title>Sarkarin Elam</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022127?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261228213200 +0000" stop="20261228220000 +0000" channel="101">
+    <title>Fillers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261228220000 +0000" stop="20261229010000 +0000" channel="101">
     <title>Madha Yaanai Koottam</title>
@@ -282,5 +262,25 @@
     <title>Free Ticket</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229220000 +0000" channel="101">
+    <title>2.0</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022795?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261230010000 +0000" channel="101">
+    <title>Inji Idupazhagi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026137?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230040000 +0000" channel="101">
+    <title>Oh My Kadavule</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026138?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230073000 +0000" channel="101">
+    <title>Madhura Raja</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021290?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
