@@ -3,55 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261226051000 +0000" stop="20261226070000 +0000" channel="119">
-    <title>URC Sharks v Bulls</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024007?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226070000 +0000" stop="20261226085000 +0000" channel="119">
-    <title>URC Leinster v Glasgow Warriors</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024008?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226085000 +0000" stop="20261226092000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2004 - Ireland v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020716?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226092000 +0000" stop="20261226111000 +0000" channel="119">
-    <title>Gallagher Premiership Northampton v Exeter</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024324?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226111000 +0000" stop="20261226130000 +0000" channel="119">
-    <title>Gallagher Premiership Bristol v Harlequins</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024321?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="119">
-    <title>Top 14 Highlights Round 12</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024322?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226133000 +0000" stop="20261226143000 +0000" channel="119">
-    <title>URC in 60 Round 7</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026081?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="119">
-    <title>Gallagher Premiership Gallagher Premiership</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="119">
-    <title>Live Gallagher Premiership Bristol v Newcastle</title>
-    <desc />
-  </programme>
-  <programme start="20261226170000 +0000" stop="20261226172500 +0000" channel="119">
-    <title>5 and 6 Nations Classics 1997 - Ireland v England</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024214?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226172500 +0000" stop="20261226193000 +0000" channel="119">
     <title>LIVE Gallagher Premiership Sale v Gloucester</title>
     <desc />
@@ -429,5 +380,50 @@
     <title>Gallagher Premiership Gallagher Premiership</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="119">
+    <title>Top 14 Highlights Round 13</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027085?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231073000 +0000" stop="20261231092000 +0000" channel="119">
+    <title>Gallagher Premiership Bristol v Newcastle</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027102?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231092000 +0000" stop="20261231111000 +0000" channel="119">
+    <title>URC Edinburgh v Glasgow Warriors</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025142?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231111000 +0000" stop="20261231114000 +0000" channel="119">
+    <title>Gallagher Premiership Gallagher Premiership</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231114000 +0000" stop="20261231133000 +0000" channel="119">
+    <title>URC Ulster v Connacht</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025659?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231133000 +0000" stop="20261231152000 +0000" channel="119">
+    <title>URC Munster v Leinster</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025781?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231152000 +0000" stop="20261231155000 +0000" channel="119">
+    <title>Gallagher Premiership Gallagher Premiership</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231155000 +0000" stop="20261231162000 +0000" channel="119">
+    <title>Top 14 Highlights Round 13</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027085?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231162000 +0000" stop="20261231181000 +0000" channel="119">
+    <title>Gallagher Premiership Bath v Leicester</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027470?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

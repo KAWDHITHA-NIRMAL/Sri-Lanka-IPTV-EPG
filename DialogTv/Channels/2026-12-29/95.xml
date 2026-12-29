@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261226043000 +0000" stop="20261226073000 +0000" channel="95">
-    <title>Veetula Viseshanga</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024282?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226073000 +0000" stop="20261226103000 +0000" channel="95">
-    <title>Thayagam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024283?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226103000 +0000" stop="20261226133000 +0000" channel="95">
-    <title>Kasi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024284?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226133000 +0000" stop="20261226170000 +0000" channel="95">
-    <title>Paramasivan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024285?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="95">
     <title>Veetula Viseshanga</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Sema Ragalai</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027182?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231073000 +0000" stop="20261231103000 +0000" channel="95">
+    <title>Pandiyanin Rajiyathil</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027183?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231103000 +0000" stop="20261231133000 +0000" channel="95">
+    <title>Anandha Kummi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027184?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231133000 +0000" stop="20261231170000 +0000" channel="95">
+    <title>Michel Madhana Kamarajan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027185?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231200000 +0000" channel="95">
+    <title>Mettukudi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027186?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

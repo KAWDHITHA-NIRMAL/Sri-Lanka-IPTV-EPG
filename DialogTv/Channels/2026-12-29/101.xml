@@ -3,26 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261226040000 +0000" stop="20261226073000 +0000" channel="101">
-    <title>Mark Antony</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021310?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226073000 +0000" stop="20261226100000 +0000" channel="101">
-    <title>Dhilluku Dhuddu 2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024201?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226100000 +0000" stop="20261226130200 +0000" channel="101">
-    <title>Pookie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024202?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226130200 +0000" stop="20261226160200 +0000" channel="101">
-    <title>Kishkindapuri</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024203?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226160200 +0000" stop="20261226181700 +0000" channel="101">
     <title>Krack</title>
     <desc />
@@ -292,5 +272,25 @@
     <title>Nerkonda Paarvai</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026529?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231073000 +0000" stop="20261231100000 +0000" channel="101">
+    <title>Dd Next Level</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026530?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231123000 +0000" channel="101">
+    <title>Veetla Visesham</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026531?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231160000 +0000" channel="101">
+    <title>Vantha Rajavathaan Varuven</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021317?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231190000 +0000" channel="101">
+    <title>Mersal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969220?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

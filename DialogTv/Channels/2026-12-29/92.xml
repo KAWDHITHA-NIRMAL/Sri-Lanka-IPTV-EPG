@@ -3,21 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="92">
-    <title>Hum Saath Saath Hain</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024167?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="92">
-    <title>Dil Aashna Hai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024168?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226120000 +0000" stop="20261226150000 +0000" channel="92">
-    <title>Sholay</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024205?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="92">
     <title>Rudramadevi</title>
     <desc />
@@ -207,5 +192,20 @@
     <title>Mom</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026517?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231120000 +0000" channel="92">
+    <title>Simmba</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026518?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231120000 +0000" stop="20261231150000 +0000" channel="92">
+    <title>Aparichit - The Stranger</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026519?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231180000 +0000" channel="92">
+    <title>Bhoot Returns</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025775?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

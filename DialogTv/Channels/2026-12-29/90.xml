@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261226051700 +0000" stop="20261226082600 +0000" channel="90">
-    <title>Mr. Natwarlal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024155?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226082600 +0000" stop="20261226110900 +0000" channel="90">
-    <title>Yes Boss</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024156?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226110900 +0000" stop="20261226140000 +0000" channel="90">
-    <title>Pyar Ke Kabil</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018975?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226140000 +0000" stop="20261226170000 +0000" channel="90">
-    <title>Baadshah</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018210?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="90">
     <title>Ghar Mein Ram Gali Mein Shyam</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Aaj Ka Mahaatma</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026520?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231110000 +0000" channel="90">
+    <title>Sultanat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020893?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231140000 +0000" channel="90">
+    <title>Mera Faisla (1984)</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026521?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231170000 +0000" channel="90">
+    <title>Juaari</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020365?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231200000 +0000" channel="90">
+    <title>Antim Nyay</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026522?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
