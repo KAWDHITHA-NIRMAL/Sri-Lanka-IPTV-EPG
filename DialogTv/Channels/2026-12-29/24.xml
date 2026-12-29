@@ -3,46 +3,6 @@
   <channel id="24">
     <display-name>Channel 30</display-name>
   </channel>
-  <programme start="20261226003200 +0000" stop="20261226011000 +0000" channel="24">
-    <title>Sathara Kamatahan Bawana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956862?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226011000 +0000" stop="20261226013000 +0000" channel="24">
-    <title>Udasana Sambuddha Pujawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50406?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="24">
-    <title>Udasana Sambuddha Pujawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50406?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="24">
-    <title>Filler</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956519?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="24">
-    <title>Dayakathva Dharma Deshana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965439?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="24">
-    <title>Dharma Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50408?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226053000 +0000" channel="24">
-    <title>Documentary Programme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50409?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="24">
-    <title>Dahawala Buddha Pujawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956513?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="24">
     <title>Dharma Deshanaya</title>
     <desc />
@@ -707,5 +667,45 @@
     <title>Sathara Kamatahan Bawana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956862?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231011000 +0000" stop="20261231013000 +0000" channel="24">
+    <title>Udasana Sambuddha Pujawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50406?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="24">
+    <title>Udasana Sambuddha Pujawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50406?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="24">
+    <title>Filler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956519?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="24">
+    <title>Dayakathva Dharma Deshana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965439?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231033000 +0000" stop="20261231043000 +0000" channel="24">
+    <title>Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50408?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231053000 +0000" channel="24">
+    <title>Documentary Programme</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50409?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="24">
+    <title>Dahawala Buddha Pujawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956513?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="24">
+    <title>Dharma Deshanaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50408?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

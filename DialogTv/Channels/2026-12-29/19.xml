@@ -3,21 +3,6 @@
   <channel id="19">
     <display-name>Channel 25</display-name>
   </channel>
-  <programme start="20261225233000 +0000" stop="20261226013000 +0000" channel="19">
-    <title>Mirigu Diya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023694?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="19">
-    <title>Rathana Suthra Deshanawa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226053000 +0000" channel="19">
-    <title>Adarayata Wes Banda</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024140?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226053000 +0000" stop="20261226083000 +0000" channel="19">
     <title>Angana</title>
     <desc />
@@ -232,5 +217,20 @@
     <title>Eka Murganviyaviyak</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026125?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="19">
+    <title>Rathana Suthra Deshanawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957062?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231053000 +0000" channel="19">
+    <title>Pichchamal Bisau</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025702?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231083000 +0000" channel="19">
+    <title>Suwadai Panadara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026124?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

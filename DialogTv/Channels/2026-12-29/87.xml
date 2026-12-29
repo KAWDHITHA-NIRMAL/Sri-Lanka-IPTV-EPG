@@ -3,16 +3,6 @@
   <channel id="87">
     <display-name>Channel 94</display-name>
   </channel>
-  <programme start="20261225231500 +0000" stop="20261226020000 +0000" channel="87">
-    <title>Heer Ranjha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024165?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226035500 +0000" channel="87">
-    <title>Luv Ka The End</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024175?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226035500 +0000" stop="20261226065500 +0000" channel="87">
     <title>Maidan</title>
     <desc />
@@ -276,5 +266,20 @@
     <title>Thanedaar</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027463?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231040500 +0000" channel="87">
+    <title>Venky Mama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026492?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040500 +0000" stop="20261231053000 +0000" channel="87">
+    <title>Sadak Chaap</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020645?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231074000 +0000" channel="87">
+    <title>Daaka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026493?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

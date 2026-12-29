@@ -3,36 +3,6 @@
   <channel id="1">
     <display-name>Channel 11</display-name>
   </channel>
-  <programme start="20261225233000 +0000" stop="20261226013000 +0000" channel="1">
-    <title>Siri Dalada Waruna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/107108?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="1">
-    <title>Slow Flow</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956322?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="1">
-    <title>Tharu Sakmana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954881?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="1">
-    <title>World Wide</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956323?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226053000 +0000" channel="1">
-    <title>Eka Pothak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/963972?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="1">
-    <title>Ru Naari</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981052?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="1">
     <title>Sindu Choice</title>
     <desc />
@@ -632,5 +602,40 @@
     <title>Siri Dalada Waruna</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/107108?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="1">
+    <title>Slow Flow</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956322?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="1">
+    <title>World Wide</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956323?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="1">
+    <title>Hitha Langa Doc 990</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/684777?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="1">
+    <title>Suwa Arana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957193?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231053000 +0000" channel="1">
+    <title>One Life</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966480?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231063000 +0000" channel="1">
+    <title>Ru Naari</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981052?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231073000 +0000" channel="1">
+    <title>Sindu Choice</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/750866?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

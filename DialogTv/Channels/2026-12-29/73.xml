@@ -3,16 +3,6 @@
   <channel id="73">
     <display-name>Channel 80</display-name>
   </channel>
-  <programme start="20261226001500 +0000" stop="20261226024500 +0000" channel="73">
-    <title>Mr. Smith Goes To Washington</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226024500 +0000" stop="20261226050000 +0000" channel="73">
-    <title>Meet The Fockers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021257?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226050000 +0000" stop="20261226074500 +0000" channel="73">
     <title>Goodfellas</title>
     <desc />
@@ -287,5 +277,15 @@
     <title>The Taking Of Pelham 1 2 3</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024503?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231044500 +0000" channel="73">
+    <title>A Civil Action</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023973?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231044500 +0000" stop="20261231074500 +0000" channel="73">
+    <title>The English Patient</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026480?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

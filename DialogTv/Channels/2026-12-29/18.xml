@@ -3,36 +3,6 @@
   <channel id="18">
     <display-name>Channel 24</display-name>
   </channel>
-  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226040000 +0000" channel="18">
-    <title>Machan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026193?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="18">
-    <title>Sakura Mal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226053000 +0000" stop="20261226080000 +0000" channel="18">
     <title>Machan</title>
     <desc />
@@ -596,5 +566,35 @@
     <title>Hoduwawa</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="18">
+    <title>Hoduwawa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022638?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231040000 +0000" channel="18">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="18">
+    <title>Sakura Mal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="18">
+    <title>Sakura Mal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="18">
+    <title>Sakura Mal</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026059?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231080000 +0000" channel="18">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

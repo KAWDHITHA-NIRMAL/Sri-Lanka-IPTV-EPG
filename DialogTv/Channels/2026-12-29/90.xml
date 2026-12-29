@@ -3,16 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261225230000 +0000" stop="20261226020000 +0000" channel="90">
-    <title>Love Mocktail</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024153?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226051700 +0000" channel="90">
-    <title>Love Mocktail 2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024154?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226051700 +0000" stop="20261226082600 +0000" channel="90">
     <title>Mr. Natwarlal</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Zindagi Gulzar Hai</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026515?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231050000 +0000" channel="90">
+    <title>Saajan Ki Saheli</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026516?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231080000 +0000" channel="90">
+    <title>Aaj Ka Mahaatma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026520?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

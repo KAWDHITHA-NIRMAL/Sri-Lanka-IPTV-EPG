@@ -3,35 +3,6 @@
   <channel id="15">
     <display-name>Channel 21</display-name>
   </channel>
-  <programme start="20261226003000 +0000" stop="20261226004500 +0000" channel="15">
-    <title>Morning Back To Back</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956843?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226004500 +0000" stop="20261226020000 +0000" channel="15">
-    <title>Siyatha Paththare Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/728818?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="15">
-    <title>Soba</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/188656?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226043000 +0000" channel="15">
-    <title>Voice Of Family</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956838?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226053000 +0000" channel="15">
-    <title>Sonduru Piyasa</title>
-    <desc />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="15">
-    <title>Studio One Weekend</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952502?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="15">
     <title>Siyatha News-Live</title>
     <desc />
@@ -496,5 +467,45 @@
     <title>Morning Back To Back</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956843?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231004500 +0000" stop="20261231020000 +0000" channel="15">
+    <title>Siyatha Paththare Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/728818?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="15">
+    <title>Soba</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/188656?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231043000 +0000" channel="15">
+    <title>Adaraneeya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965450?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="15">
+    <title>Ola Mola Pure</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956839?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="15">
+    <title>Eyath Lassanayi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956840?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="15">
+    <title>Doovili</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957252?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="15">
+    <title>Sanda Hangila</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965913?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="15">
+    <title>Siyatha News-Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956837?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

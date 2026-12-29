@@ -3,11 +3,6 @@
   <channel id="41">
     <display-name>Channel 47</display-name>
   </channel>
-  <programme start="20261226000000 +0000" stop="20261226040000 +0000" channel="41">
-    <title>Timeless Love</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956522?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226040000 +0000" stop="20261226080000 +0000" channel="41">
     <title>The Hug Of Dance</title>
     <desc />
@@ -157,5 +152,10 @@
     <title>Timeless Love</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956522?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231080000 +0000" channel="41">
+    <title>The Hug Of Dance</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956523?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

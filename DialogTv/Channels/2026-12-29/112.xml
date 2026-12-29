@@ -3,16 +3,6 @@
   <channel id="112">
     <display-name>Channel 125</display-name>
   </channel>
-  <programme start="20261226003000 +0000" stop="20261226033000 +0000" channel="112">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226053100 +0000" channel="112">
-    <title>Cosmoball</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024032?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226053100 +0000" stop="20261226070000 +0000" channel="112">
     <title>Freefall</title>
     <desc />
@@ -354,6 +344,16 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231003000 +0000" stop="20261231033000 +0000" channel="112">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231033000 +0000" stop="20261231063000 +0000" channel="112">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231093000 +0000" channel="112">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />

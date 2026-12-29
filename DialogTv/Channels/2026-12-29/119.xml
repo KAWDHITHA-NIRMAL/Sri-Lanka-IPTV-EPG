@@ -3,26 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 1998 - Scotland v France</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024213?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2002 - Wales v France</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226032000 +0000" channel="119">
-    <title>URC Munster v Scarlets</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024036?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226032000 +0000" stop="20261226051000 +0000" channel="119">
-    <title>URC Leinster v Glasgow Warriors</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024008?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226051000 +0000" stop="20261226070000 +0000" channel="119">
     <title>URC Sharks v Bulls</title>
     <desc />
@@ -425,5 +405,29 @@
     <title>Gallagher Premiership Harlequins v Northampton</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027468?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231012000 +0000" stop="20261231022000 +0000" channel="119">
+    <title>URC in 60 Round 8</title>
+    <desc />
+  </programme>
+  <programme start="20261231022000 +0000" stop="20261231025000 +0000" channel="119">
+    <title>Gallagher Premiership Gallagher Premiership</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231025000 +0000" stop="20261231044000 +0000" channel="119">
+    <title>URC Dragons v Cardiff</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024215?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231044000 +0000" stop="20261231063000 +0000" channel="119">
+    <title>URC Ospreys v Scarlets</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024613?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="119">
+    <title>Gallagher Premiership Gallagher Premiership</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970674?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

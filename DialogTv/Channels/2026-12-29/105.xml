@@ -3,46 +3,6 @@
   <channel id="105">
     <display-name>Channel 112</display-name>
   </channel>
-  <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="105">
-    <title>G 11 Health &amp; Physical Education</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/959328?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="105">
-    <title>Uda Nenasa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958316?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="105">
-    <title>Sathi Pasala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958317?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="105">
-    <title>G 10 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957910?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="105">
-    <title>G 10 Maths</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956300?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="105">
-    <title>G 11 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956569?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="105">
-    <title>Asirimath Lanka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950828?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="105">
-    <title>G 11 Maths</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956751?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="105">
     <title>G 10 Science</title>
     <desc />
@@ -702,5 +662,45 @@
     <title>G 11 Sinhala</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965753?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="105">
+    <title>Uda Nenasa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958316?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="105">
+    <title>Sathi Pasala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958317?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="105">
+    <title>G 10 History</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956617?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="105">
+    <title>G 10 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/33922?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="105">
+    <title>G 10 Drama</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/959127?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="105">
+    <title>Asirimath Lanka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950828?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231063000 +0000" channel="105">
+    <title>G 11 History</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957450?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231073000 +0000" channel="105">
+    <title>G 11 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956614?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

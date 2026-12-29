@@ -3,51 +3,6 @@
   <channel id="14">
     <display-name>Channel 20</display-name>
   </channel>
-  <programme start="20261226003000 +0000" stop="20261226020000 +0000" channel="14">
-    <title>Ada Derana Education A/L</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956556?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="14">
-    <title>Ada Derana Education Skill</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957319?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="14">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="14">
-    <title>Siwudesa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958109?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="14">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="14">
-    <title>Bioscope</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957320?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="14">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951763?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="14">
-    <title>Wanitha Waruna</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981085?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="14">
-    <title>Big Focus</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957130?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="14">
     <title>Mid Day News</title>
     <desc />
@@ -967,5 +922,35 @@
     <title>Ada Derana Education A/L</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956556?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="14">
+    <title>Ada Derana Education</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/80549?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231043000 +0000" channel="14">
+    <title>Ada Derana Mornings</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958009?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="14">
+    <title>News Update</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956550?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="14">
+    <title>Card News Nightly Business Report - English</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/146811?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231063000 +0000" channel="14">
+    <title>Card News (V Catoon) Big Focus Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956548?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="14">
+    <title>Mid Day News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956552?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,36 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="123">
-    <title>UFC Main Event 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="123">
-    <title>UCL 2026-27 League Phase MD 6 Aston Villa vs Paris Saint-Germain</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024617?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="123">
-    <title>UEL 2026-27 League Phase MD 6 Hapoel Beer-Sheva FC vs Juventus</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026656?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="123">
-    <title>AG 2026 Medal of Glory : Gold medal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024402?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226053000 +0000" channel="123">
-    <title>Indian Super League 2026-27 Sporting Club Delhi vs Churchill Brothers FC</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026649?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="123">
-    <title>AG 2026 Medal of Glory : Gold medal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024402?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="123">
     <title>TUF # 3410 Forget About Friendship</title>
     <desc />
@@ -629,5 +599,48 @@
   <programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="123">
     <title>TUF - One Leg vs One Eye</title>
     <desc />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 4 Barcelona vs Aston Villa Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024449?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 4 AZ Alkmaar vs Juventus Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024441?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="123">
+    <title>UFC Main Event 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231033000 +0000" stop="20261231043000 +0000" channel="123">
+    <title>Australian Open 2026 Men's Final-ALCARAZ V DJOKOVIC Highlights</title>
+    <desc />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="123">
+    <title>Aramco F4 Saudi Arabian Championship 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="123">
+    <title>Monster Jam 2025</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027134?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="123">
+    <title>UCL 2026-27 League Phase MD 4 Villarreal vs Paris Saint-Germain Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024440?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="123">
+    <title>UEL 2026-27 League Phase MD 4 AZ Alkmaar vs Juventus Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024441?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231073000 +0000" channel="123">
+    <title>UFC Main Event 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

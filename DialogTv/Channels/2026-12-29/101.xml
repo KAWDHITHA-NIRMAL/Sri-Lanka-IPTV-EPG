@@ -3,16 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261225220000 +0000" stop="20261226010000 +0000" channel="101">
-    <title>Vakeel Saab</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024184?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="101">
-    <title>Podhuvaaga En Manasu Thangam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024200?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226040000 +0000" stop="20261226073000 +0000" channel="101">
     <title>Mark Antony</title>
     <desc />
@@ -292,5 +282,15 @@
     <title>Bhajarangi 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026527?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231040000 +0000" channel="101">
+    <title>Salim</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026528?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231073000 +0000" channel="101">
+    <title>Nerkonda Paarvai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026529?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

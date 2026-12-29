@@ -3,56 +3,6 @@
   <channel id="29">
     <display-name>Channel 35</display-name>
   </channel>
-  <programme start="20261225234500 +0000" stop="20261226010000 +0000" channel="29">
-    <title>Holy Rosary - Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966000?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="29">
-    <title>Yama Yaduma</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957378?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="29">
-    <title>Denethata Nowa Sawanata</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957379?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="29">
-    <title>Sri Wachanayano</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/724438?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="29">
-    <title>Samindun Pasasamu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958904?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="29">
-    <title>Gayamin Pasasamu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956534?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="29">
-    <title>Japamala Bathiya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025976?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="29">
-    <title>Holy Mass - Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/961898?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="29">
-    <title>Ihala Ahase Devithumata Mahimaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026318?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="29">
-    <title>Vishvasa Lakshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/753938?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="29">
     <title>Sunday Scripture</title>
     <desc />
@@ -873,5 +823,50 @@
     <title>Holy Rosary - Sinhala</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/966000?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="29">
+    <title>Yama Yaduma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957378?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="29">
+    <title>Denethata Nowa Sawanata</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957379?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="29">
+    <title>Sri Wachanayano</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/724438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="29">
+    <title>Samindun Pasasamu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958904?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="29">
+    <title>Gayamin Pasasamu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956534?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="29">
+    <title>Nasigiya Wishwasakayn Wenuwen Japamalaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969396?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="29">
+    <title>Holy Mass - Sinhala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961898?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="29">
+    <title>Eucharistic Adoration</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958902?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="29">
+    <title>Ida Denna Samidunta</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957394?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,16 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261225223000 +0000" stop="20261226013000 +0000" channel="95">
-    <title>Joker</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024280?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226043000 +0000" channel="95">
-    <title>Vaimaiye Vellum</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024281?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226043000 +0000" stop="20261226073000 +0000" channel="95">
     <title>Veetula Viseshanga</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Kaveri</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027180?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231043000 +0000" channel="95">
+    <title>Vithagan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027181?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231073000 +0000" channel="95">
+    <title>Sema Ragalai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027182?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

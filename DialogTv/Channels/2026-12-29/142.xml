@@ -3,21 +3,6 @@
   <channel id="142">
     <display-name>Channel 118</display-name>
   </channel>
-  <programme start="20261226000500 +0000" stop="20261226013500 +0000" channel="142">
-    <title>Spy Kids: All The Time In The World</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021867?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226013500 +0000" stop="20261226031500 +0000" channel="142">
-    <title>The Chinese Widow</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021866?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226031500 +0000" stop="20261226044000 +0000" channel="142">
-    <title>Alvin And The Chipmunks: Chipwrecked</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021863?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226044000 +0000" stop="20261226064500 +0000" channel="142">
     <title>Widows</title>
     <desc />
@@ -327,5 +312,20 @@
     <title>Alvin And The Chipmunks</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021023?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231021000 +0000" stop="20261231040000 +0000" channel="142">
+    <title>The Librarian: The Quest For The Spear</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021385?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231055500 +0000" channel="142">
+    <title>Birdman</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025544?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231055500 +0000" stop="20261231072500 +0000" channel="142">
+    <title>Alvin And The Chipmunks: The Squeakquel</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021387?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

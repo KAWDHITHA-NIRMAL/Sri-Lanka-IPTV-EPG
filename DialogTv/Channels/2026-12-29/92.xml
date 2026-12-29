@@ -3,16 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="92">
-    <title>Dunki</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026273?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="92">
-    <title>Thank God</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024166?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="92">
     <title>Hum Saath Saath Hain</title>
     <desc />
@@ -207,5 +197,15 @@
     <title>Chaalbaaz</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026169?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231030000 +0000" stop="20261231060000 +0000" channel="92">
+    <title>Dabangg 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026170?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231090000 +0000" channel="92">
+    <title>Mom</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026517?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

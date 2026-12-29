@@ -3,16 +3,6 @@
   <channel id="114">
     <display-name>Channel 120</display-name>
   </channel>
-  <programme start="20261226003500 +0000" stop="20261226033000 +0000" channel="114">
-    <title>The Lord Of The Rings: The Two Towers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020962?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="114">
-    <title>Transformers: Revenge Of The Fallen</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024208?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="114">
     <title>Game Of Thrones S8</title>
     <desc />
@@ -327,5 +317,20 @@
     <title>Superman Returns</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024210?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231032000 +0000" channel="114">
+    <title>Happy Feet</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018298?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231032000 +0000" stop="20261231051500 +0000" channel="114">
+    <title>The Magic Faraway Tree</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027081?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231051500 +0000" stop="20261231072500 +0000" channel="114">
+    <title>The Lovely Bones</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026532?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
