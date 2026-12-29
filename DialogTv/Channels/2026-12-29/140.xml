@@ -3,11 +3,6 @@
   <channel id="140">
     <display-name>Channel 2381</display-name>
   </channel>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="140">
-    <title>ENG vs IND 2025 5th Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024302?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="140">
     <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
     <desc />
@@ -572,5 +567,10 @@
     <title>England vs India 2022 1st T20I Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027041?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="140">
+    <title>New Zealand vs India 2026 - 1st ODI Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965549?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

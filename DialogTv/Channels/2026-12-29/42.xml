@@ -3,21 +3,6 @@
   <channel id="42">
     <display-name>Channel 48</display-name>
   </channel>
-  <programme start="20261226170500 +0000" stop="20261226175000 +0000" channel="42">
-    <title>Talk With Harendra Jayalal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958026?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175000 +0000" stop="20261226182000 +0000" channel="42">
-    <title>Bollywood Lover</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957113?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226182000 +0000" stop="20261226183000 +0000" channel="42">
-    <title>Fashion Tips</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958023?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="42">
     <title>Handunagaththoth Oba Ma</title>
     <desc />
@@ -422,5 +407,10 @@
     <title>Tenors &amp; Divas</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956790?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="42">
+    <title>Hall Of Fame</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957668?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

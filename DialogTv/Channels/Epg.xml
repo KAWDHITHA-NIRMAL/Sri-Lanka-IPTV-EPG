@@ -420,11 +420,6 @@
   <channel id="142">
     <display-name>Channel 118</display-name>
   </channel>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="7">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226191000 +0000" channel="7">
     <title>Swarnavahini News</title>
     <desc />
@@ -1260,10 +1255,14 @@
     <title>Ridee Rayak 2026</title>
     <desc />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="8">
-    <title>Auto Vision</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="7">
+    <title>Ridee Rayak 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960998?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231191000 +0000" channel="7">
+    <title>Swarnavahini News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949539?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226232900 +0000" channel="8">
     <title>End Of Transmission</title>
@@ -2025,10 +2024,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026475?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="9">
-    <title>Movie</title>
+  <programme start="20261231183000 +0000" stop="20261231232900 +0000" channel="8">
+    <title>End Of Transmission</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966631?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226235900 +0000" channel="9">
     <title>End of Transmission</title>
@@ -3264,11 +3263,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="1">
-    <title>Me Wasantha Kalayai -  Back to Back</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965434?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="1">
     <title>Channel One Highway</title>
     <desc />
@@ -3929,15 +3923,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956323?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226174500 +0000" channel="2">
-    <title>Geethma 2025 - Nalanda College</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="1">
+    <title>Channel One Highway</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024139?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174500 +0000" stop="20261226175800 +0000" channel="2">
-    <title>Seth Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/683753?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226175800 +0000" stop="20261227000100 +0000" channel="2">
     <title>End Of Transmission</title>
@@ -4748,15 +4737,10 @@
     <title>31 St Night Musical Programme</title>
     <desc />
   </programme>
-  <programme start="20261226163300 +0000" stop="20261226173600 +0000" channel="3">
-    <title>Kalakalappu</title>
+  <programme start="20261231183000 +0000" stop="20261231184300 +0000" channel="2">
+    <title>Seth Pirith</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956777?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173600 +0000" stop="20261226183000 +0000" channel="3">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261227002900 +0000" channel="3">
     <title>End Of Transmission</title>
@@ -5462,6 +5446,11 @@
     <title>Kalakalappu</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956777?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231173600 +0000" stop="20270101002900 +0000" channel="3">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="4">
     <title>Movie</title>
@@ -6363,10 +6352,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951958?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226183000 +0000" channel="5">
-    <title>Movie</title>
+  <programme start="20261231183000 +0000" stop="20261231183600 +0000" channel="4">
+    <title>Jaya Piritha</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949583?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="5">
     <title>Filler</title>
@@ -6958,10 +6947,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226171000 +0000" stop="20261226183000 +0000" channel="6">
-    <title>Champion Stars Unlimited</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="5">
+    <title>Filler</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949444?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957175?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226230500 +0000" channel="6">
     <title>Filler</title>
@@ -7580,6 +7569,11 @@
     <title>Re Build Sri Lanka</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957312?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231230500 +0000" channel="6">
+    <title>Filler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/34284?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="11">
     <title>Parliament Jokes 01 - Sinhala Movie</title>
@@ -8264,15 +8258,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027257?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226171500 +0000" stop="20261226181500 +0000" channel="13">
-    <title>Back To Back Hits</title>
+  <programme start="20261231183000 +0000" stop="20261231230000 +0000" channel="11">
+    <title>Balaya</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949797?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="13">
-    <title>Seth Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956542?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956506?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="13">
     <title>Seth Pirith</title>
@@ -9184,15 +9173,20 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949797?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="14">
-    <title>Jeewitha Swara</title>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="13">
+    <title>State Of Business</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956555?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957303?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="14">
-    <title>Late Night News</title>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="13">
+    <title>Seth Pirith</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957069?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956542?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="13">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956542?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="14">
     <title>Sewdesa</title>
@@ -10134,10 +10128,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957069?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="15">
-    <title>Siyatha Tharu Piri Rea Live</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="14">
+    <title>@ Hyde Park</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952539?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957996?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="15">
     <title>End Of Transmission</title>
@@ -10639,15 +10633,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/915602?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="16">
-    <title>Forign Program</title>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="15">
+    <title>End Of Transmission</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956532?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="16">
-    <title>Songs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50447?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226233000 +0000" channel="16">
     <title>Pirith</title>
@@ -11399,10 +11388,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956532?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="17">
-    <title>Maha Piritha</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="16">
+    <title>Songs</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50949?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50447?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231233000 +0000" channel="16">
+    <title>Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952956?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="17">
     <title>TBA</title>
@@ -11978,6 +11972,11 @@
     <title>Dayakathwa Darma Deshana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/50442?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="17">
+    <title>TBA</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956448?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226173000 +0000" stop="20261226200000 +0000" channel="18">
     <title>Raja Horu</title>
@@ -12805,16 +12804,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026124?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="20">
-    <title>Itin Itin Kohomada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958022?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="20">
-    <title>End of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226235400 +0000" channel="20">
     <title>End of Transmission</title>
     <desc />
@@ -13477,10 +13466,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026662?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="21">
-    <title>Sarwa Rrathrika Prith Vikashaya</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="20">
+    <title>End of Transmission</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021219?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231235400 +0000" channel="20">
+    <title>End of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="21">
     <title>Sarwa Rrathrika Prith Vikashaya</title>
@@ -14282,10 +14276,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024975?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="22">
-    <title>Classic Music</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="21">
+    <title>Sarwa Rathrika Prith Vikashaya</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956828?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024975?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="22">
     <title>Classic Music</title>
@@ -15137,15 +15131,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956828?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="23">
-    <title>Homagama</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="22">
+    <title>Classic Music</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956504?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="23">
-    <title>Dayakathawa Anumodana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965462?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956828?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="23">
     <title>Dayakathawa Anumodana</title>
@@ -15766,11 +15755,6 @@
     <title>Dayakathawa Anumodana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965462?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="24">
-    <title>Rathri Pirith Deshanaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957121?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="24">
     <title>Filler</title>
@@ -16472,15 +16456,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957121?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226181000 +0000" channel="25">
-    <title>Night Maha Piritha</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="24">
+    <title>Filler</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/35648?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181000 +0000" stop="20261226183000 +0000" channel="25">
-    <title>Fill With Gatha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/33391?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956519?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226233000 +0000" channel="25">
     <title>National Anthem</title>
@@ -17112,10 +17091,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/35648?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="26">
-    <title>Special Dharmadeshanawa</title>
+  <programme start="20261231181000 +0000" stop="20261231183000 +0000" channel="25">
+    <title>Fill With Gatha</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/799549?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/33391?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231233000 +0000" channel="25">
+    <title>National Anthem</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956856?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="26">
     <title>Special Dharmadeshanawa</title>
@@ -17792,10 +17776,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956546?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="27">
-    <title>Pirith Chanting</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="26">
+    <title>Sasarin Niwanata By Ven.Thapowanaye Ariyadaja Thero</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956451?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/698978?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="27">
     <title>Sathyakriyawa</title>
@@ -18402,10 +18386,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956451?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="28">
-    <title>Altar Conference- Mattie Montgomery</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="27">
+    <title>Sathyakriyawa</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957983?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952858?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="28">
     <title>Jesus Revolution - Band &amp; Preachers</title>
@@ -19577,10 +19561,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949927?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="29">
-    <title>Holy Rosary - Sinhala</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="28">
+    <title>Billy Graham Classic Crusades</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966000?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956567?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="28">
+    <title>Derek Prince</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957134?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="29">
     <title>Ihala Ahase Devithumata Mahimaya</title>
@@ -20452,10 +20441,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965513?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="30">
-    <title>Inside Story</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="29">
+    <title>Eucharistic Adoration</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956405?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/958902?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="30">
     <title>Newshour</title>
@@ -21382,15 +21371,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956405?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="31">
-    <title>Dr Karl'S How Things Work</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="30">
+    <title>Newshour</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/966014?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="31">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956438?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226200000 +0000" channel="31">
     <title>Wildlife ER</title>
@@ -22152,15 +22136,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955306?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="32">
-    <title>BBC News</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="31">
+    <title>Abc National News</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952606?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="32">
-    <title>BBC News</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="31">
+    <title>7.30</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952606?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956568?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="32">
     <title>Tech Now</title>
@@ -23377,15 +23361,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/953060?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="33">
-    <title>Talk Africa</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="32">
+    <title>The World Today With Maryam Moshiri</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957742?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950113?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="33">
-    <title>Sports Scene</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="32">
+    <title>The World Today With Maryam Moshiri</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956426?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950113?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="33">
     <title>Biz Talk</title>
@@ -24502,10 +24486,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956659?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="34">
-    <title>Cnn Newsroom Saturday</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="33">
+    <title>Global Business</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952835?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956340?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="34">
     <title>Cnn Newsroom Saturday</title>
@@ -25076,16 +25060,6 @@
     <title>One World</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/61988?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="35">
-    <title>Bharat Ki Baat Batata Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="35">
-    <title>Bharat Ki Baat Batata Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="35">
     <title>News NDTV India</title>
@@ -26282,30 +26256,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="36">
-    <title>News</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="35">
+    <title>Bharat Ki Baat Batata Hoon</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226174500 +0000" stop="20261226180000 +0000" channel="36">
-    <title>Global Grid</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="35">
+    <title>Mic ON Hai</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/707176?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181300 +0000" channel="36">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181300 +0000" stop="20261226181500 +0000" channel="36">
-    <title>Introduction</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952593?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="36">
-    <title>Talking Europe Part 1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/709917?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965519?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226184300 +0000" channel="36">
     <title>Bulletin</title>
@@ -29317,25 +29276,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226173500 +0000" channel="37">
-    <title>Global Week-End</title>
+  <programme start="20261231174500 +0000" stop="20261231175100 +0000" channel="36">
+    <title>Business</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956495?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952781?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173500 +0000" stop="20261226180000 +0000" channel="37">
-    <title>The Ring</title>
+  <programme start="20261231175100 +0000" stop="20261231180000 +0000" channel="36">
+    <title>Sports Soir</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965835?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964437?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226181200 +0000" channel="37">
-    <title>Global Week-End</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956495?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181200 +0000" stop="20261226183000 +0000" channel="37">
+  <programme start="20261231180000 +0000" stop="20261231181000 +0000" channel="36">
     <title>News</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965532?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951916?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181000 +0000" stop="20261231185300 +0000" channel="36">
+    <title>The Debate</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/709896?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226183500 +0000" channel="37">
     <title>Global Week-End</title>
@@ -31782,15 +31741,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956318?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="38">
-    <title>The David Rubenstein Show</title>
+  <programme start="20261231174200 +0000" stop="20261231180000 +0000" channel="37">
+    <title>News</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956911?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965532?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="38">
-    <title>Bloomberg Investigates</title>
+  <programme start="20261231180000 +0000" stop="20261231181200 +0000" channel="37">
+    <title>The European Debrief</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965504?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956318?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181200 +0000" stop="20261231183000 +0000" channel="37">
+    <title>News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965532?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231184200 +0000" channel="37">
+    <title>The European Debrief</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956318?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="38">
     <title>Bloomberg Primer</title>
@@ -32347,10 +32316,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="39">
-    <title>Late Night with Seth Meyers</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="38">
+    <title>Bloomberg Businessweek Daily</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/401162?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965816?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="39">
     <title>Late Night with Seth Meyers</title>
@@ -33362,10 +33331,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/189374?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="40">
-    <title>Awaaz De Kahan Hai</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="39">
+    <title>Closing Bell</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950028?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/112412?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="40">
     <title>Bajao</title>
@@ -33867,6 +33836,11 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950028?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="40">
+    <title>Bajao</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950029?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226200000 +0000" channel="41">
     <title>Speechless Love</title>
     <desc />
@@ -34021,21 +33995,6 @@
     <title>Speechless Love</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956734?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226170500 +0000" stop="20261226175000 +0000" channel="42">
-    <title>Talk With Harendra Jayalal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958026?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175000 +0000" stop="20261226182000 +0000" channel="42">
-    <title>Bollywood Lover</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957113?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226182000 +0000" stop="20261226183000 +0000" channel="42">
-    <title>Fashion Tips</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958023?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="42">
     <title>Handunagaththoth Oba Ma</title>
@@ -34442,10 +34401,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956790?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="43">
-    <title>Gramaphone</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="42">
+    <title>Hall Of Fame</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950015?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957668?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="43">
     <title>Rajathi Raja</title>
@@ -34972,6 +34931,11 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950015?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="43">
+    <title>Rajathi Raja</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950011?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226163000 +0000" stop="20261226185000 +0000" channel="44">
     <title>Fear Files</title>
     <desc />
@@ -35436,16 +35400,6 @@
     <title>Fear Files</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/62279?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="45">
-    <title>Ice Stars</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956475?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="45">
-    <title>Ice Stars</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956475?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226185400 +0000" channel="45">
     <title>Siyaya - Wildest Cape</title>
@@ -38067,40 +38021,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956475?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226172500 +0000" stop="20261226173200 +0000" channel="46">
-    <title>Bluey</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="45">
+    <title>Ice Stars</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956475?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173200 +0000" stop="20261226173900 +0000" channel="46">
-    <title>Bluey</title>
+  <programme start="20261231183000 +0000" stop="20261231185400 +0000" channel="45">
+    <title>Siyaya - Wildest Cape</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173900 +0000" stop="20261226174600 +0000" channel="46">
-    <title>Bluey</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174600 +0000" stop="20261226175300 +0000" channel="46">
-    <title>Bluey</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175300 +0000" stop="20261226180000 +0000" channel="46">
-    <title>Bluey - Special Trilogy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023697?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181100 +0000" channel="46">
-    <title>Thomas &amp; Friends</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952575?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181100 +0000" stop="20261226182200 +0000" channel="46">
-    <title>Thomas &amp; Friends</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952575?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981473?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226182200 +0000" stop="20261226183500 +0000" channel="46">
     <title>Thomas &amp; Friends</title>
@@ -42262,10 +42191,40 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022026?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="47">
-    <title>Steven Universe</title>
+  <programme start="20261231173700 +0000" stop="20261231174500 +0000" channel="46">
+    <title>Go Jetters Go!</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958005?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022026?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231174500 +0000" stop="20261231175200 +0000" channel="46">
+    <title>Bluey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231175200 +0000" stop="20261231180000 +0000" channel="46">
+    <title>Bluey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231180700 +0000" channel="46">
+    <title>Bluey - Special Trilogy</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023697?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180700 +0000" stop="20261231181500 +0000" channel="46">
+    <title>Bluey</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949540?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="46">
+    <title>Andy's Safari Adventures</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021883?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231185500 +0000" channel="46">
+    <title>Playtime Towers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952913?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="47">
     <title>Ben 10</title>
@@ -42877,15 +42836,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/70243?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="48">
-    <title>A Plus Radio</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="47">
+    <title>Ben 10</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950118?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="48">
-    <title>Milo Sports Academy</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957141?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/70243?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226233000 +0000" channel="48">
     <title>Baby Relaxation</title>
@@ -43572,20 +43526,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1019312?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226171500 +0000" stop="20261226174000 +0000" channel="49">
-    <title>The Smurfs</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="48">
+    <title>Jam Room</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024152?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956603?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226174000 +0000" stop="20261226180000 +0000" channel="49">
-    <title>The Smurfs</title>
+  <programme start="20261231183000 +0000" stop="20261231233000 +0000" channel="48">
+    <title>Baby Relaxation</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024152?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226182500 +0000" channel="49">
-    <title>Smurfs Adventures: The Great Magic Showdown</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026648?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957413?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226182500 +0000" stop="20261226194500 +0000" channel="49">
     <title>Henry Danger: The Movie</title>
@@ -45182,75 +45131,20 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226172800 +0000" stop="20261226173300 +0000" channel="50">
-    <title>Little Lola Visits the City</title>
+  <programme start="20261231173500 +0000" stop="20261231180000 +0000" channel="49">
+    <title>The Loud House</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/740389?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173300 +0000" stop="20261226173800 +0000" channel="50">
-    <title>Little Lola Visits the City</title>
+  <programme start="20261231180000 +0000" stop="20261231182500 +0000" channel="49">
+    <title>Danger Force</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/740389?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961017?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173800 +0000" stop="20261226174300 +0000" channel="50">
-    <title>Little Lola Visits the City</title>
+  <programme start="20261231182500 +0000" stop="20261231185000 +0000" channel="49">
+    <title>Danger Force</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/740389?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174300 +0000" stop="20261226174800 +0000" channel="50">
-    <title>Little Lola Visits the Farm</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964475?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174800 +0000" stop="20261226175300 +0000" channel="50">
-    <title>Little Lola Visits the Farm</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964475?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175300 +0000" stop="20261226175700 +0000" channel="50">
-    <title>Ahoy Lollipops</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964459?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175700 +0000" stop="20261226180200 +0000" channel="50">
-    <title>Snail Trail</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964457?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180200 +0000" stop="20261226180700 +0000" channel="50">
-    <title>Snail Trail</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964457?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180700 +0000" stop="20261226180900 +0000" channel="50">
-    <title>Songs &amp; Rhymes</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965571?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180900 +0000" stop="20261226181200 +0000" channel="50">
-    <title>Songs &amp; Rhymes</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965571?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181200 +0000" stop="20261226181800 +0000" channel="50">
-    <title>Travelers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964461?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181800 +0000" stop="20261226182300 +0000" channel="50">
-    <title>Pix &amp; Leo</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964462?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226182300 +0000" stop="20261226182600 +0000" channel="50">
-    <title>Mowgli Welcome to the Jungle</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964463?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226182600 +0000" stop="20261226183200 +0000" channel="50">
-    <title>Zeina's Detective Agency</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/964476?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961017?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183200 +0000" stop="20261226183800 +0000" channel="50">
     <title>Zeina's Detective Agency</title>
@@ -54377,10 +54271,70 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/740389?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226153000 +0000" stop="20261226183000 +0000" channel="12">
-    <title>Back To Back</title>
+  <programme start="20261231173500 +0000" stop="20261231174000 +0000" channel="50">
+    <title>Little Lola Visits the City</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020001?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/740389?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231174000 +0000" stop="20261231174500 +0000" channel="50">
+    <title>Little Lola Visits the City</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/740389?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231174500 +0000" stop="20261231175000 +0000" channel="50">
+    <title>Little Lola Visits the Farm</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231175000 +0000" stop="20261231175500 +0000" channel="50">
+    <title>Little Lola Visits the Farm</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964475?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231175500 +0000" stop="20261231180000 +0000" channel="50">
+    <title>Ahoy Lollipops</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964459?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231180500 +0000" channel="50">
+    <title>Snail Trail</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964457?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180500 +0000" stop="20261231181100 +0000" channel="50">
+    <title>Snail Trail</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964457?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181100 +0000" stop="20261231181300 +0000" channel="50">
+    <title>Songs &amp; Rhymes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965571?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181300 +0000" stop="20261231181500 +0000" channel="50">
+    <title>Songs &amp; Rhymes</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965571?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231181900 +0000" channel="50">
+    <title>Travelers</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964461?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181900 +0000" stop="20261231182400 +0000" channel="50">
+    <title>Pix &amp; Leo</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964462?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231182400 +0000" stop="20261231182700 +0000" channel="50">
+    <title>Mowgli Welcome to the Jungle</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964463?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231182700 +0000" stop="20261231183300 +0000" channel="50">
+    <title>Zeina's Detective Agency</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/964476?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261227003000 +0000" channel="12">
     <title>Back To Back</title>
@@ -54632,14 +54586,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020001?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="59">
-    <title>To Catch A Smuggler</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="12">
+    <title>End Of Transmission</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="59">
-    <title>Air Crash Investigation 9</title>
-    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026474?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="59">
     <title>Trafficked With Mariana Van Zeller</title>
@@ -55466,6 +55416,16 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017290?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="59">
+    <title>To Catch A Smuggler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="59">
+    <title>To Catch A Smuggler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226173000 +0000" stop="20261226213000 +0000" channel="51">
     <title>Lion Guard</title>
     <desc />
@@ -55788,26 +55748,6 @@
     <title>Lion Guard</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950047?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226175000 +0000" channel="52">
-    <title>Paw Patrol S11</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/818570?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175000 +0000" stop="20261226180500 +0000" channel="52">
-    <title>Paw Patrol S04</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970835?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180500 +0000" stop="20261226182500 +0000" channel="52">
-    <title>Santiago of the Seas S02</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981185?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226182500 +0000" stop="20261226183000 +0000" channel="52">
-    <title>Peppa Pig S01</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971220?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226183500 +0000" channel="52">
     <title>Peppa Pig S02</title>
@@ -57839,10 +57779,20 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950434?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226171800 +0000" stop="20261226180900 +0000" channel="60">
-    <title>The Pack</title>
+  <programme start="20261231175500 +0000" stop="20261231182000 +0000" channel="52">
+    <title>Paw Patrol S13</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950128?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950434?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231182000 +0000" stop="20261231183000 +0000" channel="52">
+    <title>Paw Patrol S13</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950434?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231183500 +0000" channel="52">
+    <title>Peppa Pig S08</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965569?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180900 +0000" stop="20261226185400 +0000" channel="60">
     <title>The Pack</title>
@@ -58554,10 +58504,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950443?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="55">
-    <title>Wild Africa: Rivers Of Life</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="60">
+    <title>Killer Safari</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025010?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950442?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="55">
     <title>River Monsters</title>
@@ -59179,10 +59129,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026009?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="56">
-    <title>Naked And Afraid</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="55">
+    <title>Sexy Beasts: The Need To Breed</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950260?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026006?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="56">
     <title>Naked and Afraid Spain</title>
@@ -59819,10 +59769,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950260?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226171800 +0000" stop="20261226181100 +0000" channel="57">
-    <title>Haunted Towns</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="56">
+    <title>Naked and Afraid Spain</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/707122?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025593?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226181100 +0000" stop="20261226190400 +0000" channel="57">
     <title>You Have Been Warned</title>
@@ -60584,11 +60534,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/707122?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226182900 +0000" channel="58">
-    <title>Love &amp; Translation</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024014?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226182900 +0000" stop="20261226192900 +0000" channel="58">
     <title>Say Yes: Wedding SOS</title>
     <desc />
@@ -61214,10 +61159,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024014?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170800 +0000" stop="20261226175300 +0000" channel="61">
-    <title>American Pickers S15</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="58">
+    <title>Say Yes: Wedding SOS</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/939296?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970699?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226175300 +0000" stop="20261226183700 +0000" channel="61">
     <title>Forged In Fire S10</title>
@@ -62277,15 +62222,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026490?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226172800 +0000" stop="20261226175900 +0000" channel="53">
-    <title>Races, Games &amp; Helping Friends!</title>
+  <programme start="20261231175300 +0000" stop="20261231183700 +0000" channel="61">
+    <title>History's Greatest Escapes with Morgan Freeman S01</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956759?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175900 +0000" stop="20261226183200 +0000" channel="53">
-    <title>A Big Ocean Clean Up Day!</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950352?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972156?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183200 +0000" stop="20261226190000 +0000" channel="53">
     <title>Underwater Learning Adventures!</title>
@@ -63407,10 +63347,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950308?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="63">
-    <title>Highlights - Royal College vs S. Thomas' College Regatta 2026</title>
+  <programme start="20261231175900 +0000" stop="20261231182700 +0000" channel="53">
+    <title>Calm Songs &amp; Sweet Dreams!</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025946?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965554?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231182700 +0000" stop="20261231185700 +0000" channel="53">
+    <title>Gentle Lessons &amp; Bedtime</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/762717?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226191500 +0000" channel="63">
     <title>Highlights - St. Peter's College vs. Royal College - Annual Tennis Encounter 2026</title>
@@ -64086,10 +64031,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027072?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="64">
-    <title>ENG vs IND 2025 5th Test Highlights</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="63">
+    <title>Highlights - David Pieris Group vs HNB - Women's 'A' Division - Consolation Final - 34th MSBA League 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024302?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021114?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="63">
+    <title>Repeat - Colombo FC vs Blue Star SC - Dialog Play Super League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018025?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="64">
     <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
@@ -64656,10 +64606,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027041?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="65">
-    <title>England vs India 2026 - 4th T20I Highlights</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="64">
+    <title>New Zealand vs India 2026 - 1st ODI Highlights</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024305?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965549?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="65">
     <title>England vs India 2025 2nd Test Highlights</title>
@@ -65267,10 +65217,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027051?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="66">
-    <title>UFC Main Event 2026</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="65">
+    <title>Sri Lanka vs Bangladesh 2019 1st ODI Highlights</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020831?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226220000 +0000" channel="66">
     <title>UFC 316 - Dvalishvili vs O'Malley 2</title>
@@ -65906,10 +65856,9 @@
     <title>TUF - I Am The Future</title>
     <desc />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="67">
-    <title>WWE LFG</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="66">
+    <title>UFC 321 - Aspinall vs Gane Highlights</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951970?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226220000 +0000" channel="67">
     <title>Big Cricket League</title>
@@ -66111,9 +66060,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957431?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="68">
-    <title>Cricket Live</title>
+  <programme start="20261231183000 +0000" stop="20261231223000 +0000" channel="67">
+    <title>T100 Triathlon World Tour</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027117?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226174500 +0000" stop="20261226191500 +0000" channel="68">
     <title>Live 1st T20I SA W v India W</title>
@@ -67534,25 +67484,24 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027104?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="69">
-    <title>Top Knocks</title>
+  <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="68">
+    <title>ICC U19 Men's WC HLs IND v ENG</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960575?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027233?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226174500 +0000" stop="20261226180000 +0000" channel="69">
-    <title>3rd ODI HLs IND v SL</title>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="68">
+    <title>TATA IPL 2026 HLs RCB v GT</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022519?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="69">
-    <title>ICC Champions Trophy 2025 HLTS IND v NZ</title>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="68">
+    <title>ICC Men's T20 WC HLs IND v NZ</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950410?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024261?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="69">
-    <title>ICC CWC Highlights</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="68">
+    <title>2nd T20I HLs IND v SL</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950329?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022755?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226184500 +0000" channel="69">
     <title>TATA WPL HLs - UPW v GG UPW v GG</title>
@@ -69010,6 +68959,26 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027111?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="69">
+    <title>ICC Men's T20 WC HLs IND v NZ</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="69">
+    <title>TATA IPL 2026 HLs RCB v GT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970290?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="69">
+    <title>ICC U19 Men's WC HLs IND v ENG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026031?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="69">
+    <title>ICC Men's T20 WC HLs IND v WI</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226170000 +0000" stop="20261226184000 +0000" channel="75">
     <title>Dirty Angels</title>
     <desc />
@@ -69454,21 +69423,6 @@
     <title>What Men Want</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024328?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226174000 +0000" channel="71">
-    <title>Ben 10 S4</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019516?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174000 +0000" stop="20261226175000 +0000" channel="71">
-    <title>Ben 10 S4</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019516?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175000 +0000" stop="20261226180000 +0000" channel="71">
-    <title>Ben 10 S4</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019516?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226183500 +0000" channel="71">
     <title>Ben 10 S4</title>
@@ -70815,10 +70769,30 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022090?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="72">
-    <title>Iron Claw</title>
+  <programme start="20261231173500 +0000" stop="20261231174500 +0000" channel="71">
+    <title>Ben 10 S3</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023716?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971349?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231174500 +0000" stop="20261231175500 +0000" channel="71">
+    <title>Ben 10 S3</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971349?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231175500 +0000" stop="20261231180500 +0000" channel="71">
+    <title>Ben 10 S3</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971349?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180500 +0000" stop="20261231181500 +0000" channel="71">
+    <title>Ben 10 S3</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971349?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183500 +0000" channel="71">
+    <title>Ben 10 S3</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971349?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226200000 +0000" channel="72">
     <title>Jurassic Attack</title>
@@ -71120,10 +71094,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026508?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226183000 +0000" channel="73">
-    <title>Goodfellas</title>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="72">
+    <title>Movie</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024169?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026508?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="73">
     <title>Hotel Transylvania</title>
@@ -71700,10 +71674,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950645?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="78">
-    <title>Married With Children S5</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="74">
+    <title>Movie</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981231?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950645?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="78">
     <title>Xena: Warrior Princess S2</title>
@@ -72425,10 +72399,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/963524?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="76">
-    <title>Dali &amp; Cocky Prince</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="78">
+    <title>Law &amp; Order Special Victims Unit S12</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018965?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957143?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="76">
     <title>Temptation Island S02</title>
@@ -73139,6 +73113,11 @@
     <title>Dali &amp; Cocky Prince</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018965?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="76">
+    <title>Temptation Island S03</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018966?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226162000 +0000" stop="20261226184000 +0000" channel="77">
     <title>Jersey Boys</title>
@@ -75719,10 +75698,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018289?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226150000 +0000" stop="20261226182800 +0000" channel="79">
-    <title>Mirai</title>
+  <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="70">
+    <title>ICC Men's T20 WC HLs IND v NZ</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026218?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="70">
+    <title>ICC U19 Men's WC HLs IND v ENG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026510?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="70">
+    <title>TATA IPL 2026 HLs RCB v GT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970290?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231184500 +0000" channel="70">
+    <title>IDFC FIRST Bank 4th T20I HLTS IND v ENG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950977?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226182800 +0000" stop="20261226210500 +0000" channel="79">
     <title>Siren</title>
@@ -75964,15 +75958,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949439?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="80">
-    <title>Lingerie</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="79">
+    <title>Movie</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/33649?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="80">
-    <title>Swimwear</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952827?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949439?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="80">
     <title>Swimwear</title>
@@ -77169,6 +77158,16 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/33649?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="80">
+    <title>Swimwear</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952827?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="80">
+    <title>Swimwear</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952827?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226173000 +0000" stop="20261226193000 +0000" channel="81">
     <title>Liv And Maddie</title>
     <desc />
@@ -77697,21 +77696,6 @@
     <title>Liv And Maddie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226163000 +0000" stop="20261226180500 +0000" channel="82">
-    <title>Laugh Wars - The Gigiles Awaken</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018133?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180500 +0000" stop="20261226180900 +0000" channel="82">
-    <title>24 Hours With Katy Perry At The Met Gala Vogue</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018737?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180900 +0000" stop="20261226182200 +0000" channel="82">
-    <title>73 Questions With Gal Gadot Vogue</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018135?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226182200 +0000" stop="20261226195100 +0000" channel="82">
     <title>The Oranges</title>
@@ -78588,11 +78572,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170300 +0000" stop="20261226175100 +0000" channel="83">
-    <title>Earth's Sacred Wonders S1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023572?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226175100 +0000" stop="20261226183900 +0000" channel="83">
     <title>Seven Worlds, One Planet S1</title>
     <desc />
@@ -79438,10 +79417,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021277?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="84">
-    <title>Savdhaan India - India Fights Back</title>
+  <programme start="20261231175200 +0000" stop="20261231183800 +0000" channel="83">
+    <title>Chasing Monsters S3</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952055?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966965?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="84">
     <title>Savdhaan India - India Fights Back</title>
@@ -80138,6 +80117,11 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952055?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="84">
+    <title>Savdhaan India - Naya Adhyay</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969554?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226171000 +0000" stop="20261226184000 +0000" channel="85">
     <title>Indian Idol Legends Return - Legendary Finale</title>
     <desc />
@@ -80763,10 +80747,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965303?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226143000 +0000" stop="20261226174100 +0000" channel="86">
-    <title>Dhamaal 4</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="85">
+    <title>Best Of Crime Patrol - Crime Patrol Dial 100</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965303?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226174100 +0000" stop="20261226200300 +0000" channel="86">
     <title>Shaitaan</title>
@@ -81010,6 +80994,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950002?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231153000 +0000" stop="20261231183000 +0000" channel="86">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950002?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="86">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950002?accessKey=WkVjNWNscFhORDBLCg==" />
@@ -81292,11 +81281,6 @@
     <title>Badrinath Ki Dulhaniya</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026498?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="88">
-    <title>Mannat 2: Har Khushi Paane Ki</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965489?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="88">
     <title>Dhamaal With Pati Patni Aur Panga S02</title>
@@ -82268,15 +82252,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965489?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="89">
-    <title>Kyunki Rishton Ke Bhi Roop Badalte Hain</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="88">
+    <title>Queen</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952057?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981146?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="89">
-    <title>Sayoneee</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="88">
+    <title>Shayad Yahi Hai Pyaar</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952632?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956292?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="89">
     <title>Yeh Rishta Kya Kehlata Hai</title>
@@ -83468,6 +83452,16 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952057?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="89">
+    <title>Sayoneee</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952632?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="89">
+    <title>Yeh Rishta Kya Kehlata Hai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956295?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="90">
     <title>Ghar Mein Ram Gali Mein Shyam</title>
     <desc />
@@ -83898,10 +83892,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="92">
-    <title>Rudramadevi</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="91">
+    <title>Movie</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022787?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="92">
     <title>Pardes</title>
@@ -84102,6 +84096,11 @@
     <title>Bhoot Returns</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1025775?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231210000 +0000" channel="92">
+    <title>Kanjoos Makhichoos</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025774?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226160000 +0000" stop="20261226190000 +0000" channel="93">
     <title>60 Vayathu Maaniram</title>
@@ -86152,6 +86151,16 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/951192?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="96">
+    <title>Middle Class Maaran</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024532?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="96">
+    <title>Azhagae Azhagu</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/768188?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226193000 +0000" channel="97">
     <title>Mahaan</title>
     <desc />
@@ -86746,16 +86755,6 @@
     <title>Imsai Arasan 23Am Pulikesi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026864?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226172900 +0000" stop="20261226180000 +0000" channel="98">
-    <title>Annamalai Kudumbam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956372?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="98">
-    <title>Idhayam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956694?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="98">
     <title>Vaagai Sooda Vaa</title>
@@ -87837,11 +87836,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226153000 +0000" stop="20261226183000 +0000" channel="99">
-    <title>Idiot</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026847?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261227003000 +0000" channel="99">
     <title>Vidiyum Varai Siringal</title>
     <desc />
@@ -88372,15 +88366,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021340?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="100">
-    <title>Top 100 News</title>
+  <programme start="20261231183000 +0000" stop="20270101003000 +0000" channel="99">
+    <title>Vidiyum Varai Siringal</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="100">
-    <title>Top 100 News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951076?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="100">
     <title>Top 100 News</title>
@@ -89577,15 +89566,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="54">
-    <title>Chhota Bheem</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="100">
+    <title>Top 100 News</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950634?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="54">
-    <title>Chhota Bheem</title>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="100">
+    <title>Top 100 News</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950634?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952087?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="54">
     <title>Smashing Simmba S01</title>
@@ -90680,25 +90669,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950634?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="62">
-    <title>Highlights - West Indies vs India - 2nd T20 - West Indies tour of India T20 2026</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="54">
+    <title>Chhota Bheem</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017877?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950634?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226174500 +0000" stop="20261226180000 +0000" channel="62">
-    <title>Highlights - West Indies vs India - 3rd T20 - West Indies tour of India T20 2026</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="54">
+    <title>Smashing Simmba S01</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="62">
-    <title>Highlights - Division A Tier II - People's Bank U20 Basketball Championship - Boys Finals 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022032?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="62">
-    <title>Highlights - Division A Tier II - People's Bank U20 Basketball Championship - Girls Finals 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022033?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950632?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="62">
     <title>Highlights - Australia vs South Africa - 1st ODI - Australia Tour of South Africa 2026</title>
@@ -91893,10 +91872,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021112?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="109">
-    <title>Naked And Afraid</title>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="62">
+    <title>Highlights - England vs Australia - 3rd T20I - England tour of Australia 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950260?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020502?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="62">
+    <title>Repeat - LB Finance vs IFS Women's 'C' Division Finals - 34th MSBA League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026617?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="109">
     <title>Naked and Afraid Spain</title>
@@ -92533,10 +92517,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950260?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226172400 +0000" stop="20261226181200 +0000" channel="108">
-    <title>Chopped Next Gen S1</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="109">
+    <title>Naked and Afraid Spain</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965701?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025647?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226181200 +0000" stop="20261226190000 +0000" channel="108">
     <title>Beat Bobby Flay Holiday Throwdown S4</title>
@@ -93558,11 +93542,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969652?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226172000 +0000" stop="20261226181000 +0000" channel="107">
-    <title>Home Town S2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022801?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226181000 +0000" stop="20261226190000 +0000" channel="107">
     <title>Home Town Holiday 2022 S6</title>
     <desc />
@@ -94453,16 +94432,6 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026173?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160200 +0000" stop="20261226181700 +0000" channel="101">
-    <title>Krack</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021294?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181700 +0000" stop="20261226183000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="101">
     <title>Free Ticket</title>
     <desc />
@@ -94742,11 +94711,6 @@
     <title>Mersal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969220?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="102">
-    <title>G 13 Physics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957049?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="102">
     <title>G 13 Chemistry</title>
@@ -95428,10 +95392,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957733?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="103">
-    <title>G7 Mathematics</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="102">
+    <title>G 12 Information Technology</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956949?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957734?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="103">
     <title>G8 Mathematics</title>
@@ -96113,10 +96077,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956720?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="104">
-    <title>G 13 Biology</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="103">
+    <title>G7 History</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957048?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956952?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="104">
     <title>G 13 Physics</title>
@@ -96743,10 +96707,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956691?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="105">
-    <title>G 11 Maths</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="104">
+    <title>G 13 Information Technology</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956751?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956940?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="105">
     <title>G 10 Science</title>
@@ -97443,10 +97407,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/959127?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="106">
-    <title>G6 ICT</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="105">
+    <title>G 11 History</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957779?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957450?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="106">
     <title>G2 Mathematics</title>
@@ -98223,10 +98187,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955450?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="110">
-    <title>Wild Africa: Rivers Of Life</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="106">
+    <title>G8 History</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025010?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956737?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="110">
     <title>River Monsters</title>
@@ -98847,6 +98811,11 @@
     <title>The Teeth Of The Savannah</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026009?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="110">
+    <title>Sexy Beasts: The Need To Breed</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026006?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226171000 +0000" stop="20261226190000 +0000" channel="111">
     <title>Hurry Up Tomorrow</title>
@@ -99473,10 +99442,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022812?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226153000 +0000" stop="20261226181500 +0000" channel="142">
-    <title>The Girl With The Dragon Tattoo</title>
+  <programme start="20261231182000 +0000" stop="20261231191500 +0000" channel="111">
+    <title>Cia S1</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025548?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022180?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226181500 +0000" stop="20261226201000 +0000" channel="142">
     <title>Marley &amp; Me</title>
@@ -99798,10 +99767,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1025548?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="113">
-    <title>Shark Tank S18</title>
+  <programme start="20261231180000 +0000" stop="20261231195500 +0000" channel="142">
+    <title>Michael Jackson'S This Is It</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965980?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021392?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="113">
     <title>Project Runway S22 - Designing with the Stars</title>
@@ -100425,6 +100394,11 @@
     <title>Chicago Fire S15 - A Perfect Arson</title>
     <desc />
   </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="113">
+    <title>Chicago PD S14</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017071?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226171500 +0000" stop="20261226185000 +0000" channel="114">
     <title>Final Destination</title>
     <desc />
@@ -100750,10 +100724,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026535?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226153300 +0000" stop="20261226175000 +0000" channel="115">
-    <title>Iron Man 3</title>
+  <programme start="20261231181500 +0000" stop="20261231184000 +0000" channel="114">
+    <title>Lego Jurassic Park: The Unofficial Retelling</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022083?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021820?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226175000 +0000" stop="20261226200600 +0000" channel="115">
     <title>Black Hawk Down</title>
@@ -101041,6 +101015,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955124?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231153000 +0000" stop="20261231183000 +0000" channel="115">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955124?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="115">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/955124?accessKey=WkVjNWNscFhORDBLCg==" />
@@ -101410,10 +101389,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022183?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226161000 +0000" stop="20261226182000 +0000" channel="117">
-    <title>Shazam!</title>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="116">
+    <title>Somebody's Xylophone</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024227?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021012?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226182000 +0000" stop="20261226195500 +0000" channel="117">
     <title>Armor</title>
@@ -101744,11 +101723,6 @@
     <title>Scary Movie 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026177?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226164000 +0000" stop="20261226180000 +0000" channel="118">
-    <title>Paranormal Activity: The Marked Ones</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981637?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226195000 +0000" channel="118">
     <title>Turtles All The Way Down</title>
@@ -102120,6 +102094,11 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231183000 +0000" stop="20261231200000 +0000" channel="118">
+    <title>All The Devils Are Here</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026545?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226173000 +0000" stop="20261226190300 +0000" channel="112">
     <title>F Plus</title>
     <desc />
@@ -102455,9 +102434,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="120">
-    <title>Cricket Live</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="112">
+    <title>Movie</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950714?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226174500 +0000" stop="20261226191500 +0000" channel="120">
     <title>Live 1st T20I SA W v India W</title>
@@ -103878,6 +103858,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027104?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="120">
+    <title>ICC U19 Men's WC HLs IND v ENG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027228?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="120">
+    <title>TATA IPL 2026 HLs RCB v GT</title>
+    <desc />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="120">
+    <title>ICC Men's T20 WC HLs IND v NZ</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024261?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="120">
+    <title>2nd T20I HLs IND v SL</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022755?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226172000 +0000" stop="20261226193000 +0000" channel="121">
     <title>Live PL 2026-27 Hull City v Liverpool</title>
     <desc />
@@ -105251,21 +105250,6 @@
   <programme start="20261231173000 +0000" stop="20261231193000 +0000" channel="121">
     <title>PL 2026-27 Newcastle v Nottm Forest</title>
     <desc />
-  </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="122">
-    <title>ONE : Championship Classics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951367?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="122">
-    <title>TATA IPL 2026 HLs MI v RCB</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970087?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="122">
-    <title>TATA IPL 2026 HLs MI v LSG</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025058?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="122">
     <title>PL 2026-27 Tottenham Hotspur v Ipswich</title>
@@ -106654,11 +106638,6 @@
     <title>PL 2026-27 Crystal Palace v Bournemouth</title>
     <desc />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="123">
-    <title>UFC Main Event 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226220000 +0000" channel="123">
     <title>UFC 316 - Dvalishvili vs O'Malley 2</title>
     <desc />
@@ -107290,10 +107269,9 @@
     <title>TUF - I Am The Future</title>
     <desc />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="124">
-    <title>ASIA CUP 2022 PAK v IND Highlightss</title>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="123">
+    <title>UFC 321 - Aspinall vs Gane Highlights</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024591?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="124">
     <title>SL VS IND 2017 5th ODI Highlights</title>
@@ -107904,6 +107882,16 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027208?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="124">
+    <title>Australian Open 2026 Women's SF 2 PEGUL v RYBAKINA Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027504?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="124">
+    <title>England vs India 2025 5th Test Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969269?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
   <programme start="20261226172500 +0000" stop="20261226193000 +0000" channel="119">
     <title>LIVE Gallagher Premiership Sale v Gloucester</title>
     <desc />
@@ -108327,10 +108315,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027470?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="125">
-    <title>Live - Hyderabad vs Peshawar - Pakistan Tape Ball Premier League Season 2</title>
+  <programme start="20261231181000 +0000" stop="20261231200000 +0000" channel="119">
+    <title>Gallagher Premiership Sale v Gloucester</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026781?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027097?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="125">
     <title>Live - Hyderabad vs Peshawar - Pakistan Tape Ball Premier League Season 2</title>
@@ -109470,10 +109458,9 @@
     <title>Live - Quetta vs Hyderabad - Pakistan Tape Ball Premier League Season 2</title>
     <desc />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="126">
-    <title>Highlights - Royal College vs S. Thomas' College Regatta 2026</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="125">
+    <title>Live - Quetta vs Hyderabad - Pakistan Tape Ball Premier League Season 2</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022585?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226191500 +0000" channel="126">
     <title>Highlights - St. Peter's College vs. Royal College - Annual Tennis Encounter 2026</title>
@@ -110144,15 +110131,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027072?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="137">
-    <title>Africa Matters</title>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="126">
+    <title>Highlights - David Pieris Group vs HNB - Women's 'A' Division - Consolation Final - 34th MSBA League 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953214?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021114?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="137">
-    <title>News</title>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="126">
+    <title>Repeat - Colombo FC vs Blue Star SC - Dialog Play Super League 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956359?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018025?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="137">
     <title>Inside America</title>
@@ -111304,15 +111291,20 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956360?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="134">
-    <title>DW News</title>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="137">
+    <title>News - London</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956286?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956358?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="134">
-    <title>DW News</title>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="137">
+    <title>Newsfeed</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956286?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981393?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="137">
+    <title>Nexus</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965748?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226181500 +0000" stop="20261226190000 +0000" channel="134">
     <title>DocFilm - Delivered! - The Courier Driver Business</title>
@@ -113149,10 +113141,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/761461?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="135">
-    <title>Il Settimanale</title>
+  <programme start="20261231180000 +0000" stop="20261231180200 +0000" channel="134">
+    <title>DW News</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957875?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956286?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180200 +0000" stop="20261231181500 +0000" channel="134">
+    <title>DW News Focus - News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952805?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="134">
+    <title>Best Of Dw-Online Content - Best Of Dw-Online Content</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952594?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="134">
+    <title>Docfilm - The Kiel Canal - Efficient But Expensive</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953383?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226184500 +0000" channel="135">
     <title>L'Eredita Speciale Airc</title>
@@ -113844,25 +113851,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956699?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226175700 +0000" channel="139">
-    <title>News on the Hour</title>
+  <programme start="20261231181500 +0000" stop="20261231184500 +0000" channel="135">
+    <title>TG1 Ore 20.00</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956354?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226175700 +0000" stop="20261226180000 +0000" channel="139">
-    <title>Phoenix Weather Forecast</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/33759?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226182700 +0000" channel="139">
-    <title>News on the Hour</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956354?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226182700 +0000" stop="20261226183000 +0000" channel="139">
-    <title>Phoenix Weather Forecast</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/33759?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/135350?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="139">
     <title>Mainland Q&amp;A IV</title>
@@ -115428,6 +115420,21 @@
     <title>Financial Journal</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956346?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231182700 +0000" channel="139">
+    <title>News on the Hour</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956354?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231182700 +0000" stop="20261231183000 +0000" channel="139">
+    <title>Phoenix Weather Forecast</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/33759?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="139">
+    <title>Phoenix Financial Daily Report</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/742419?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226184000 +0000" channel="136">
     <title>La Nouvelle Femme</title>
@@ -117669,10 +117676,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950922?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="141">
-    <title>England vs India 2026 - 4th T20I Highlights</title>
+  <programme start="20261231173300 +0000" stop="20261231183100 +0000" channel="138">
+    <title>Movie</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024305?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951242?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183100 +0000" stop="20261231211100 +0000" channel="138">
+    <title>Parineetii</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950922?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="141">
     <title>England vs India 2025 2nd Test Highlights</title>
@@ -118280,10 +118292,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027051?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226171000 +0000" stop="20261226180600 +0000" channel="131">
-    <title>Diesel Brothers</title>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="141">
+    <title>Sri Lanka vs Bangladesh 2019 1st ODI Highlights</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/954379?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020831?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180600 +0000" stop="20261226185500 +0000" channel="131">
     <title>All Girls Garage</title>
@@ -119100,25 +119112,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/954379?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="127">
-    <title>Highlights - West Indies vs India - 2nd T20 - West Indies tour of India T20 2026</title>
+  <programme start="20261231180600 +0000" stop="20261231185400 +0000" channel="131">
+    <title>All Girls Garage</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174500 +0000" stop="20261226180000 +0000" channel="127">
-    <title>Highlights - West Indies vs India - 3rd T20 - West Indies tour of India T20 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018485?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="127">
-    <title>Highlights - Division A Tier II - People's Bank U20 Basketball Championship - Boys Finals 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022032?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="127">
-    <title>Highlights - Division A Tier II - People's Bank U20 Basketball Championship - Girls Finals 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022033?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/137377?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="127">
     <title>Highlights - Australia vs South Africa - 1st ODI - Australia Tour of South Africa 2026</title>
@@ -120361,10 +120358,15 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021112?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="140">
-    <title>ENG vs IND 2025 5th Test Highlights</title>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="127">
+    <title>Highlights - England vs Australia - 3rd T20I - England tour of Australia 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024302?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020502?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="127">
+    <title>Repeat - LB Finance vs IFS Women's 'C' Division Finals - 34th MSBA League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026621?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="140">
     <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
@@ -120931,25 +120933,10 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027041?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="130">
-    <title>Top Knocks</title>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="140">
+    <title>New Zealand vs India 2026 - 1st ODI Highlights</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960575?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174500 +0000" stop="20261226180000 +0000" channel="130">
-    <title>3rd ODI HLs IND v SL</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022519?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="130">
-    <title>ICC Champions Trophy 2025 HLTS IND v NZ</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950410?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="130">
-    <title>ICC CWC Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950329?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965549?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226184500 +0000" channel="130">
     <title>TATA WPL HLs - UPW v GG UPW v GG</title>
@@ -122407,10 +122394,25 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027111?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261226162500 +0000" stop="20261226182000 +0000" channel="133">
-    <title>Jumanji: Welcome To The Jungle</title>
+  <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="130">
+    <title>ICC Men's T20 WC HLs IND v NZ</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018360?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="130">
+    <title>TATA IPL 2026 HLs RCB v GT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970290?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="130">
+    <title>ICC U19 Men's WC HLs IND v ENG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026031?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="130">
+    <title>ICC Men's T20 WC HLs IND v WI</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949438?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226182000 +0000" stop="20261226203500 +0000" channel="133">
     <title>Terminator 2: Judgment Day</title>
@@ -122726,11 +122728,6 @@
     <title>Twelve Monkeys</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021861?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="128">
-    <title>Highlights - Royal College vs S. Thomas' College Regatta 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022585?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261226183000 +0000" stop="20261226191500 +0000" channel="128">
     <title>Highlights - St. Peter's College vs. Royal College - Annual Tennis Encounter 2026</title>
@@ -124053,5 +124050,15 @@
     <title>Highlights - India vs Sri Lanka - 3rd T20I - Sri Lanka Tour of India 2026</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027072?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="128">
+    <title>Highlights - David Pieris Group vs HNB - Women's 'A' Division - Consolation Final - 34th MSBA League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021114?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="128">
+    <title>Repeat - Colombo FC vs Blue Star SC - Dialog Play Super League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018025?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

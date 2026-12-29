@@ -3,11 +3,6 @@
   <channel id="39">
     <display-name>Channel 45</display-name>
   </channel>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="39">
-    <title>Late Night with Seth Meyers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/401162?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="39">
     <title>Late Night with Seth Meyers</title>
     <desc />
@@ -1017,5 +1012,10 @@
     <title>Squawk on the Street</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/189374?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="39">
+    <title>Closing Bell</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/112412?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

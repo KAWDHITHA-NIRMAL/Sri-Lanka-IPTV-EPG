@@ -3,16 +3,6 @@
   <channel id="137">
     <display-name>Channel 1831</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="137">
-    <title>Africa Matters</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953214?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="137">
-    <title>News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956359?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="137">
     <title>Inside America</title>
     <desc />
@@ -1162,5 +1152,20 @@
     <title>Strait Talk</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956360?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="137">
+    <title>News - London</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956358?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="137">
+    <title>Newsfeed</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981393?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="137">
+    <title>Nexus</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965748?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

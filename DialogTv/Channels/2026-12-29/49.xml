@@ -3,21 +3,6 @@
   <channel id="49">
     <display-name>Channel 55</display-name>
   </channel>
-  <programme start="20261226171500 +0000" stop="20261226174000 +0000" channel="49">
-    <title>The Smurfs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024152?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174000 +0000" stop="20261226180000 +0000" channel="49">
-    <title>The Smurfs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024152?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226182500 +0000" channel="49">
-    <title>Smurfs Adventures: The Great Magic Showdown</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026648?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226182500 +0000" stop="20261226194500 +0000" channel="49">
     <title>Henry Danger: The Movie</title>
     <desc />
@@ -1612,5 +1597,20 @@
     <title>The Loud House</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231173500 +0000" stop="20261231180000 +0000" channel="49">
+    <title>The Loud House</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961021?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231182500 +0000" channel="49">
+    <title>Danger Force</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961017?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231182500 +0000" stop="20261231185000 +0000" channel="49">
+    <title>Danger Force</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/961017?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

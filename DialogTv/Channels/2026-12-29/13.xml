@@ -3,16 +3,6 @@
   <channel id="13">
     <display-name>Channel 19</display-name>
   </channel>
-  <programme start="20261226171500 +0000" stop="20261226181500 +0000" channel="13">
-    <title>Back To Back Hits</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949797?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="13">
-    <title>Seth Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956542?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="13">
     <title>Seth Pirith</title>
     <desc />
@@ -922,5 +912,20 @@
     <title>Back To Back Hits</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949797?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="13">
+    <title>State Of Business</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957303?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="13">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956542?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="13">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956542?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

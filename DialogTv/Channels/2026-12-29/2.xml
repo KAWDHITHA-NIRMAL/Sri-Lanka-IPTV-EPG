@@ -3,16 +3,6 @@
   <channel id="2">
     <display-name>Channel 12</display-name>
   </channel>
-  <programme start="20261226160000 +0000" stop="20261226174500 +0000" channel="2">
-    <title>Geethma 2025 - Nalanda College</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024139?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174500 +0000" stop="20261226175800 +0000" channel="2">
-    <title>Seth Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226175800 +0000" stop="20261227000100 +0000" channel="2">
     <title>End Of Transmission</title>
     <desc />
@@ -821,5 +811,10 @@
   <programme start="20261231163000 +0000" stop="20261231183000 +0000" channel="2">
     <title>31 St Night Musical Programme</title>
     <desc />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231184300 +0000" channel="2">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

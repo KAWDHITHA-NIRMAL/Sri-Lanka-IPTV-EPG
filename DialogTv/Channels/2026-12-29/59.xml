@@ -3,15 +3,6 @@
   <channel id="59">
     <display-name>Channel 2</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="59">
-    <title>To Catch A Smuggler</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="59">
-    <title>Air Crash Investigation 9</title>
-    <desc />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="59">
     <title>Trafficked With Mariana Van Zeller</title>
     <desc />
@@ -836,5 +827,15 @@
     <title>Edge Of The Unknown With Jimmy Chin</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017290?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="59">
+    <title>To Catch A Smuggler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="59">
+    <title>To Catch A Smuggler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950535?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

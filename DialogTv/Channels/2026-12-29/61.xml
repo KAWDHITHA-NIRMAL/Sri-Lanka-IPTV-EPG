@@ -3,11 +3,6 @@
   <channel id="61">
     <display-name>Channel 67</display-name>
   </channel>
-  <programme start="20261226170800 +0000" stop="20261226175300 +0000" channel="61">
-    <title>American Pickers S15</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/939296?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226175300 +0000" stop="20261226183700 +0000" channel="61">
     <title>Forged In Fire S10</title>
     <desc />
@@ -1065,5 +1060,10 @@
     <title>Dynamo Is Dead</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026490?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231175300 +0000" stop="20261231183700 +0000" channel="61">
+    <title>History's Greatest Escapes with Morgan Freeman S01</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/972156?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

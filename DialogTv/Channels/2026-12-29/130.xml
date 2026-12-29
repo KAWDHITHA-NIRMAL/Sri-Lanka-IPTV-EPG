@@ -3,26 +3,6 @@
   <channel id="130">
     <display-name>Channel 2382</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226174500 +0000" channel="130">
-    <title>Top Knocks</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960575?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226174500 +0000" stop="20261226180000 +0000" channel="130">
-    <title>3rd ODI HLs IND v SL</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022519?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226181500 +0000" channel="130">
-    <title>ICC Champions Trophy 2025 HLTS IND v NZ</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950410?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226181500 +0000" stop="20261226183000 +0000" channel="130">
-    <title>ICC CWC Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950329?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226184500 +0000" channel="130">
     <title>TATA WPL HLs - UPW v GG UPW v GG</title>
     <desc />
@@ -1478,5 +1458,25 @@
     <title>The World Cup Year</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027111?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="130">
+    <title>ICC Men's T20 WC HLs IND v NZ</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231181500 +0000" channel="130">
+    <title>TATA IPL 2026 HLs RCB v GT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970290?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231181500 +0000" stop="20261231183000 +0000" channel="130">
+    <title>ICC U19 Men's WC HLs IND v ENG</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026031?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="130">
+    <title>ICC Men's T20 WC HLs IND v WI</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949438?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

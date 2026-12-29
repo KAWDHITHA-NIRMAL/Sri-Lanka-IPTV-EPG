@@ -3,11 +3,6 @@
   <channel id="105">
     <display-name>Channel 112</display-name>
   </channel>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="105">
-    <title>G 11 Maths</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956751?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="105">
     <title>G 10 Science</title>
     <desc />
@@ -702,5 +697,10 @@
     <title>G 10 Drama</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/959127?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="105">
+    <title>G 11 History</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957450?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

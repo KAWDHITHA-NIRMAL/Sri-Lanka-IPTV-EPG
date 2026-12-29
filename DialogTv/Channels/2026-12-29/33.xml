@@ -3,16 +3,6 @@
   <channel id="33">
     <display-name>Channel 39</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="33">
-    <title>Talk Africa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957742?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="33">
-    <title>Sports Scene</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956426?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="33">
     <title>Biz Talk</title>
     <desc />
@@ -1127,5 +1117,10 @@
     <title>Africa Live</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956659?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="33">
+    <title>Global Business</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956340?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,11 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="123">
-    <title>UFC Main Event 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226220000 +0000" channel="123">
     <title>UFC 316 - Dvalishvili vs O'Malley 2</title>
     <desc />
@@ -637,6 +632,10 @@
   </programme>
   <programme start="20261231173000 +0000" stop="20261231183000 +0000" channel="123">
     <title>TUF - I Am The Future</title>
+    <desc />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="123">
+    <title>UFC 321 - Aspinall vs Gane Highlights</title>
     <desc />
   </programme>
 </tv>

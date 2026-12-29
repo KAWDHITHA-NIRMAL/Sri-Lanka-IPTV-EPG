@@ -3,11 +3,6 @@
   <channel id="84">
     <display-name>Channel 91</display-name>
   </channel>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="84">
-    <title>Savdhaan India - India Fights Back</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952055?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="84">
     <title>Savdhaan India - India Fights Back</title>
     <desc />
@@ -702,5 +697,10 @@
     <title>Savdhaan India - India Fights Back</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952055?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="84">
+    <title>Savdhaan India - Naya Adhyay</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969554?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

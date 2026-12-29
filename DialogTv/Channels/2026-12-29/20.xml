@@ -3,16 +3,6 @@
   <channel id="20">
     <display-name>Channel 26</display-name>
   </channel>
-  <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="20">
-    <title>Itin Itin Kohomada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958022?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="20">
-    <title>End of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226235400 +0000" channel="20">
     <title>End of Transmission</title>
     <desc />
@@ -674,5 +664,15 @@
     <title>Manthrana</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026662?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="20">
+    <title>End of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231235400 +0000" channel="20">
+    <title>End of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

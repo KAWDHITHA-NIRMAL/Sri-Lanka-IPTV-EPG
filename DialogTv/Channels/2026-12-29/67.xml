@@ -3,11 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="67">
-    <title>WWE LFG</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951970?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226220000 +0000" channel="67">
     <title>Big Cricket League</title>
     <desc />
@@ -207,5 +202,10 @@
     <title>TNA Impact</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957431?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231223000 +0000" channel="67">
+    <title>T100 Triathlon World Tour</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027117?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

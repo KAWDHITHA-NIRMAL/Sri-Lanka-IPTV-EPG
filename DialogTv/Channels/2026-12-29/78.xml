@@ -3,11 +3,6 @@
   <channel id="78">
     <display-name>Channel 82</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226180000 +0000" channel="78">
-    <title>Married With Children S5</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981231?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="78">
     <title>Xena: Warrior Princess S2</title>
     <desc />
@@ -727,5 +722,10 @@
     <title>Beverly Hills, 90210 S1</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/963524?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="78">
+    <title>Law &amp; Order Special Victims Unit S12</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957143?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

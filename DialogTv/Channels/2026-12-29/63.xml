@@ -3,11 +3,6 @@
   <channel id="63">
     <display-name>Channel 70</display-name>
   </channel>
-  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="63">
-    <title>Highlights - Royal College vs S. Thomas' College Regatta 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025946?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226191500 +0000" channel="63">
     <title>Highlights - St. Peter's College vs. Royal College - Annual Tennis Encounter 2026</title>
     <desc />
@@ -681,5 +676,15 @@
     <title>Highlights - India vs Sri Lanka - 3rd T20I - Sri Lanka tour of India 2026</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027072?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="63">
+    <title>Highlights - David Pieris Group vs HNB - Women's 'A' Division - Consolation Final - 34th MSBA League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021114?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="63">
+    <title>Repeat - Colombo FC vs Blue Star SC - Dialog Play Super League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018025?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

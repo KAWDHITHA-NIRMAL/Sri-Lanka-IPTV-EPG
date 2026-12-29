@@ -3,11 +3,6 @@
   <channel id="58">
     <display-name>Channel 64</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226182900 +0000" channel="58">
-    <title>Love &amp; Translation</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024014?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226182900 +0000" stop="20261226192900 +0000" channel="58">
     <title>Say Yes: Wedding SOS</title>
     <desc />
@@ -632,5 +627,10 @@
     <title>Love &amp; Translation</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024014?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="58">
+    <title>Say Yes: Wedding SOS</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970699?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

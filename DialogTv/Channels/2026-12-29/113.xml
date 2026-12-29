@@ -3,11 +3,6 @@
   <channel id="113">
     <display-name>Channel 119</display-name>
   </channel>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="113">
-    <title>Shark Tank S18</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965980?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="113">
     <title>Project Runway S22 - Designing with the Stars</title>
     <desc />
@@ -629,5 +624,10 @@
   <programme start="20261231173000 +0000" stop="20261231183000 +0000" channel="113">
     <title>Chicago Fire S15 - A Perfect Arson</title>
     <desc />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="113">
+    <title>Chicago PD S14</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017071?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

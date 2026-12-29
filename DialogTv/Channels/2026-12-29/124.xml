@@ -3,11 +3,6 @@
   <channel id="124">
     <display-name>Channel 130</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="124">
-    <title>ASIA CUP 2022 PAK v IND Highlightss</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024591?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="124">
     <title>SL VS IND 2017 5th ODI Highlights</title>
     <desc />
@@ -616,5 +611,15 @@
     <title>Australian Open 2026 Men's Doubles Final Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027208?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="124">
+    <title>Australian Open 2026 Women's SF 2 PEGUL v RYBAKINA Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027504?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="124">
+    <title>England vs India 2025 5th Test Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/969269?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

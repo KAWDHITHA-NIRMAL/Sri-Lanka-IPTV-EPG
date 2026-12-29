@@ -3,11 +3,6 @@
   <channel id="110">
     <display-name>Channel 116</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="110">
-    <title>Wild Africa: Rivers Of Life</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025010?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="110">
     <title>River Monsters</title>
     <desc />
@@ -627,5 +622,10 @@
     <title>The Teeth Of The Savannah</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026009?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="110">
+    <title>Sexy Beasts: The Need To Breed</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026006?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

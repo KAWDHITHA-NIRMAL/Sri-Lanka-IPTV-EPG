@@ -3,11 +3,6 @@
   <channel id="141">
     <display-name>Channel 2082</display-name>
   </channel>
-  <programme start="20261226173000 +0000" stop="20261226183000 +0000" channel="141">
-    <title>England vs India 2026 - 4th T20I Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024305?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="141">
     <title>England vs India 2025 2nd Test Highlights</title>
     <desc />
@@ -613,5 +608,10 @@
     <title>England vs Australia 2024 - 2nd ODI Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027051?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231193000 +0000" channel="141">
+    <title>Sri Lanka vs Bangladesh 2019 1st ODI Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020831?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

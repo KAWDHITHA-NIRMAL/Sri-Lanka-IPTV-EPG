@@ -3,11 +3,6 @@
   <channel id="7">
     <display-name>Channel 3</display-name>
   </channel>
-  <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="7">
-    <title>Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226183000 +0000" stop="20261226191000 +0000" channel="7">
     <title>Swarnavahini News</title>
     <desc />
@@ -842,5 +837,14 @@
   <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="7">
     <title>Ridee Rayak 2026</title>
     <desc />
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="7">
+    <title>Ridee Rayak 2026</title>
+    <desc />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231191000 +0000" channel="7">
+    <title>Swarnavahini News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949539?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

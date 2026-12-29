@@ -3,11 +3,6 @@
   <channel id="79">
     <display-name>Channel 86</display-name>
   </channel>
-  <programme start="20261226150000 +0000" stop="20261226182800 +0000" channel="79">
-    <title>Mirai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026218?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226182800 +0000" stop="20261226210500 +0000" channel="79">
     <title>Siren</title>
     <desc />
@@ -244,6 +239,11 @@
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949439?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231153000 +0000" stop="20261231183000 +0000" channel="79">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949439?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231213000 +0000" channel="79">
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/949439?accessKey=WkVjNWNscFhORDBLCg==" />
