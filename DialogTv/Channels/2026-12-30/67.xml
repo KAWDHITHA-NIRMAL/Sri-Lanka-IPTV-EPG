@@ -3,16 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261226183000 +0000" stop="20261226220000 +0000" channel="67">
-    <title>Big Cricket League</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022501?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="67">
-    <title>Impact In 60</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951723?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261226230000 +0000" stop="20261227070000 +0000" channel="67">
     <title>Test Cricket</title>
     <desc />
@@ -128,10 +118,30 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020616?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20261230073000 +0000" stop="20261230153000 +0000" channel="67">
-    <title>Test Cricket</title>
+  <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="67">
+    <title>WWE's Greatest Moments</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025578?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230120000 +0000" channel="67">
+    <title>Big Bash League Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020300?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="67">
+    <title>Playing With Purpose</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027502?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230123000 +0000" stop="20261230143000 +0000" channel="67">
+    <title>TNA Impact</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957431?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261230143000 +0000" stop="20261230153000 +0000" channel="67">
+    <title>Dutch League : Mid Season Review</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026003?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="67">
     <title>TNA Xplosion</title>
@@ -207,5 +217,30 @@
     <title>T100 Triathlon World Tour</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027117?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231223000 +0000" stop="20270101013000 +0000" channel="67">
+    <title>Big Cricket League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022501?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="67">
+    <title>TNA Wrestling</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101043000 +0000" channel="67">
+    <title>AEW Collision</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/981118?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101044500 +0000" channel="67">
+    <title>Showtime With Rohit Sharma</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967705?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101044500 +0000" stop="20270101081500 +0000" channel="67">
+    <title>Big Bash League Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020300?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

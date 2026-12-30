@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="95">
-    <title>Veetula Viseshanga</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024282?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226200000 +0000" stop="20261226223000 +0000" channel="95">
-    <title>Jai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024279?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226223000 +0000" stop="20261227013000 +0000" channel="95">
-    <title>Kasi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024284?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227013000 +0000" stop="20261227043000 +0000" channel="95">
-    <title>Paramasivan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024285?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227043000 +0000" stop="20261227073000 +0000" channel="95">
     <title>Aanazhagan</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Mettukudi</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027186?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231223000 +0000" channel="95">
+    <title>Chithiram Pesuthadi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027179?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231223000 +0000" stop="20270101013000 +0000" channel="95">
+    <title>Anandha Kummi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027184?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101043000 +0000" channel="95">
+    <title>Michel Madhana Kamarajan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027185?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101073000 +0000" channel="95">
+    <title>Maatran</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027187?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

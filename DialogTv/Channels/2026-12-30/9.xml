@@ -3,51 +3,6 @@
   <channel id="9">
     <display-name>Channel 6</display-name>
   </channel>
-  <programme start="20261226183000 +0000" stop="20261226235900 +0000" channel="9">
-    <title>End of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226235900 +0000" stop="20261227000000 +0000" channel="9">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50776?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="9">
-    <title>Religious Songs</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952752?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227003000 +0000" stop="20261227004500 +0000" channel="9">
-    <title>Nalla Neram</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/35339?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227004500 +0000" stop="20261227010000 +0000" channel="9">
-    <title>Vaanampaadi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956769?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="9">
-    <title>Ezhumin</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/953394?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227013000 +0000" stop="20261227023000 +0000" channel="9">
-    <title>Varnajalam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965435?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227023000 +0000" stop="20261227043000 +0000" channel="9">
-    <title>Kids Movie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/962901?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227053000 +0000" channel="9">
-    <title>Science Zoom</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965441?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227053000 +0000" stop="20261227083000 +0000" channel="9">
     <title>Movie</title>
     <desc />
@@ -691,5 +646,60 @@
   <programme start="20261231170000 +0000" stop="20261231193000 +0000" channel="9">
     <title>31st Night Movie</title>
     <desc />
+  </programme>
+  <programme start="20261231193000 +0000" stop="20261231235900 +0000" channel="9">
+    <title>End of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231235900 +0000" stop="20270101000000 +0000" channel="9">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50776?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="9">
+    <title>Religious Songs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952752?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101004500 +0000" channel="9">
+    <title>Nalla Neram</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35339?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101004500 +0000" stop="20270101013000 +0000" channel="9">
+    <title>Carol Songs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023686?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101014500 +0000" channel="9">
+    <title>News 1st Sun Rise</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956766?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101014500 +0000" stop="20270101030000 +0000" channel="9">
+    <title>Christmas Special Good Morning Sri Lanka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023687?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="9">
+    <title>Christmas Special Nenjam Marapathillai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023688?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="9">
+    <title>Christmas Special Mayathirai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026290?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="9">
+    <title>Christmas Special Documentary</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026291?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101073000 +0000" channel="9">
+    <title>Christmas Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026292?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="92">
-    <title>Pardes</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022786?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="92">
-    <title>Dil Aashna Hai</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024168?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227030000 +0000" channel="92">
-    <title>Sholay</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024205?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="92">
-    <title>Khuda Haafiz: Chapter 2 - Agni Pariksha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024549?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="92">
     <title>Maine Pyar Kiya</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Kanjoos Makhichoos</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1025774?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231210000 +0000" stop="20270101000000 +0000" channel="92">
+    <title>Mom</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026517?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101030000 +0000" channel="92">
+    <title>Simmba</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026518?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101060000 +0000" channel="92">
+    <title>Aparichit - The Stranger</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026519?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101090000 +0000" channel="92">
+    <title>Kalki 2898 AD</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026745?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

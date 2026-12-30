@@ -3,56 +3,6 @@
   <channel id="124">
     <display-name>Channel 130</display-name>
   </channel>
-  <programme start="20261226183000 +0000" stop="20261226193000 +0000" channel="124">
-    <title>SL VS IND 2017 5th ODI Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020993?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226193000 +0000" stop="20261226203000 +0000" channel="124">
-    <title>Cricket Classics: Pakistan v Sri Lanka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024601?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226203000 +0000" stop="20261226213000 +0000" channel="124">
-    <title>The Ashes 2005 Eng vs Aus 2005 - 4th Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020984?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226213000 +0000" stop="20261226223000 +0000" channel="124">
-    <title>New Zealand vs India 2026 - 2nd T20I Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960359?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261226223000 +0000" stop="20261227003000 +0000" channel="124">
-    <title>Sri Lanka v India 2008 - 4th ODI Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971065?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227003000 +0000" stop="20261227013000 +0000" channel="124">
-    <title>Cricket Classics: Pakistan v New Zealand</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024607?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="124">
-    <title>NZ-W vs BAN-W 2026-3rd ODI Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025541?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227020000 +0000" stop="20261227033000 +0000" channel="124">
-    <title>AO 2027 -Serving Sunshine</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024453?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227043000 +0000" channel="124">
-    <title>DP World Asia Cup 2025 Highlights - Final India vs Pakistan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971051?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227063000 +0000" channel="124">
-    <title>England vs India 2025 5th Test Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/969269?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227063000 +0000" stop="20261227073000 +0000" channel="124">
     <title>England vs India 2002- Natwest Final Highlights</title>
     <desc />
@@ -621,5 +571,43 @@
     <title>England vs India 2025 5th Test Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/969269?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231213000 +0000" channel="124">
+    <title>DP World Asia Cup 2025 Highlights - Super Four - India vs Pakistan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971051?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231213000 +0000" stop="20261231223000 +0000" channel="124">
+    <title>Cricket Classics: Pakistan v Sri Lanka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024601?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231223000 +0000" stop="20261231233000 +0000" channel="124">
+    <title>The Ashes 2005 Eng vs Aus 2005 - 5th Test Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020987?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20261231233000 +0000" stop="20270101003000 +0000" channel="124">
+    <title>SL VS IND 2017 5th ODI Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020993?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="124">
+    <title>DP World Asia Cup 2025 Highlights - Super Four - India vs Bangladesh</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971066?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="124">
+    <title>Australian Open 2026 Men's SF 1 ALCARAZ v ZVEREV Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027139?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101063000 +0000" channel="124">
+    <title>Live United Cup 2026</title>
+    <desc />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101093000 +0000" channel="124">
+    <title>Live United Cup 2026</title>
+    <desc />
   </programme>
 </tv>
