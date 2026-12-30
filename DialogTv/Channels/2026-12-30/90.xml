@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261227051400 +0000" stop="20261227081700 +0000" channel="90">
-    <title>Sikka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024526?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227081700 +0000" stop="20261227111700 +0000" channel="90">
-    <title>Ajab Gazabb Love</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024527?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227111700 +0000" stop="20261227143000 +0000" channel="90">
-    <title>Josh (2000)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024528?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227143000 +0000" stop="20261227172600 +0000" channel="90">
-    <title>Jung ka Maidan</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024529?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227172600 +0000" stop="20261227200000 +0000" channel="90">
     <title>Hiraasat</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Ram Balram</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027168?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101080200 +0000" stop="20270101110000 +0000" channel="90">
+    <title>Baadshah</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018210?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101140600 +0000" channel="90">
+    <title>Insaniyat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027169?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101140600 +0000" stop="20270101170000 +0000" channel="90">
+    <title>Yes Boss</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024156?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101200000 +0000" channel="90">
+    <title>Payback</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027170?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

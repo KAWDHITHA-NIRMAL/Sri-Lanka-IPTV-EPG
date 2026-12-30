@@ -3,30 +3,6 @@
   <channel id="87">
     <display-name>Channel 94</display-name>
   </channel>
-  <programme start="20261227061000 +0000" stop="20261227080000 +0000" channel="87">
-    <title>VIP 2: Lalkar</title>
-    <desc />
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="87">
-    <title>Atithi Tum Kab Jaoge</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024513?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227121500 +0000" channel="87">
-    <title>Hindi Medium</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024514?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227121500 +0000" stop="20261227144000 +0000" channel="87">
-    <title>Pyar Kiya To Darna Kya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024515?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227144000 +0000" stop="20261227170000 +0000" channel="87">
-    <title>Judwaa</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027007?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227170000 +0000" stop="20261227194000 +0000" channel="87">
     <title>Tiger Zinda Hai</title>
     <desc />
@@ -281,5 +257,30 @@
     <title>Dhol</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026734?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101100500 +0000" channel="87">
+    <title>Tikdam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024177?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101100500 +0000" stop="20270101114500 +0000" channel="87">
+    <title>The Great Samshuddin Family</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025102?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101114500 +0000" stop="20270101144500 +0000" channel="87">
+    <title>Baghban</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026735?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101144500 +0000" stop="20270101170000 +0000" channel="87">
+    <title>Hindi Medium</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024514?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101200000 +0000" channel="87">
+    <title>Happy New Year</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026736?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
