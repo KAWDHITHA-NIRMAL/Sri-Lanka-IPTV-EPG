@@ -3,16 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261227183000 +0000" stop="20261227220000 +0000" channel="67">
-    <title>Big Bash League Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020300?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="67">
-    <title>TNA Wrestling</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261227230000 +0000" stop="20261228070000 +0000" channel="67">
     <title>Test Cricket</title>
     <desc />
@@ -252,5 +242,40 @@
     <title>Eredivisie Soccer</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/151253?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101204500 +0000" stop="20270101224500 +0000" channel="67">
+    <title>AEW Dynamite</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101224500 +0000" stop="20270101233000 +0000" channel="67">
+    <title>Playing With Purpose</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027502?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102023000 +0000" channel="67">
+    <title>Big Cricket League</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022501?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102043000 +0000" channel="67">
+    <title>TNA Impact</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957431?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="67">
+    <title>WWE's Greatest Moments</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025578?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="67">
+    <title>Test Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="67">
+    <title>Hexagone MMA 48</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027503?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

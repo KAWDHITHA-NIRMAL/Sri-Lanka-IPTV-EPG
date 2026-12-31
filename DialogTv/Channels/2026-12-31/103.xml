@@ -3,76 +3,6 @@
   <channel id="103">
     <display-name>Channel 110</display-name>
   </channel>
-  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="103">
-    <title>G8 History</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956954?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="103">
-    <title>G9 History</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956752?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="103">
-    <title>G9 English</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956663?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="103">
-    <title>G9 Music</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956524?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="103">
-    <title>G6 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956951?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="103">
-    <title>G7 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957052?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="103">
-    <title>G8 Science</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956676?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="103">
-    <title>Uda nenasa-NM/AR/IA</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956946?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="103">
-    <title>Sathipasala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956947?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="103">
-    <title>G6 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956944?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="103">
-    <title>G7 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956945?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="103">
-    <title>G8 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957051?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="103">
-    <title>Asirimath lanka -SR</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956953?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228053000 +0000" stop="20261228063000 +0000" channel="103">
-    <title>G9 Sinhala</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958152?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228063000 +0000" stop="20261228073000 +0000" channel="103">
     <title>G6 English</title>
     <desc />
@@ -702,5 +632,70 @@
     <title>G7 ICT</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="103">
+    <title>G8 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/35694?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="103">
+    <title>G9 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956956?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="103">
+    <title>G8 Civics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023748?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="103">
+    <title>G9 Music</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956524?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="103">
+    <title>G6 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023747?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="103">
+    <title>G7 ICT</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="103">
+    <title>Uda nenasa-NM/AR/IA</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956946?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="103">
+    <title>Sathipasala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956947?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="103">
+    <title>G6 Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956948?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="103">
+    <title>G6 Science</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956951?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="103">
+    <title>G7 Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956949?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="103">
+    <title>G7 Science</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957052?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="103">
+    <title>G8 Mathematics</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956704?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

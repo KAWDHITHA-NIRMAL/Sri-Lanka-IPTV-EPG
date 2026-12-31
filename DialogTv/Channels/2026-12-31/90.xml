@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261227172600 +0000" stop="20261227200000 +0000" channel="90">
-    <title>Hiraasat</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024530?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227230000 +0000" channel="90">
-    <title>Market Raja MBBS</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024531?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228020000 +0000" channel="90">
-    <title>Dhongee</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025086?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228050000 +0000" channel="90">
-    <title>Kahtey Hain Mujhko Raja</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025087?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228050000 +0000" stop="20261228080000 +0000" channel="90">
     <title>Kaali Topi Laal Roomaal</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Payback</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027170?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101230000 +0000" channel="90">
+    <title>Ranbanka</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025089?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102020000 +0000" channel="90">
+    <title>Ek Aur Prem Deewani</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027171?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102050000 +0000" channel="90">
+    <title>16 December</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027172?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102080000 +0000" channel="90">
+    <title>Sultanat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020893?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

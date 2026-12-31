@@ -3,61 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261227170000 +0000" stop="20261227193000 +0000" channel="10">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227193000 +0000" stop="20261228005900 +0000" channel="10">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228005900 +0000" stop="20261228010000 +0000" channel="10">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="10">
-    <title>English News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="10">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="10">
-    <title>Pathikada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956589?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228023000 +0000" stop="20261228033000 +0000" channel="10">
-    <title>Great Australian Walks - Uluru And Kata Tjuta</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027165?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228043000 +0000" channel="10">
-    <title>Iconic Australia - The Capital</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027166?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="10">
-    <title>That Pacific Sports Show</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981428?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="10">
-    <title>Mawatha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965280?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228053000 +0000" stop="20261228063000 +0000" channel="10">
-    <title>Jathiak Mehewara</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957107?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="10">
     <title>Lunch Time News</title>
     <desc />
@@ -411,10 +356,12 @@
   <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="10">
     <title>Project Wild - Cambodia</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028033?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231083000 +0000" stop="20261231093000 +0000" channel="10">
     <title>Shaun Micallef'S Origin Odyssey - Arj Barker</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028144?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="10">
     <title>On Country Kitchen</title>
@@ -439,6 +386,7 @@
   <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="10">
     <title>Project Wild - Cambodia</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028033?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231143000 +0000" stop="20261231153000 +0000" channel="10">
     <title>Jathiak Mehewara</title>
@@ -574,5 +522,40 @@
     <title>End Of Transmission</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102005900 +0000" stop="20270102010000 +0000" channel="10">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="10">
+    <title>English News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102023000 +0000" channel="10">
+    <title>Dam Saviya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/685113?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102043000 +0000" channel="10">
+    <title>Weekend Kids English Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962903?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102053000 +0000" channel="10">
+    <title>Gardening Australia</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956801?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102063000 +0000" channel="10">
+    <title>Alone Australia</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/962777?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102073000 +0000" channel="10">
+    <title>Shaun Micallef'S Origin Odyssey - Michael Wippa Wipfli</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026882?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

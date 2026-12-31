@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="92">
-    <title>Karan Arjun</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023731?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="92">
-    <title>Maine Pyar Kiya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024550?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="92">
-    <title>Hum Aapke Hain Koun</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024551?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="92">
-    <title>Pati Patni Aur Woh Do</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027006?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="92">
     <title>Rahu Ketu</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Chaalbaaz</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026169?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270102000000 +0000" channel="92">
+    <title>Good Newwz</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026746?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102030000 +0000" channel="92">
+    <title>Annapoorani : The Goddess of Food</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022797?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102060000 +0000" channel="92">
+    <title>Judaai</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026924?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102090000 +0000" channel="92">
+    <title>Salaam Venky</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026925?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

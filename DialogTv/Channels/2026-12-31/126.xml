@@ -3,28 +3,6 @@
   <channel id="126">
     <display-name>Channel 133</display-name>
   </channel>
-  <programme start="20261227183000 +0000" stop="20261227203000 +0000" channel="126">
-    <title>Repeat - Upcountry Lions vs Red Star FC - Dialog Play Super League 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024480?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227203000 +0000" stop="20261227221500 +0000" channel="126">
-    <title>Repeat - Division B Tier I - People's Bank U20 Basketball Championship - Boys Finals 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023480?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227221500 +0000" stop="20261227231500 +0000" channel="126">
-    <title>Repeat - Visakha Vidyalaya vs Sujatha Vidyalaya U19 - Annual Netball Encounter 2026</title>
-    <desc />
-  </programme>
-  <programme start="20261227231500 +0000" stop="20261227233000 +0000" channel="126">
-    <title>Repeat - Renown SC vs Red Star - Dialog Play Super League 2026</title>
-    <desc />
-  </programme>
-  <programme start="20261227233000 +0000" stop="20261228063000 +0000" channel="126">
-    <title>Live - Australia vs New Zealand - Day 03 - 3rd Test - New Zealand tour of Australia 2026/27</title>
-    <desc />
-  </programme>
   <programme start="20261228063000 +0000" stop="20261228064500 +0000" channel="126">
     <title>Highlights - Sirimavo vs Bishop's - Inter School U13 Basketball Championship 2026</title>
     <desc />
@@ -404,6 +382,7 @@
   <programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="126">
     <title>Highlights - Abu Dhabi Knight Riders vs Dubai Capitals - DP World ILT20 2026</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026021?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="126">
     <title>Highlights - Sri Lanka vs Australia - 1st ODI - Australia Women tour of Sri Lanka 2026</title>
@@ -727,6 +706,7 @@
   <programme start="20270101094500 +0000" stop="20270101101500 +0000" channel="126">
     <title>Highlights - Abu Dhabi Knight Riders vs Gulf Giants - Final - DP World ILT20 2026</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028023?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20270101101500 +0000" stop="20270101104500 +0000" channel="126">
     <title>Highlights - England vs Australia - 3rd ODI - England tour of Australia 2026</title>
@@ -823,9 +803,71 @@
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027071?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
-  <programme start="20270101183000 +0000" stop="20270101193000 +0000" channel="126">
-    <title>Sports Program</title>
+  <programme start="20270101183000 +0000" stop="20270101223000 +0000" channel="126">
+    <title>Repeat - Renown SC vs Upcountry Lions - Dialog Play Super League 2026</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026750?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026778?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102003000 +0000" channel="126">
+    <title>Repeat - Sea Hawks FC vs Red Star FC - Dialog Play Super League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028014?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="126">
+    <title>Highlights - India vs Sri Lanka - 1st ODI - Sri Lanka tour of India 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021146?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102011500 +0000" channel="126">
+    <title>Highlights - West Indies vs India - 4th T20I - West Indies tour of India 2026</title>
+    <desc />
+  </programme>
+  <programme start="20270102011500 +0000" stop="20270102013000 +0000" channel="126">
+    <title>Highlights - Nalanda Centennial Hockey Fiesta - 2026</title>
+    <desc />
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102014500 +0000" channel="126">
+    <title>Highlights - Red Star FC vs Blue Star SC - Dialog Play Super League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023504?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102014500 +0000" stop="20270102020000 +0000" channel="126">
+    <title>Highlights - Division B Tier I - People's Bank U20 Basketball Championship - Boys Finals 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019572?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102021500 +0000" channel="126">
+    <title>Highlights - Sri Lanka vs Australia - 2nd ODI - Australia Women tour of Sri Lanka 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023496?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102021500 +0000" stop="20270102024500 +0000" channel="126">
+    <title>Highlights - Punjab Titans vs Delhi Royals - Super 90 Season 4 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020844?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102024500 +0000" stop="20270102030000 +0000" channel="126">
+    <title>Highlights - CH and FC Vs CR and FC - Cup Segment - Maliban Inter-Club Rugby League 2025/26</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021690?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102031500 +0000" channel="126">
+    <title>Highlights - Ladies College vs Vishaka College - U15 - Water Polo Encounter 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017449?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102031500 +0000" stop="20270102033000 +0000" channel="126">
+    <title>Highlights - Upcountry Lions vs Sea Hawks FC - Dialog Play Super League 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022504?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="126">
+    <title>Highlights - India vs Sri Lanka - 1st ODI - Sri Lanka tour of India 2026</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021146?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102080000 +0000" channel="126">
+    <title>Live - Siyapatha Finance vs Commercial Bank 'B' - MCA Contenders League 2027</title>
+    <desc />
   </programme>
 </tv>

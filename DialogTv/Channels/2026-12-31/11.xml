@@ -3,60 +3,6 @@
   <channel id="11">
     <display-name>Channel 17</display-name>
   </channel>
-  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="11">
-    <title>Copy Chat Christmas Special</title>
-    <desc />
-  </programme>
-  <programme start="20261227190000 +0000" stop="20261227230000 +0000" channel="11">
-    <title>Filler</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949814?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="11">
-    <title>Hiru Sadaham Himidiriya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956453?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228002000 +0000" channel="11">
-    <title>Seth Maga Siritha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951722?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228002000 +0000" stop="20261228003000 +0000" channel="11">
-    <title>Seth Maga Siritha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951722?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="11">
-    <title>Samaja Sangayana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957751?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="11">
-    <title>Paththare Wisthare - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026305?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="11">
-    <title>Paththare Wisthare - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026305?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="11">
-    <title>Meka Puduma Lokayak</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949674?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228023000 +0000" stop="20261228043000 +0000" channel="11">
-    <title>Lokaye Alokaya</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027115?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228043000 +0000" stop="20261228062500 +0000" channel="11">
-    <title>Rajunge Raju</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026313?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228062500 +0000" stop="20261228070000 +0000" channel="11">
     <title>Hiru Tv News 11.55- Live</title>
     <desc />
@@ -726,5 +672,55 @@
     <title>House Full</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026711?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="11">
+    <title>Hiru Sadaham Himidiriya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956453?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="11">
+    <title>Samaja Sangayana-Sathi Aga</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956415?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="11">
+    <title>Samaja Sangayana-Sathi Aga</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956415?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="11">
+    <title>Paththare Wisthare   Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953034?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="11">
+    <title>Paththare Wisthare   Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953034?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="11">
+    <title>Meka Puduma Lokayak</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949674?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102043000 +0000" channel="11">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952863?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102060000 +0000" channel="11">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952863?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102062500 +0000" channel="11">
+    <title>Art Cafe</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026880?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102062500 +0000" stop="20270102070000 +0000" channel="11">
+    <title>Hiru Tv News 11.55 - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953036?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
