@@ -3,26 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="92">
-    <title>Rahu Ketu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025126?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228090000 +0000" stop="20261228120000 +0000" channel="92">
-    <title>Luck by Chance</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025127?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="92">
-    <title>Main Prem Ki Diwani Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025128?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228180000 +0000" channel="92">
-    <title>Sholay</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024205?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228180000 +0000" stop="20261228210000 +0000" channel="92">
     <title>Dil Aashna Hai</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Salaam Venky</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026925?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102120000 +0000" channel="92">
+    <title>De De Pyaar De 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026926?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102150000 +0000" channel="92">
+    <title>Tezaab</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026927?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102180000 +0000" channel="92">
+    <title>Aparichit - The Stranger</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026519?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102210000 +0000" channel="92">
+    <title>Simmba</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026518?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

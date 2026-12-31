@@ -3,36 +3,6 @@
   <channel id="133">
     <display-name>Channel 2383</display-name>
   </channel>
-  <programme start="20261228055000 +0000" stop="20261228075000 +0000" channel="133">
-    <title>Tomb Raider</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021858?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228075000 +0000" stop="20261228092500 +0000" channel="133">
-    <title>The Bodyguard From Beijing</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021856?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228092500 +0000" stop="20261228110500 +0000" channel="133">
-    <title>John Wick</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970688?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228110500 +0000" stop="20261228125500 +0000" channel="133">
-    <title>Ghost Rider</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021857?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228125500 +0000" stop="20261228152500 +0000" channel="133">
-    <title>The Revenant</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021381?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228152500 +0000" stop="20261228170000 +0000" channel="133">
-    <title>The Dark Tower</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020147?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228170000 +0000" stop="20261228191500 +0000" channel="133">
     <title>The Tomorrow War</title>
     <desc />
@@ -318,5 +288,34 @@
     <title>Battleship</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021380?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102071000 +0000" stop="20270102090500 +0000" channel="133">
+    <title>The Chronicles Of Riddick</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965047?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102090500 +0000" stop="20270102105500 +0000" channel="133">
+    <title>2 Fast 2 Furious</title>
+    <desc />
+  </programme>
+  <programme start="20270102105500 +0000" stop="20270102125500 +0000" channel="133">
+    <title>Tomb Raider</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021858?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102125500 +0000" stop="20270102151000 +0000" channel="133">
+    <title>The Tomorrow War</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021859?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102151000 +0000" stop="20270102171500 +0000" channel="133">
+    <title>Twelve Monkeys</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021861?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102171500 +0000" stop="20270102185500 +0000" channel="133">
+    <title>John Wick</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/970688?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

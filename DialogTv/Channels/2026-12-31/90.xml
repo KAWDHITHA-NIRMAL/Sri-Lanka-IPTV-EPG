@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261228050000 +0000" stop="20261228080000 +0000" channel="90">
-    <title>Kaali Topi Laal Roomaal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/968716?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228080000 +0000" stop="20261228110000 +0000" channel="90">
-    <title>Mast</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025088?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228110000 +0000" stop="20261228140000 +0000" channel="90">
-    <title>Daraar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020948?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228140000 +0000" stop="20261228170000 +0000" channel="90">
-    <title>Mera Karam Mera Dharam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020678?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261228170000 +0000" stop="20261228200900 +0000" channel="90">
     <title>Pighalta Aasman</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Sultanat</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020893?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102110000 +0000" channel="90">
+    <title>Avinash</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023735?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102140000 +0000" channel="90">
+    <title>Aakhri Ghulam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020068?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102170000 +0000" channel="90">
+    <title>Saajan Ki Saheli</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026516?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102200000 +0000" channel="90">
+    <title>Drishyam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017024?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
