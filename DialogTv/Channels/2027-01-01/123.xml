@@ -3,71 +3,6 @@
   <channel id="123">
     <display-name>Channel 129</display-name>
   </channel>
-  <programme start="20261229063000 +0000" stop="20261229073000 +0000" channel="123">
-    <title>UFC Main Event 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229073000 +0000" stop="20261229083000 +0000" channel="123">
-    <title>AG 2026 Medal of Glory :Silver and Bronze medal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025575?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229083000 +0000" stop="20261229113000 +0000" channel="123">
-    <title>UFC 331 - Van vs Pantoja 2</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027137?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229113000 +0000" stop="20261229123000 +0000" channel="123">
-    <title>Goodwood Festival of Speed 2026 Show</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027509?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="123">
-    <title>ISL 2026-27 MD 10 - Kerala Blasters FC vs Punjab FC Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027138?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="123">
-    <title>ISL 2026-27 MD 11 - Mumbai City FC vs Inter Kashi Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025577?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229133000 +0000" stop="20261229143000 +0000" channel="123">
-    <title>UFC Main Event 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="123">
-    <title>Australian Open 2026 Women's Doubles Final Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027507?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="123">
-    <title>Australian Open 2026 Women's SF 1 SABALENKA v SVITOLINA Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027510?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 1 Turkiye vs France Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024407?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 1 England vs Spain Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024422?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 2 Norway vs Portugal Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024423?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="123">
-    <title>UEFA Nations League 2026-27 MD 2 Belgium vs France Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024424?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229173000 +0000" stop="20261229183000 +0000" channel="123">
     <title>TUF - Don't Get Knocked Out</title>
     <desc />
@@ -645,5 +580,58 @@
     <title>UFC Main Event 2026</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024417?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103083000 +0000" channel="123">
+    <title>Australian Open 2026 Women's Final SABALENKA v RYBAKINA Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027506?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103083000 +0000" stop="20270103093000 +0000" channel="123">
+    <title>UEL/UECL 2026-27 Magazine Programme</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027150?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="123">
+    <title>ISL 2026-27 MD 11 - Sporting Club Delhi vs Churchill Brothers FC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024413?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="123">
+    <title>ISL 2026-27 MD 11 - FC Goa vs Mohun Bagan Super Giant Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025561?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="123">
+    <title>ISL 2026-27 MD 11 - Bengaluru FC vs Punjab FC Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025562?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103133000 +0000" channel="123">
+    <title>Live Indian Super League 2026-27 East Bengal FC vs Odissa FC</title>
+    <desc />
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103160000 +0000" channel="123">
+    <title>Live Indian Super League 2026-27 Bengaluru FC vs Kerala Blasters FC</title>
+    <desc />
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 5 Portugal vs Denmark Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024472?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 5 Norway vs Wales Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024473?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="123">
+    <title>UEFA Nations League 2026-27 MD 6 France vs Turkiye Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024474?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103183000 +0000" channel="123">
+    <title>TUF - Thrive in Chaos</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027511?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

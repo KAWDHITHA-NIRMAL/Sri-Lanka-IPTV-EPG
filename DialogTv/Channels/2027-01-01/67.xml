@@ -3,26 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261228230000 +0000" stop="20261229070000 +0000" channel="67">
-    <title>Test Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="67">
-    <title>T20 Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/967268?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229073000 +0000" stop="20261229153000 +0000" channel="67">
-    <title>Test Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229163000 +0000" channel="67">
-    <title>TNA Wrestling: Pehalwani Patakha</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951496?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229163000 +0000" stop="20261229183000 +0000" channel="67">
     <title>TNA Impact</title>
     <desc />
@@ -312,5 +292,30 @@
     <title>AEW Dynamite</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/952438?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103153000 +0000" channel="67">
+    <title>Test Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="67">
+    <title>AEW PPV 2025</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1017936?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="67">
+    <title>WWE's Greatest Moments</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025578?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103173000 +0000" channel="67">
+    <title>TNA Xplosion</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952295?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103183000 +0000" channel="67">
+    <title>TNA Wrestling: Pehalwani Patakha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/951496?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

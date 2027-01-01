@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261229050400 +0000" stop="20261229080000 +0000" channel="90">
-    <title>Karishma Kudrat Ka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025739?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229110000 +0000" channel="90">
-    <title>Naya Kadam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020679?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229140000 +0000" channel="90">
-    <title>Love Mantra</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025740?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229170000 +0000" channel="90">
-    <title>Lashkar</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1019530?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229170000 +0000" stop="20261229200000 +0000" channel="90">
     <title>Teri Kasam</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Asmaan Se Ooncha</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027301?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103110000 +0000" channel="90">
+    <title>Haisiyat</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027302?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103140000 +0000" channel="90">
+    <title>Shiva Shakti</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021286?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103170000 +0000" channel="90">
+    <title>Hatya: The Murder</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027303?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103200000 +0000" channel="90">
+    <title>Salta Diya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027304?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

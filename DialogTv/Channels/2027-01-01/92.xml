@@ -3,21 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="92">
-    <title>Manikarnika: The Queen of Jhansi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025773?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="92">
-    <title>Kanjoos Makhichoos</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025774?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="92">
-    <title>Bhoot Returns</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025775?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="92">
     <title>Pati Patni Aur Woh Do</title>
     <desc />
@@ -207,5 +192,20 @@
     <title>Border 2</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027320?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103120000 +0000" channel="92">
+    <title>Baazigar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027321?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103150000 +0000" channel="92">
+    <title>Kumki 2</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103180000 +0000" channel="92">
+    <title>Annapoorani : The Goddess of Food</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022797?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

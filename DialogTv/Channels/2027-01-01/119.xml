@@ -3,41 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261229054000 +0000" stop="20261229073000 +0000" channel="119">
-    <title>Top 14 Racing 92 v Stade Francais</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027100?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229073000 +0000" stop="20261229092000 +0000" channel="119">
-    <title>Top 14 Toulouse v Toulon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027094?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229092000 +0000" stop="20261229095000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 1975 - Wales v Ireland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025780?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229095000 +0000" stop="20261229114000 +0000" channel="119">
-    <title>URC Ulster v Connacht</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025659?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229114000 +0000" stop="20261229133000 +0000" channel="119">
-    <title>URC Munster v Leinster</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025781?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="119">
-    <title>Top 14 Highlights Round 13</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027085?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229155000 +0000" channel="119">
-    <title>URC Benetton v Zebre</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025143?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229155000 +0000" stop="20261229174000 +0000" channel="119">
     <title>URC Edinburgh v Glasgow Warriors</title>
     <desc />
@@ -452,5 +417,47 @@
     <title>URC Edinburgh v Benetton</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027346?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103075000 +0000" stop="20270103082000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2002 - Wales v France</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/953933?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103082000 +0000" stop="20270103101000 +0000" channel="119">
+    <title>URC Cardiff v Ospreys</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027347?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103101000 +0000" stop="20270103120000 +0000" channel="119">
+    <title>Top 14 La Rochelle v Pau</title>
+    <desc />
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2003 - England v Scotland</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965911?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2003 - Italy v Wales</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027348?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103145500 +0000" channel="119">
+    <title>Gallagher Premiership Leicester v Exeter</title>
+    <desc />
+  </programme>
+  <programme start="20270103145500 +0000" stop="20270103170000 +0000" channel="119">
+    <title>LIVE Gallagher Premiership Northampton v Sale</title>
+    <desc />
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2012 - France v England</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960946?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103180000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2012 - France v England</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/960946?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
