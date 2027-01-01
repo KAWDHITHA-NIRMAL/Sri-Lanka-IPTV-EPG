@@ -3,11 +3,6 @@
   <channel id="117">
     <display-name>Channel 123</display-name>
   </channel>
-  <programme start="20261229160000 +0000" stop="20261229174500 +0000" channel="117">
-    <title>Clash Of The Titans</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/972344?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229174500 +0000" stop="20261229202500 +0000" channel="117">
     <title>It Chapter Two</title>
     <desc />
@@ -352,5 +347,10 @@
     <title>Armor</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1020970?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103174000 +0000" stop="20270103193000 +0000" channel="117">
+    <title>Scream</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028650?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

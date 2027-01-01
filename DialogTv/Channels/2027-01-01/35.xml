@@ -3,16 +3,6 @@
   <channel id="35">
     <display-name>Channel 41</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="35">
-    <title>Bharat Ki Baat Batata Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="35">
-    <title>Bharat Ki Baat Batata Hoon</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="35">
     <title>Mic ON Hai</title>
     <desc />
@@ -1205,5 +1195,15 @@
     <title>Bharat Ki Baat Batata Hoon</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="35">
+    <title>Bharat Ki Baat Batata Hoon</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965525?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="35">
+    <title>News NDTV India</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950180?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

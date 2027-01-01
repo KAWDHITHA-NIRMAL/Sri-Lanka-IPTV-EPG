@@ -3,16 +3,6 @@
   <channel id="2">
     <display-name>Channel 12</display-name>
   </channel>
-  <programme start="20261229163000 +0000" stop="20261229180000 +0000" channel="2">
-    <title>Fresh X</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/949631?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="2">
-    <title>Musical Programme</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957975?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229184500 +0000" channel="2">
     <title>Seth Pirith</title>
     <desc />
@@ -807,5 +797,20 @@
     <title>Piyum Neela Wila</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1021051?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103181300 +0000" channel="2">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103181300 +0000" stop="20270103183000 +0000" channel="2">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103184300 +0000" channel="2">
+    <title>Seth Pirith</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

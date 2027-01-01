@@ -3,11 +3,6 @@
   <channel id="118">
     <display-name>Channel 124</display-name>
   </channel>
-  <programme start="20261229161500 +0000" stop="20261229175000 +0000" channel="118">
-    <title>Wardriver</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026262?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229175000 +0000" stop="20261229193500 +0000" channel="118">
     <title>The Rhythm Section</title>
     <desc />
@@ -377,5 +372,10 @@
     <title>Turtles All The Way Down</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018172?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103202500 +0000" channel="118">
+    <title>Movie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026723?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

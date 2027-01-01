@@ -3,11 +3,6 @@
   <channel id="5">
     <display-name>Channel 15</display-name>
   </channel>
-  <programme start="20261229170000 +0000" stop="20261229183000 +0000" channel="5">
-    <title>Super Scene</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957174?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229213000 +0000" channel="5">
     <title>Filler</title>
     <desc />
@@ -582,5 +577,10 @@
     <title>Movie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956336?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103213000 +0000" channel="5">
+    <title>Filler</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957175?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

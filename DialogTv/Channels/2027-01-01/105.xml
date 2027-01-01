@@ -3,11 +3,6 @@
   <channel id="105">
     <display-name>Channel 112</display-name>
   </channel>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="105">
-    <title>G 10 Entrepreneurship</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960909?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="105">
     <title>G 11 Science</title>
     <desc />
@@ -702,5 +697,10 @@
     <title>G 11 English</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/956302?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="105">
+    <title>G 11 Sinhala</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965753?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,16 +3,6 @@
   <channel id="59">
     <display-name>Channel 2</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229181500 +0000" channel="59">
-    <title>To Catch A Smuggler: Contraband Capture</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/971487?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229181500 +0000" stop="20261229183000 +0000" channel="59">
-    <title>Destruction Decoded</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950549?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229185900 +0000" channel="59">
     <title>Destruction Decoded</title>
     <desc />
@@ -901,5 +891,15 @@
     <title>Air Crash Investigation</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950537?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180400 +0000" stop="20270103183000 +0000" channel="59">
+    <title>Airport Security Rome</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949891?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103184700 +0000" channel="59">
+    <title>Airport Security Rome</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/949891?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

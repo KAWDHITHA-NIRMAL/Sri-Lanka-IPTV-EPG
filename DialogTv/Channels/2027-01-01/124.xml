@@ -3,11 +3,6 @@
   <channel id="124">
     <display-name>Channel 130</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229183000 +0000" channel="124">
-    <title>Australian Open 2026 Women's Final SABALENKA v RYBAKINA Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027506?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229203000 +0000" channel="124">
     <title>England vs India 2025 3rd Test Highlights</title>
     <desc />
@@ -442,5 +437,10 @@
     <title>Australian Open 2026 Men's Final-ALCARAZ V DJOKOVIC Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027142?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103203000 +0000" channel="124">
+    <title>Sri Lanka v India 2008 - 4th ODI Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/971065?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

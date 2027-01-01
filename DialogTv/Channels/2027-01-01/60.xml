@@ -3,11 +3,6 @@
   <channel id="60">
     <display-name>Channel 60</display-name>
   </channel>
-  <programme start="20261229165800 +0000" stop="20261229174300 +0000" channel="60">
-    <title>Eye Of The Leopard</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/960743?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229174300 +0000" stop="20261229183400 +0000" channel="60">
     <title>Creative Killers</title>
     <desc />
@@ -722,5 +717,10 @@
     <title>Africa's Deadliest</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950455?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103193000 +0000" channel="60">
+    <title>Cecil: The Legacy Of A King</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966289?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

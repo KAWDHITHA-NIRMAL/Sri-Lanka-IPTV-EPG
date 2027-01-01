@@ -3,16 +3,6 @@
   <channel id="122">
     <display-name>Channel 128</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="122">
-    <title>ONE : Championship Classics</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/951367?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="122">
-    <title>Cricket Countdown - IND v SL Series 2026</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023969?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229184500 +0000" channel="122">
     <title>PL Highlights Arsenal v Everton</title>
     <desc />
@@ -1375,5 +1365,15 @@
   <programme start="20270103160000 +0000" stop="20270103181500 +0000" channel="122">
     <title>Live Ligue1 2026-27 LIL v RCS</title>
     <desc />
+  </programme>
+  <programme start="20270103181500 +0000" stop="20270103183000 +0000" channel="122">
+    <title>PL Highlights Man Utd v Aston villa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021825?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="122">
+    <title>PL Highlights Crystal Palace v Liverpool</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/966585?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

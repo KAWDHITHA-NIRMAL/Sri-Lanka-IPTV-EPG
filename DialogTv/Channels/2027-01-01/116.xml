@@ -3,11 +3,6 @@
   <channel id="116">
     <display-name>Channel 122</display-name>
   </channel>
-  <programme start="20261229164000 +0000" stop="20261229182500 +0000" channel="116">
-    <title>Breathing Underwater</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022840?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229182500 +0000" stop="20261229203000 +0000" channel="116">
     <title>Winners</title>
     <desc />
@@ -355,5 +350,10 @@
     <title>Joy of Fatherhood</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027324?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103182000 +0000" stop="20270103195500 +0000" channel="116">
+    <title>Fran The Man</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027325?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

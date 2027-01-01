@@ -3,11 +3,6 @@
   <channel id="33">
     <display-name>Channel 39</display-name>
   </channel>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="33">
-    <title>Africa Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956659?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="33">
     <title>Global Business</title>
     <desc />
@@ -1117,5 +1112,15 @@
     <title>Faces of Africa</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/957912?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="33">
+    <title>Razor</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957913?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="33">
+    <title>Talk Africa</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957742?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

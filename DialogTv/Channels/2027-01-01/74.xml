@@ -3,11 +3,6 @@
   <channel id="74">
     <display-name>Channel 81</display-name>
   </channel>
-  <programme start="20261229153000 +0000" stop="20261229175600 +0000" channel="74">
-    <title>Once Upon A Time In... Hollywood</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021463?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229175600 +0000" stop="20261229195500 +0000" channel="74">
     <title>Jumanji: The Next Level</title>
     <desc />
@@ -357,5 +352,10 @@
     <title>Sisu</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981289?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103182800 +0000" stop="20270103203300 +0000" channel="74">
+    <title>The Da Vinci Code</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027807?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,11 +3,6 @@
   <channel id="115">
     <display-name>Channel 121</display-name>
   </channel>
-  <programme start="20261229160800 +0000" stop="20261229181600 +0000" channel="115">
-    <title>Thor: Ragnarok</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021814?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229181600 +0000" stop="20261229192700 +0000" channel="115">
     <title>Evil Dead (2013)</title>
     <desc />
@@ -354,5 +349,9 @@
     <title>Pirates of the Caribbean: The Curse of the Black Pearl</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1028594?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103173600 +0000" stop="20270103183600 +0000" channel="115">
+    <title>Program</title>
+    <desc />
   </programme>
 </tv>

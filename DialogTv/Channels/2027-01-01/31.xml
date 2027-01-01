@@ -3,16 +3,6 @@
   <channel id="31">
     <display-name>Channel 37</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="31">
-    <title>Extraordinary Animals</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956369?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="31">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="31">
     <title>7.30</title>
     <desc />
@@ -757,5 +747,15 @@
     <title>Recipe of the Year</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981073?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="31">
+    <title>Abc National News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="31">
+    <title>Stuff The British Stole</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957909?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

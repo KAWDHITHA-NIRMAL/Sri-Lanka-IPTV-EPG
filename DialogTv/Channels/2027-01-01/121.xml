@@ -3,26 +3,6 @@
   <channel id="121">
     <display-name>Channel 127</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229174500 +0000" channel="121">
-    <title>PL Highlights Hull City v Liverpool</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026939?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229174500 +0000" stop="20261229180000 +0000" channel="121">
-    <title>PL Highlights Coventry City v Chelsea</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027113?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229181500 +0000" channel="121">
-    <title>PL Highlights Crystal Palace v Arsenal</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021836?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229181500 +0000" stop="20261229183000 +0000" channel="121">
-    <title>PL Highlights Man Utd v Nottm Forest</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022834?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229192000 +0000" channel="121">
     <title>Premier League Live</title>
     <desc />
@@ -1380,5 +1360,10 @@
   <programme start="20270103162000 +0000" stop="20270103183000 +0000" channel="121">
     <title>Live PL 2026-27 Man City v Tottenham Hotspur</title>
     <desc />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="121">
+    <title>Premier League Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967481?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

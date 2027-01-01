@@ -3,11 +3,6 @@
   <channel id="83">
     <display-name>Channel 90</display-name>
   </channel>
-  <programme start="20261229164400 +0000" stop="20261229174000 +0000" channel="83">
-    <title>Deep Dive Korea: Song Ji Hyo's Haenyeo Adventure S1</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026356?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229174000 +0000" stop="20261229184000 +0000" channel="83">
     <title>Inside The Factory S10</title>
     <desc />
@@ -837,5 +832,10 @@
     <title>Earth's Natural Wonders S1</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1026365?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103175300 +0000" stop="20270103183900 +0000" channel="83">
+    <title>Seven Worlds, One Planet S1</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1023541?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

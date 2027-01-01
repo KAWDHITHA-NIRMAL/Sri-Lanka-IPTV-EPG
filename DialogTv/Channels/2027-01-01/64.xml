@@ -3,11 +3,6 @@
   <channel id="64">
     <display-name>Channel 71</display-name>
   </channel>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="64">
-    <title>England vs India 2018 3rd T20 Highlights</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027038?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="64">
     <title>New Zealand vs India 2026 - 2nd T20I Highlights</title>
     <desc />
@@ -575,5 +570,10 @@
     <title>ACC Men's Asia Cup U19 2025: India vs UAE Highlights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024294?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="64">
+    <title>ACC Men's U19 Asia Cup 2026 Final - Pakistan vs India Highlights</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/967086?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

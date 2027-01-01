@@ -3,16 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261229155000 +0000" stop="20261229174000 +0000" channel="119">
-    <title>URC Edinburgh v Glasgow Warriors</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025142?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229174000 +0000" stop="20261229181000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2010 - Wales v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020440?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229181000 +0000" stop="20261229200000 +0000" channel="119">
     <title>Gallagher Premiership Bath v Leicester</title>
     <desc />
@@ -459,5 +449,14 @@
     <title>5 and 6 Nations Classics 2012 - France v England</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/960946?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103181000 +0000" channel="119">
+    <title>Premier Sports Extra Premier Sports Extra</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/714028?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103181000 +0000" stop="20270103200000 +0000" channel="119">
+    <title>Top 14 Bordeaux Begles v Perpignan</title>
+    <desc />
   </programme>
 </tv>

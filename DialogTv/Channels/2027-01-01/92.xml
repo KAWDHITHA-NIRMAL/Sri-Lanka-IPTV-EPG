@@ -3,11 +3,6 @@
   <channel id="92">
     <display-name>Channel 99</display-name>
   </channel>
-  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="92">
-    <title>Pati Patni Aur Woh Do</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027006?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="92">
     <title>Hum Aapke Hain Koun</title>
     <desc />
@@ -207,5 +202,10 @@
     <title>Annapoorani : The Goddess of Food</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022797?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103210000 +0000" channel="92">
+    <title>Good Newwz</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026746?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

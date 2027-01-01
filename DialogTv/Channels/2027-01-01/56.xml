@@ -3,11 +3,6 @@
   <channel id="56">
     <display-name>Channel 62</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229183000 +0000" channel="56">
-    <title>Naked And Afraid</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950260?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229193000 +0000" channel="56">
     <title>Naked and Afraid Spain</title>
     <desc />
@@ -647,5 +642,10 @@
     <title>Naked And Afraid</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950260?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103200000 +0000" channel="56">
+    <title>Naked and Afraid: Global Showdown</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027752?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

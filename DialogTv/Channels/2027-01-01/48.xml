@@ -3,11 +3,6 @@
   <channel id="48">
     <display-name>Channel 54</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229183000 +0000" channel="48">
-    <title>A Plus Teen Studio</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018738?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229233000 +0000" channel="48">
     <title>Baby Relaxation</title>
     <desc />
@@ -712,5 +707,10 @@
     <title>A Plus Teen Studio</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1018738?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103233000 +0000" channel="48">
+    <title>Baby Relaxation</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957413?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,26 +3,6 @@
   <channel id="52">
     <display-name>Channel 58</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229175000 +0000" channel="52">
-    <title>Paw Patrol S01</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958736?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229175000 +0000" stop="20261229180500 +0000" channel="52">
-    <title>Paw Patrol S04</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/970835?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229180500 +0000" stop="20261229182500 +0000" channel="52">
-    <title>Santiago of the Seas S01</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956774?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229182500 +0000" stop="20261229183000 +0000" channel="52">
-    <title>Peppa Pig S03</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956768?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229183500 +0000" channel="52">
     <title>Peppa Pig S03</title>
     <desc />
@@ -2308,5 +2288,20 @@
     <title>Rubble &amp; Crew S04</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/406148?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103175500 +0000" stop="20270103180500 +0000" channel="52">
+    <title>Rubble &amp; Crew S01</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950429?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180500 +0000" stop="20270103183000 +0000" channel="52">
+    <title>Santiago of the Seas S01</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956774?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103183500 +0000" channel="52">
+    <title>Peppa Pig S03</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956768?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

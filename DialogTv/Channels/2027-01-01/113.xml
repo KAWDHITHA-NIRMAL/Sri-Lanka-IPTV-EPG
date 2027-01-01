@@ -3,11 +3,6 @@
   <channel id="113">
     <display-name>Channel 119</display-name>
   </channel>
-  <programme start="20261229173000 +0000" stop="20261229183000 +0000" channel="113">
-    <title>Sheriff Country S2 - Stand Your Ground</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027472?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229183000 +0000" stop="20261229193000 +0000" channel="113">
     <title>Fire Country S5 - Fight the Future</title>
     <desc />
@@ -633,5 +628,15 @@
     <title>Matlock S2 - Tail Lights</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027471?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="113">
+    <title>Family Feud</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965731?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103193000 +0000" channel="113">
+    <title>Shark Tank S18</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965980?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
