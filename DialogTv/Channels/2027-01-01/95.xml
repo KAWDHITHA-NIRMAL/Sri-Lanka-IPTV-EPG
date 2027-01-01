@@ -3,26 +3,6 @@
   <channel id="95">
     <display-name>Channel 102</display-name>
   </channel>
-  <programme start="20261228170000 +0000" stop="20261228200000 +0000" channel="95">
-    <title>Indru</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027118?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228200000 +0000" stop="20261228223000 +0000" channel="95">
-    <title>Rajathi Raja</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024537?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228223000 +0000" stop="20261229013000 +0000" channel="95">
-    <title>Sukran</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027120?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229043000 +0000" channel="95">
-    <title>Captain Prabhakaran</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027121?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229043000 +0000" stop="20261229073000 +0000" channel="95">
     <title>Sami Potta Mudichu</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Dum</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027191?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102223000 +0000" channel="95">
+    <title>Dharma Chakkaram</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027188?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270103013000 +0000" channel="95">
+    <title>Dhaya</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027193?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103043000 +0000" channel="95">
+    <title>Aatta Nayagan</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027194?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103073000 +0000" channel="95">
+    <title>Unnai Thedi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027306?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

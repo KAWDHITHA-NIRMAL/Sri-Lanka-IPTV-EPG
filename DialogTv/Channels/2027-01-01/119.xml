@@ -3,50 +3,6 @@
   <channel id="119">
     <display-name>Channel 131</display-name>
   </channel>
-  <programme start="20261228165500 +0000" stop="20261228190000 +0000" channel="119">
-    <title>LIVE Gallagher Premiership Harlequins v Northampton</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027223?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="119">
-    <title>Top 14 Highlights Round 13</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027085?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228193000 +0000" stop="20261228212000 +0000" channel="119">
-    <title>URC Benetton v Zebre</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025143?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228212000 +0000" stop="20261228231000 +0000" channel="119">
-    <title>URC Edinburgh v Glasgow Warriors</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025142?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228231000 +0000" stop="20261228234000 +0000" channel="119">
-    <title>Top 14 Highlights Round 13</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027085?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228234000 +0000" stop="20261229013000 +0000" channel="119">
-    <title>Gallagher Premiership Harlequins v Northampton</title>
-    <desc />
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229032000 +0000" channel="119">
-    <title>Top 14 Pau v Clermont Auvergne</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027473?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229032000 +0000" stop="20261229051000 +0000" channel="119">
-    <title>Top 14 Vannes v La Rochelle</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027101?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229051000 +0000" stop="20261229054000 +0000" channel="119">
-    <title>5 and 6 Nations Classics 2003 - England v Scotland</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/965911?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229054000 +0000" stop="20261229073000 +0000" channel="119">
     <title>Top 14 Racing 92 v Stade Francais</title>
     <desc />
@@ -461,5 +417,40 @@
   <programme start="20270102172500 +0000" stop="20270102193000 +0000" channel="119">
     <title>LIVE Gallagher Premiership Leicester v Exeter</title>
     <desc />
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102221500 +0000" channel="119">
+    <title>LIVE URC Leinster v Ulster</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026967?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102221500 +0000" stop="20270103000000 +0000" channel="119">
+    <title>URC Scarlets v Dragons</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026968?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103015000 +0000" channel="119">
+    <title>URC Sharks v Lions</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027343?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103015000 +0000" stop="20270103022000 +0000" channel="119">
+    <title>5 and 6 Nations Classics 2004 - Ireland v Scotland</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020716?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103022000 +0000" stop="20270103041000 +0000" channel="119">
+    <title>URC Zebre v Glasgow Warriors</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027344?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103041000 +0000" stop="20270103060000 +0000" channel="119">
+    <title>URC Connacht v Munster</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027345?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103075000 +0000" channel="119">
+    <title>URC Edinburgh v Benetton</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027346?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

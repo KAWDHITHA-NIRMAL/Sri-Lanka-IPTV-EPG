@@ -3,51 +3,6 @@
   <channel id="81">
     <display-name>Channel 88</display-name>
   </channel>
-  <programme start="20261228173000 +0000" stop="20261228193000 +0000" channel="81">
-    <title>Liv And Maddie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228193000 +0000" stop="20261228213000 +0000" channel="81">
-    <title>Stuck In The Middle</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950242?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="81">
-    <title>Wizards Beyond Waverly Place</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/701746?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228233000 +0000" stop="20261229003000 +0000" channel="81">
-    <title>Liv And Maddie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229003000 +0000" stop="20261229013000 +0000" channel="81">
-    <title>Liv And Maddie</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229030000 +0000" channel="81">
-    <title>Power Packed Mornings - Mickey Mouse Clubhouse</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/914930?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="81">
-    <title>Power Packed Mornings - Ducktales</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950814?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229053000 +0000" channel="81">
-    <title>Power Packed Mornings - Miraculous :Tales Of Ladybug &amp; Cat Noir</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950815?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229053000 +0000" stop="20261229063000 +0000" channel="81">
-    <title>Power Packed Mornings - Big City Greens</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950816?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229063000 +0000" stop="20261229080000 +0000" channel="81">
     <title>Movie Party Special - Descendants 3</title>
     <desc />
@@ -366,6 +321,7 @@
   <programme start="20270101063000 +0000" stop="20270101080000 +0000" channel="81">
     <title>Camp Rock 3</title>
     <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028429?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="81">
     <title>Wizards Beyond Waverly Place</title>
@@ -531,5 +487,49 @@
     <title>Liv And Maddie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="81">
+    <title>Stuck In The Middle</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950242?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="81">
+    <title>Wizards Beyond Waverly Place</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/701746?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103003000 +0000" channel="81">
+    <title>Liv And Maddie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103013000 +0000" channel="81">
+    <title>Liv And Maddie</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950813?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103030000 +0000" channel="81">
+    <title>Power Packed Mornings - Mickey Mouse Clubhouse</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/914930?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="81">
+    <title>Power Packed Mornings - Ducktales</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950814?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103053000 +0000" channel="81">
+    <title>Power Packed Mornings - Miraculous :Tales Of Ladybug &amp; Cat Noir</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950815?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103063000 +0000" channel="81">
+    <title>Power Packed Mornings - Big City Greens</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/950816?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103080000 +0000" channel="81">
+    <title>Disney Spotlight : Descendants: Wicked Wonderland</title>
+    <desc />
   </programme>
 </tv>

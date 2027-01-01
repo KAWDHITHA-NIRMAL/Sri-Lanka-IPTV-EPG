@@ -3,61 +3,6 @@
   <channel id="2">
     <display-name>Channel 12</display-name>
   </channel>
-  <programme start="20261228183000 +0000" stop="20261228184300 +0000" channel="2">
-    <title>Seth Pirith</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228184300 +0000" stop="20261229000000 +0000" channel="2">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229000000 +0000" stop="20261229000300 +0000" channel="2">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952906?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229000300 +0000" stop="20261229003000 +0000" channel="2">
-    <title>Manudam Prarthana</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/50815?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229003000 +0000" stop="20261229010000 +0000" channel="2">
-    <title>Sivu Desa - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/57903?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="2">
-    <title>Paththara Sirasthala - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956366?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229023000 +0000" channel="2">
-    <title>Aluth Dinak - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957023?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229023000 +0000" stop="20261229042500 +0000" channel="2">
-    <title>Nuga Sevana - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36390?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229042500 +0000" stop="20261229043000 +0000" channel="2">
-    <title>News - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229043000 +0000" stop="20261229052500 +0000" channel="2">
-    <title>Nuga Sevana - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36390?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229052500 +0000" stop="20261229063000 +0000" channel="2">
-    <title>Ruu Tunes - Live</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/958067?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="2">
     <title>News - Live</title>
     <desc />
@@ -812,5 +757,60 @@
     <title>Seth Pirith</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/61211?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102184300 +0000" stop="20270103000100 +0000" channel="2">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952935?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103000100 +0000" stop="20270103000400 +0000" channel="2">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952906?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103000400 +0000" stop="20270103003000 +0000" channel="2">
+    <title>Manudam Prarthana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/50815?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103013000 +0000" channel="2">
+    <title>Samma Ditti - Dharma Deshanawa - Gadaladeniye Sudammananda Himi</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021039?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="2">
+    <title>Paththara Sirasthala - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956366?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103021400 +0000" channel="2">
+    <title>Musical Programme - Filler Songs</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/685996?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103021400 +0000" stop="20270103023000 +0000" channel="2">
+    <title>Sengavunu Kahawanu - Africulture</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021040?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103043000 +0000" channel="2">
+    <title>Sunday Ayubowan - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021041?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="2">
+    <title>Tone Poem</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1021042?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103063000 +0000" channel="2">
+    <title>NHK Documentary</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956803?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="2">
+    <title>News - Live</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956809?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

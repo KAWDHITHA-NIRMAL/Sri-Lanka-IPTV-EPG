@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261228170000 +0000" stop="20261228200900 +0000" channel="90">
-    <title>Pighalta Aasman</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020065?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228200900 +0000" stop="20261228230000 +0000" channel="90">
-    <title>Ranbanka</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025089?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229020000 +0000" channel="90">
-    <title>Madrangi</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020681?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229020000 +0000" stop="20261229050400 +0000" channel="90">
-    <title>Aakhri Ghulam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020068?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229050400 +0000" stop="20261229080000 +0000" channel="90">
     <title>Karishma Kudrat Ka</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Drishyam</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1017024?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102230000 +0000" channel="90">
+    <title>Yeh Hai Judgement...</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027173?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103020000 +0000" channel="90">
+    <title>Love Mocktail</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1024153?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103050000 +0000" channel="90">
+    <title>Wafadaar</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1018202?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103080000 +0000" channel="90">
+    <title>Asmaan Se Ooncha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027301?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

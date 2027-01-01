@@ -3,31 +3,6 @@
   <channel id="101">
     <display-name>Channel 108</display-name>
   </channel>
-  <programme start="20261228180000 +0000" stop="20261228185800 +0000" channel="101">
-    <title>Free Ticket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956927?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228185800 +0000" stop="20261228213200 +0000" channel="101">
-    <title>Sarkarin Elam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022127?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228213200 +0000" stop="20261228220000 +0000" channel="101">
-    <title>Fillers</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957701?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261229010000 +0000" channel="101">
-    <title>Madha Yaanai Koottam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026056?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229040000 +0000" channel="101">
-    <title>Anantham Vilaiyadum Veedu</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026057?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229040000 +0000" stop="20261229073000 +0000" channel="101">
     <title>Ka Pe Ranasingam</title>
     <desc />
@@ -196,7 +171,7 @@
   <programme start="20270101050000 +0000" stop="20270101083000 +0000" channel="101">
     <title>Premier- Test</title>
     <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/950792?accessKey=WkVjNWNscFhORDBLCg==" />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1028428?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
   <programme start="20270101083000 +0000" stop="20270101110000 +0000" channel="101">
     <title>Sethupathi</title>
@@ -257,5 +232,25 @@
     <title>Pookie</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1024202?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102220000 +0000" channel="101">
+    <title>Ace</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1022124?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103010000 +0000" channel="101">
+    <title>Bimbisara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027310?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103040000 +0000" channel="101">
+    <title>V</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027311?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103073000 +0000" channel="101">
+    <title>Bhagavanth Kesari</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027312?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
