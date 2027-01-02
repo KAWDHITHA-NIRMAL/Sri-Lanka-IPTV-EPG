@@ -3,16 +3,6 @@
   <channel id="67">
     <display-name>Channel 74</display-name>
   </channel>
-  <programme start="20261229183000 +0000" stop="20261229220000 +0000" channel="67">
-    <title>Big Bash League Cricket</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020300?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="67">
-    <title>TNA Wrestling</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/955315?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261229230000 +0000" stop="20261230070000 +0000" channel="67">
     <title>Test Cricket</title>
     <desc />
@@ -317,5 +307,24 @@
     <title>Big Cricket League</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1022501?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103213000 +0000" stop="20270103220000 +0000" channel="67">
+    <title>One-Day International Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020616?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="67">
+    <title>FIA World Endurance Championship Motor Racing</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027953?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270104043000 +0000" channel="67">
+    <title>Test Cricket</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/955314?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104070000 +0000" channel="67">
+    <title>To Be Announced</title>
+    <desc />
   </programme>
 </tv>

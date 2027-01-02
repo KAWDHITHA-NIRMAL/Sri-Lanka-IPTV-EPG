@@ -3,56 +3,6 @@
   <channel id="10">
     <display-name>Channel 7</display-name>
   </channel>
-  <programme start="20261229170000 +0000" stop="20261229193000 +0000" channel="10">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261230005900 +0000" channel="10">
-    <title>End Of Transmission</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230005900 +0000" stop="20261230010000 +0000" channel="10">
-    <title>Station Opening</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="10">
-    <title>English News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="10">
-    <title>Abc National News</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956433?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="10">
-    <title>Pathikada</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/956589?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230023000 +0000" stop="20261230033000 +0000" channel="10">
-    <title>Recipe Of The Year</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/981073?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230043000 +0000" channel="10">
-    <title>Muster Dogs: Collies And Kelpies</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027498?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="10">
-    <title>Extraordinary Animals</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/962785?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="10">
-    <title>The Full Story</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/957263?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261230053000 +0000" stop="20261230070000 +0000" channel="10">
     <title>Jathiak Mehewara</title>
     <desc />
@@ -517,5 +467,60 @@
     <title>Aflw Grand Final</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/981119?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103190000 +0000" stop="20270104005900 +0000" channel="10">
+    <title>End Of Transmission</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/952779?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104005900 +0000" stop="20270104010000 +0000" channel="10">
+    <title>Station Opening</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/36188?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104013000 +0000" channel="10">
+    <title>English News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956844?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104013000 +0000" stop="20270104020000 +0000" channel="10">
+    <title>The World This Week</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027604?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="10">
+    <title>Pathikada</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956589?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104023000 +0000" stop="20270104033000 +0000" channel="10">
+    <title>Weekend Breakfast</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/956585?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104033000 +0000" stop="20270104043000 +0000" channel="10">
+    <title>Landline</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/815052?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="10">
+    <title>Stuff The British Stole</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027606?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="10">
+    <title>Mawatha</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/965280?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104063000 +0000" channel="10">
+    <title>Jathiak Mehewara</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/957107?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104063000 +0000" stop="20270104070000 +0000" channel="10">
+    <title>Lunch Time News</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/954663?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>

@@ -3,26 +3,6 @@
   <channel id="90">
     <display-name>Channel 97</display-name>
   </channel>
-  <programme start="20261229170000 +0000" stop="20261229200000 +0000" channel="90">
-    <title>Teri Kasam</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020675?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229230000 +0000" channel="90">
-    <title>Anokhi Ada (1973)</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1025769?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261229230000 +0000" stop="20261230020000 +0000" channel="90">
-    <title>Blood Relation</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1026166?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
-  <programme start="20261230020000 +0000" stop="20261230050000 +0000" channel="90">
-    <title>International Crook</title>
-    <desc />
-    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020094?accessKey=WkVjNWNscFhORDBLCg==" />
-  </programme>
   <programme start="20261230050000 +0000" stop="20261230080000 +0000" channel="90">
     <title>Pyar Ki Kahani</title>
     <desc />
@@ -207,5 +187,25 @@
     <title>Salta Diya</title>
     <desc />
     <icon src="https://api1.viu.lk/api/client/v1/global/images/1027304?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103230000 +0000" channel="90">
+    <title>Barah Aana</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027305?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270104020000 +0000" channel="90">
+    <title>Face to Face</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027642?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104050000 +0000" channel="90">
+    <title>Mafia Raaj</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1027643?accessKey=WkVjNWNscFhORDBLCg==" />
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104080000 +0000" channel="90">
+    <title>Mera Karam Mera Dharam</title>
+    <desc />
+    <icon src="https://api1.viu.lk/api/client/v1/global/images/1020678?accessKey=WkVjNWNscFhORDBLCg==" />
   </programme>
 </tv>
